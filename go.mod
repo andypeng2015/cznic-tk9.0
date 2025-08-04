@@ -12,7 +12,7 @@ require (
 	golang.org/x/image v0.26.0
 	golang.org/x/net v0.39.0
 	golang.org/x/sys v0.33.0
-	modernc.org/fileutil v1.3.13
+	modernc.org/fileutil v1.3.15
 	modernc.org/knuth v0.5.5
 	modernc.org/libX11 v0.11.20
 	modernc.org/libc v1.66.6
@@ -23,7 +23,7 @@ require (
 	modernc.org/ngrab v0.1.0
 	modernc.org/opt v0.1.4
 	modernc.org/rec v0.3.4
-	modernc.org/tcl9.0 v0.16.15
+	modernc.org/tcl9.0 v0.16.16
 )
 
 require (
