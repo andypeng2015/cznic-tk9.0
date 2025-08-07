@@ -2264,6 +2264,11 @@ func Minsize(val ...any) Opt {
 // returned. If only the container window and index is specified, all the
 // current settings are returned in a list of “-option value” pairs.
 //
+// # Nested grids
+//
+// The Grid function configures the placement of a widget within the widget's
+// parent. See _examples/nested_grid.go.
+//
 // More information might be available at the [Tcl/Tk grid] page.
 //
 // [Tcl/Tk grid]: https://www.tcl-lang.org/man/tcl9.0/TkCmd/grid.html

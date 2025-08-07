@@ -156,11 +156,11 @@ const (
 	Wait = cursor("wait")
 )
 
-// Named colors. Writing, for example, 'Background(Agua)' is the same as
-// writing 'Background("agua")' but the compiler can catch any typos in the
+// Named colors. Writing, for example, 'Background(Aqua)' is the same as
+// writing 'Background("aqua")' but the compiler can catch any typos in the
 // color name.
 const (
-	Agua                 = "agua"                 // R:0 G:255 B:255
+	Aqua                 = "aqua"                 // R:0 G:255 B:255
 	AliceBlue            = "AliceBlue"            // R:240 G:248 B:255
 	AntiqueWhite         = "AntiqueWhite"         // R:250 G:235 B:215
 	AntiqueWhite1        = "AntiqueWhite1"        // R:255 G:239 B:219
