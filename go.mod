@@ -5,7 +5,7 @@ go 1.23.0
 require (
 	github.com/adrg/xdg v0.5.3
 	github.com/disintegration/imaging v1.6.2
-	github.com/ebitengine/purego v0.8.2
+	github.com/ebitengine/purego v0.8.4
 	github.com/evilsocket/islazy v1.11.0
 	github.com/expr-lang/expr v1.17.2
 	github.com/mileusna/useragent v1.3.5
