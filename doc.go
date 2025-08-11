@@ -28,6 +28,7 @@
 // # In action
 //
 //   - [equ] A Plain TeX math editor.
+//   - [miko] A GUI for running [mito].
 //   - [secure-files-go-gui] A GUI for [secure-files-go].
 //   - [visualmd] A WYSIWYG markdown editor.
 //
@@ -2523,6 +2524,8 @@
 // [issue 66]: https://gitlab.com/cznic/tk9.0/-/issues/66
 // [issue tracker]: https://gitlab.com/cznic/tk9.0/-/issues
 // [jnml's LiberaPay]: https://liberapay.com/jnml/donate
+// [miko]: https://github.com/efd6/miko
+// [mito]: https://pkg.go.dev/github.com/elastic/mito/cmd/mito
 // [modern-c.appspot.com]: https://modern-c.appspot.com/-/builder/?importpath=modernc.org%2ftk9.0
 // [purego]: https://github.com/ebitengine/purego
 // [secure-files-go-gui]: https://github.com/darshanags/secure-files-go-gui
