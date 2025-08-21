@@ -23,6 +23,14 @@ var (
 	goarch = runtime.GOARCH
 )
 
+func execSha256Cmd(path string) ([]byte, error) {
+	// using GOOS directly from runtime, since sha256 utility may not exist on the host
+	if runtime.GOOS == "openbsd" {
+		return exec.Command("sha256", "-q", path).CombinedOutput()
+	}
+	return exec.Command("sha256sum", path).CombinedOutput()
+}
+
 func main() {
 	flag.StringVar(&goos, "goos", runtime.GOOS, "")
 	flag.StringVar(&goarch, "goarch", runtime.GOARCH, "")
@@ -43,7 +51,7 @@ func main() {
 	b.WriteString("var shasig = map[string]string{\n")
 	sort.Strings(m)
 	for _, v := range m {
-		out, err := exec.Command("sha256sum", v).CombinedOutput()
+		out, err := execSha256Cmd(v)
 		if err != nil {
 			panic(err.Error())
 		}
