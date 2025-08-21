@@ -16,13 +16,13 @@ require (
 	modernc.org/knuth v0.5.5
 	modernc.org/libX11 v0.11.20
 	modernc.org/libc v1.66.7
-	modernc.org/libtcl9.0 v0.16.11
+	modernc.org/libtcl9.0 v0.16.12
 	modernc.org/libtk9.0 v0.16.8
 	modernc.org/mathutil v1.7.1
 	modernc.org/memory v1.11.0
 	modernc.org/ngrab v0.1.0
 	modernc.org/opt v0.1.4
-	modernc.org/rec v0.3.4
+	modernc.org/rec v0.3.5
 	modernc.org/tcl9.0 v0.16.18
 )
 
@@ -35,7 +35,7 @@ require (
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	golang.org/x/exp v0.0.0-20250620022241-b7579e27df2b // indirect
 	modernc.org/fsm v1.3.2 // indirect
-	modernc.org/gc/v3 v3.1.0 // indirect
+	modernc.org/gc/v3 v3.1.1 // indirect
 	modernc.org/libXau v0.9.15 // indirect
 	modernc.org/libXdmcp v0.12.14 // indirect
 	modernc.org/libXft v0.10.20 // indirect
@@ -46,7 +46,7 @@ require (
 	modernc.org/libfreetype v0.9.21 // indirect
 	modernc.org/libmd v0.12.17 // indirect
 	modernc.org/libxcb v0.12.2 // indirect
-	modernc.org/libz v0.16.19 // indirect
+	modernc.org/libz v0.16.20 // indirect
 	modernc.org/regexp v1.7.9 // indirect
 	modernc.org/sortutil v1.2.1 // indirect
 	modernc.org/strutil v1.2.1 // indirect
