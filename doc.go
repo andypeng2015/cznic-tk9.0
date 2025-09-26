@@ -119,6 +119,8 @@
 //
 // Only selected releases appear here:
 //
+//   - 2025-09-27: v1.72.0 adds support for openbsd/amd64.
+//
 //   - 2025-03-16: v0.65.0 introduces support for many new image formats. See
 //     the list at [NewPhoto] but see also [issue 66].
 //
@@ -220,6 +222,7 @@
 //	linux   ppc64le
 //	linux   riscv64
 //	linux   s390x
+//	openbsd amd64
 //	windows 386
 //	windows amd64
 //	windows arm64
