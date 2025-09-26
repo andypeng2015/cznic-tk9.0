@@ -41,7 +41,7 @@ func TestMain(m *testing.M) {
 		os.Exit(1)
 	}
 
-	if display == "" && (goos == "linux" || goos == "freebsd") {
+	if display == "" && (goos == "linux" || goos == "freebsd" || goos == "openbsd") {
 		if s := os.Getenv(xvfbDisplayVar); s != "" {
 			display = s
 			os.Setenv("DISPLAY", s)
