@@ -177,7 +177,7 @@ func TestExamples(t *testing.T) {
 	wd = filepath.Join(wd, "_examples")
 	const retries = 1
 	switch goos {
-	case "linux", "freebsd":
+	case "linux", "freebsd", "openbsd":
 		if display == "" {
 			t.Fatal("DISPLAY=")
 		}
