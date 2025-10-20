@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	tk "modernc.org/tk9.0"
+	. "modernc.org/tk9.0"
 )
 
 const APPNAME = "Ring"
@@ -17,8 +17,8 @@ const APPNAME = "Ring"
 //go:embed bell.svg
 var ICON_SVG string
 
-type App struct {
-	button  *tk.TButtonWidget
+type MyApp struct {
+	button  *TButtonWidget
 	when    time.Time
 	message string
 }
@@ -78,37 +78,37 @@ func titleCase(line string) string {
 	})
 }
 
-func NewApp(when time.Time, message string) *App {
-	app := &App{when: when, message: message}
-	tk.StyleThemeUse("clam")
-	tk.WmWithdraw(tk.App)
-	tk.WmAttributes(tk.App, tk.Topmost(true))
-	tk.App.IconPhoto(tk.NewPhoto(tk.Data(ICON_SVG)))
-	tk.App.WmTitle(APPNAME)
-	tk.App.Configure(tk.Background(tk.LightYellow), tk.Pady(0), tk.Padx(0))
-	tk.WmProtocol(tk.App, tk.WM_DELETE_WINDOW, app.onQuit)
+func NewApp(when time.Time, message string) *MyApp {
+	app := &MyApp{when: when, message: message}
+	StyleThemeUse("clam")
+	WmWithdraw(App)
+	WmAttributes(App, Topmost(true))
+	App.IconPhoto(NewPhoto(Data(ICON_SVG)))
+	App.WmTitle(APPNAME)
+	App.Configure(Background(LightYellow), Pady(0), Padx(0))
+	WmProtocol(App, WM_DELETE_WINDOW, app.onQuit)
 	for _, key := range []string{"<Escape>", "<q>", "<Return>"} {
-		tk.Bind(tk.App, key, tk.Command(app.onQuit))
+		Bind(App, key, Command(app.onQuit))
 	}
-	tk.StyleConfigure("TButton", tk.Font(tk.HELVETICA, 36, tk.BOLD),
-		tk.Background(tk.LightYellow), tk.Foreground(tk.Red))
-	app.button = tk.TButton(tk.Txt(app.getMesage()), tk.Command(app.onQuit),
-		tk.Justify(tk.CENTER))
+	StyleConfigure("TButton", Font(HELVETICA, 36, BOLD),
+		Background(LightYellow), Foreground(Red))
+	app.button = TButton(Txt(app.getMesage()), Command(app.onQuit),
+		Justify(CENTER))
 	app.update()
-	tk.Pack(app.button, tk.Fill(tk.FILL_BOTH), tk.Expand(true),
-		tk.Ipadx(15), tk.Ipady(15))
+	Pack(app.button, Fill(FILL_BOTH), Expand(true),
+		Ipadx(15), Ipady(15))
 	return app
 }
 
-func (me *App) Run() {
-	tk.App.SetResizable(false, false)
-	tk.App.Center()
-	tk.WmDeiconify(tk.App)
-	tk.Focus(me.button)
-	tk.App.Wait()
+func (me *MyApp) Run() {
+	App.SetResizable(false, false)
+	App.Center()
+	WmDeiconify(App)
+	Focus(me.button)
+	App.Wait()
 }
 
-func (me *App) getMesage() string {
+func (me *MyApp) getMesage() string {
 	now := time.Now()
 	if me.message == "" {
 		return now.Format("15:04")
@@ -117,9 +117,9 @@ func (me *App) getMesage() string {
 	}
 }
 
-func (me *App) update() {
-	me.button.Configure(tk.Txt(me.getMesage()))
-	tk.TclAfter(time.Second*5, me.update)
+func (me *MyApp) update() {
+	me.button.Configure(Txt(me.getMesage()))
+	TclAfter(time.Second*5, me.update)
 }
 
-func (me *App) onQuit() { tk.Destroy(tk.App) }
+func (me *MyApp) onQuit() { Destroy(App) }
