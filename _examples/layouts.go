@@ -3,7 +3,7 @@ package main
 import (
 	_ "embed"
 
-	tk "modernc.org/tk9.0"
+	. "modernc.org/tk9.0"
 )
 
 //go:embed document-new.svg
@@ -17,114 +17,111 @@ var SAVE_SVG string
 
 const APPNAME = "Layouts"
 
-type App struct {
-	toolbarFrame   *tk.TFrameWidget
-	newToolButton  *tk.TButtonWidget
-	openToolButton *tk.TButtonWidget
-	saveToolButton *tk.TButtonWidget
-	editFrame      *tk.TFrameWidget
-	editText       *tk.TextWidget
-	editVScrollbar *tk.TScrollbarWidget
-	statusFrame    *tk.TFrameWidget
-	statusLabel    *tk.TLabelWidget
-	statusModLabel *tk.TLabelWidget
+type MyApp struct {
+	toolbarFrame   *TFrameWidget
+	newToolButton  *TButtonWidget
+	openToolButton *TButtonWidget
+	saveToolButton *TButtonWidget
+	editFrame      *TFrameWidget
+	editText       *TextWidget
+	editVScrollbar *TScrollbarWidget
+	statusFrame    *TFrameWidget
+	statusLabel    *TLabelWidget
+	statusModLabel *TLabelWidget
 }
 
 func main() {
 	NewApp().Run()
 }
 
-func NewApp() *App {
-	app := &App{}
-	tk.StyleThemeUse("clam")
-	tk.WmWithdraw(tk.App)
-	tk.WmMinSize(tk.App, 240, 320)
-	tk.App.WmTitle(APPNAME)
-	tk.WmProtocol(tk.App, tk.WM_DELETE_WINDOW, app.onQuit)
+func NewApp() *MyApp {
+	app := &MyApp{}
+	StyleThemeUse("clam")
+	WmWithdraw(App)
+	WmMinSize(App, 240, 320)
+	App.WmTitle(APPNAME)
+	WmProtocol(App, WM_DELETE_WINDOW, app.onQuit)
 	app.makeWidgets()
 	app.makeLayout()
 	app.makeBindings()
 	return app
 }
 
-func (me *App) makeWidgets() {
+func (me *MyApp) makeWidgets() {
 	me.makeToolbar()
 	me.makeCentralArea()
 	me.makeStatusBar()
 }
 
-func (me *App) makeToolbar() {
-	me.toolbarFrame = tk.TFrame(tk.Relief(tk.RAISED), tk.Borderwidth(5))
-	me.newToolButton = me.toolbarFrame.TButton(tk.Image(tk.NewPhoto(
-		tk.Data(NEW_SVG))))
-	me.openToolButton = me.toolbarFrame.TButton(tk.Image(tk.NewPhoto(
-		tk.Data(OPEN_SVG))))
-	me.saveToolButton = me.toolbarFrame.TButton(tk.Image(tk.NewPhoto(
-		tk.Data(SAVE_SVG))))
+func (me *MyApp) makeToolbar() {
+	me.toolbarFrame = TFrame(Relief(RAISED), Borderwidth(5))
+	me.newToolButton = me.toolbarFrame.TButton(Image(NewPhoto(Data(NEW_SVG))))
+	me.openToolButton = me.toolbarFrame.TButton(Image(NewPhoto(Data(OPEN_SVG))))
+	me.saveToolButton = me.toolbarFrame.TButton(Image(NewPhoto(Data(SAVE_SVG))))
 }
 
-func (me *App) makeCentralArea() {
-	me.editFrame = tk.TFrame()
-	me.editText = me.editFrame.Text(tk.Font(tk.HELVETICA, 15),
-		tk.Wrap(tk.WORD), tk.Yscrollcommand(func(event *tk.Event) {
+func (me *MyApp) makeCentralArea() {
+	me.editFrame = TFrame()
+	me.editText = me.editFrame.Text(Font(HELVETICA, 15),
+		Wrap(WORD), Yscrollcommand(func(event *Event) {
 			event.ScrollSet(me.editVScrollbar)
 		}))
 	me.editText.InsertML(MESSAGE)
-	me.editVScrollbar = me.editFrame.TScrollbar(tk.Command(
-		func(event *tk.Event) { event.Yview(me.editText) }))
+	me.editVScrollbar = me.editFrame.TScrollbar(Command(
+		func(event *Event) { event.Yview(me.editText) }))
 }
 
-func (me *App) makeStatusBar() {
-	me.statusFrame = tk.TFrame(tk.Relief(tk.SUNKEN), tk.Borderwidth(5))
-	me.statusLabel = me.statusFrame.TLabel(tk.Txt("Ready"))
-	me.statusModLabel = me.statusFrame.TLabel(tk.Txt("MOD"),
-		tk.Relief(tk.GROOVE))
+func (me *MyApp) makeStatusBar() {
+	me.statusFrame = TFrame(Relief(SUNKEN), Borderwidth(5))
+	me.statusLabel = me.statusFrame.TLabel(Txt("Ready"))
+	me.statusModLabel = me.statusFrame.TLabel(Txt("MOD"),
+		Relief(GROOVE))
 }
 
-func (me *App) makeLayout() {
+func (me *MyApp) makeLayout() {
 	me.layoutToolbar()
-	tk.Grid(me.toolbarFrame, tk.Row(0), tk.Column(0), tk.Sticky(tk.WE))
+	Grid(me.toolbarFrame, Row(0), Column(0), Sticky(WE))
 	me.layoutCentralArea()
-	tk.Grid(me.editFrame, tk.Row(1), tk.Column(0), tk.Sticky(tk.NEWS))
+	Grid(me.editFrame, Row(1), Column(0), Sticky(NEWS))
 	me.layoutStatusbar()
-	tk.Grid(me.statusFrame, tk.Row(2), tk.Column(0), tk.Sticky(tk.WE))
-	tk.GridColumnConfigure(tk.App, 0, tk.Weight(1))
-	tk.GridRowConfigure(tk.App, 1, tk.Weight(1))
-	tk.App.Configure(tk.Padx(5), tk.Pady(5))
+	Grid(me.statusFrame, Row(2), Column(0), Sticky(WE))
+	GridColumnConfigure(App, 0, Weight(1))
+	GridRowConfigure(App, 1, Weight(1))
+	App.Configure(Padx(5), Pady(5))
 }
 
-func (me *App) layoutToolbar() {
-	opts := tk.Opts{tk.Sticky(tk.W), tk.Padx(2.5)}
-	tk.Grid(me.newToolButton, tk.Row(0), tk.Column(1), opts)
-	tk.Grid(me.openToolButton, tk.Row(0), tk.Column(2), opts)
-	tk.Grid(me.saveToolButton, tk.Row(0), tk.Column(3), opts)
+func (me *MyApp) layoutToolbar() {
+	opts := Opts{Sticky(W), Padx(2.5)}
+	Grid(me.newToolButton, Row(0), Column(1), opts)
+	Grid(me.openToolButton, Row(0), Column(2), opts)
+	Grid(me.saveToolButton, Row(0), Column(3), opts)
 }
 
-func (me *App) layoutCentralArea() {
-	tk.Grid(me.editText, tk.Row(0), tk.Column(0), tk.Sticky(tk.NEWS))
-	tk.Grid(me.editVScrollbar, tk.Row(0), tk.Column(1), tk.Sticky(tk.NS))
-	tk.GridRowConfigure(me.editFrame, 0, tk.Weight(1))
-	tk.GridColumnConfigure(me.editFrame, 0, tk.Weight(1))
+func (me *MyApp) layoutCentralArea() {
+	Grid(me.editText, Row(0), Column(0), Sticky(NEWS))
+	Grid(me.editVScrollbar, Row(0), Column(1), Sticky(NS))
+	GridRowConfigure(me.editFrame, 0, Weight(1))
+	GridColumnConfigure(me.editFrame, 0, Weight(1))
 }
 
-func (me *App) layoutStatusbar() {
-	tk.Grid(me.statusLabel, tk.Row(0), tk.Column(0), tk.Sticky(tk.WE))
-	tk.Grid(me.statusModLabel, tk.Row(0), tk.Column(2), tk.Sticky(tk.E))
-	tk.GridColumnConfigure(me.statusFrame, 0, tk.Weight(1))
+func (me *MyApp) layoutStatusbar() {
+	Grid(me.statusLabel, Row(0), Column(0), Sticky(WE))
+	Grid(me.statusModLabel, Row(0), Column(2), Sticky(E))
+	GridColumnConfigure(me.statusFrame, 0, Weight(1))
 }
 
-func (me *App) makeBindings() {
-	tk.Bind(tk.App, "<Escape>", tk.Command(me.onQuit))
+func (me *MyApp) makeBindings() {
+	Bind(App, "<Escape>", Command(me.onQuit))
 }
 
-func (me *App) Run() {
-	tk.WmGeometry(tk.App, "480x320")
-	tk.App.Center()
-	tk.WmDeiconify(tk.App)
-	tk.App.Wait()
+func (me *MyApp) Run() {
+	WmGeometry(App, "480x320")
+	App.Center()
+	WmDeiconify(App)
+	App.Wait()
 }
 
-func (me *App) onQuit() { tk.Destroy(tk.App) }
+func (me *MyApp) onQuit() { Destroy(App) }
 
 const MESSAGE = `This example shows how to do nested layouts.
 <br><br>The toolbar and status bar are laid out as one line grids inside a
