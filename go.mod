@@ -1,6 +1,6 @@
 module modernc.org/tk9.0
 
-go 1.23.0
+go 1.24.0
 
 require (
 	github.com/adrg/xdg v0.5.3
@@ -11,10 +11,10 @@ require (
 	github.com/mileusna/useragent v1.3.5
 	golang.org/x/image v0.26.0
 	golang.org/x/net v0.39.0
-	golang.org/x/sys v0.35.0
+	golang.org/x/sys v0.36.0
 	modernc.org/fileutil v1.3.40
 	modernc.org/knuth v0.5.5
-	modernc.org/libX11 v0.11.22
+	modernc.org/libX11 v0.11.23
 	modernc.org/libc v1.66.10
 	modernc.org/libtcl9.0 v0.16.14
 	modernc.org/libtk9.0 v0.16.11
