@@ -206,13 +206,11 @@ func TestExamples(t *testing.T) {
 		blacklist["tori_canvas.go"] = struct{}{} // No gnuplot on this builder.
 	}
 
-	tmpDir := t.TempDir()
 	m, err := filepath.Glob(filepath.Join("_examples", "*.go"))
 	if err != nil {
 		t.Fatal(err)
 	}
 
-next:
 	for i, v := range m {
 		if re != nil && !re.MatchString(v) {
 			continue
@@ -224,27 +222,36 @@ next:
 			continue
 		}
 
-		bin := filepath.Join(tmpDir, fmt.Sprintf("prog%v", i))
-		if goos == "windows" {
-			bin += ".exe"
-		}
-
-		if _, err := sys("go", "build", "-o", bin, v); err != nil {
-			t.Error(err)
-			continue
-		}
-
-		var j int
-		for j = 0; j < retries; j++ {
-			if err = testExample(t, wd, tmpDir, bin); err == nil {
-				if testing.Verbose() {
-					t.Logf("PASS %v (%v/%v)", v, i+1, len(m))
-				}
-				continue next
+		func() {
+			tmpDir, err := os.MkdirTemp("", "test-tk9")
+			if err != nil {
+				t.Fatal(err)
 			}
-		}
 
-		t.Errorf("%v: FAIL %v (tries=%v)", v, err, j)
+			defer os.RemoveAll(tmpDir)
+
+			bin := filepath.Join(tmpDir, fmt.Sprintf("prog%v", i))
+			if goos == "windows" {
+				bin += ".exe"
+			}
+
+			if out, err := sys("go", "build", "-o", bin, v); err != nil {
+				t.Errorf("FAIL %q err=%v out=%s", v, err, out)
+				return
+			}
+
+			var j int
+			for j = 0; j < retries; j++ {
+				if err = testExample(t, wd, tmpDir, bin); err == nil {
+					if testing.Verbose() {
+						t.Logf("PASS %v (%v/%v)", v, i+1, len(m))
+					}
+					return
+				}
+			}
+
+			t.Errorf("%v: FAIL %v (tries=%v)", v, err, j)
+		}()
 	}
 }
 
