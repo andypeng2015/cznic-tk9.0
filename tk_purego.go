@@ -19,24 +19,30 @@ import (
 	"github.com/ebitengine/purego"
 	"github.com/evilsocket/islazy/zip"
 	"modernc.org/memory"
+	"modernc.org/tk9.0/cgo"
 )
 
 var (
 	// No mutex, the package must be used by a single goroutine only.
 	allocator memory.Allocator
 
-	createCommandProc uintptr
-	deleteCommandProc uintptr
-	evalExProc        uintptr
-	getObjResultProc  uintptr
-	getStringProc     uintptr
-	interp            uintptr
-	newStringObjProc  uintptr
-	runCmdProxy       = purego.NewCallback(eventDispatcher)
-	setObjResultProc  uintptr
-	splitListProc     uintptr
-	tclBinHandle      uintptr
-	tkBinHandle       uintptr
+	createCommandProc       uintptr
+	deleteCommandProc       uintptr
+	evalExProc              uintptr
+	getObjResultProc        uintptr
+	getStringProc           uintptr
+	interp                  uintptr
+	newStringObjProc        uintptr
+	runCmdProxy             = purego.NewCallback(eventDispatcher)
+	setObjResultProc        uintptr
+	splitListProc           uintptr
+	tclAllocProc            uintptr
+	tclBinHandle            uintptr
+	tclEventCallback        = purego.NewCallback(tclEventProc)
+	tclGetCurrentThreadProc uintptr
+	tclThreadAlertProc      uintptr
+	tclThreadQueueEventProc uintptr
+	tkBinHandle             uintptr
 )
 
 func init() {
@@ -59,6 +65,12 @@ func lazyInit() {
 			return
 		}
 		commonLazyInit()
+
+		go func() {
+			for f := range eventQueue {
+				postEvent(f)
+			}
+		}()
 	}()
 
 	var cacheDir string
@@ -153,6 +165,22 @@ func bindLibs(cacheDir string) {
 		return
 	}
 
+	if tclAllocProc, Error = purego.Dlsym(tclBinHandle, "Tcl_Alloc"); Error != nil {
+		return
+	}
+
+	if tclThreadQueueEventProc, Error = purego.Dlsym(tclBinHandle, "Tcl_ThreadQueueEvent"); Error != nil {
+		return
+	}
+
+	if tclThreadAlertProc, Error = purego.Dlsym(tclBinHandle, "Tcl_ThreadAlert"); Error != nil {
+		return
+	}
+
+	if tclGetCurrentThreadProc, Error = purego.Dlsym(tclBinHandle, "Tcl_GetCurrentThread"); Error != nil {
+		return
+	}
+
 	if tkInitProc, Error = purego.Dlsym(tkBinHandle, "Tk_Init"); Error != nil {
 		return
 	}
@@ -182,6 +210,8 @@ func bindLibs(cacheDir string) {
 		Error = fmt.Errorf("failed to initialize Tk: %s", tclResult())
 		return
 	}
+
+	threadID, _, _ = purego.SyscallN(tclGetCurrentThreadProc)
 
 	for _, dll := range moreDLLs {
 		var handle, initProc uintptr
@@ -387,4 +417,40 @@ func malloc(sz int) (r uintptr, err error) {
 // specific implemetations.
 func free(p uintptr) (err error) {
 	return allocator.UintptrFree(p)
+}
+
+func postEvent(f func()) (err error) {
+	event, _, _ := purego.SyscallN(tclAllocProc, unsafe.Sizeof(goTclEvent{}))
+	if event == 0 {
+		return fmt.Errorf("OOM")
+	}
+
+	*(*goTclEvent)(unsafe.Pointer(event)) = goTclEvent{
+		e: tclEvent{
+			proc: tclEventCallback,
+		},
+		handle: uintptr(cgo.NewHandle(f)),
+	}
+
+	purego.SyscallN(tclThreadQueueEventProc, threadID, event, tcl_queue_tail)
+	purego.SyscallN(tclThreadAlertProc, threadID)
+	return nil
+}
+
+// typedef int (Tcl_EventProc) (Tcl_Event *evPtr, int flags);
+func tclEventProc(evPtr uintptr, flags int32) int32 {
+	handle := cgo.Handle((*goTclEvent)(unsafe.Pointer(evPtr)).handle)
+
+	defer handle.Delete()
+
+	switch x := handle.Value().(type) {
+	case func():
+		x()
+	default:
+		panic(todo("unsupported event type: %T", x))
+	}
+
+	// This tells Tcl that the event has been processed and that Tcl should free
+	// the event struct itself using Tcl_Free. This matches our Tcl_Alloc call.
+	return 1
 }

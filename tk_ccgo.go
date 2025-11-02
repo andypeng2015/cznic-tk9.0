@@ -13,6 +13,7 @@ import (
 	"os"
 	"path/filepath"
 	"runtime"
+	"unsafe"
 
 	"modernc.org/libc"
 	libtcl "modernc.org/libtcl9.0"
@@ -20,6 +21,7 @@ import (
 	libtk "modernc.org/libtk9.0"
 	tklib "modernc.org/libtk9.0/library"
 	tcl "modernc.org/tcl9.0"
+	"modernc.org/tk9.0/cgo"
 	"modernc.org/tk9.0/internal/img"
 )
 
@@ -38,6 +40,8 @@ var (
 		"tcl_library.zip": "1849c8e8df2e23cdaf904bd04f1316be29473612a215e84c9f9f8ba144d16b2f",
 		"tk_library.zip":  "ea619ae0c921446db3659cbfc4efa2c700f2531c9a20ce9029b603b629c29711",
 	}
+
+	tclEventCallback = __ccgo_fp(tclEventProc)
 )
 
 func lazyInit() {
@@ -48,14 +52,24 @@ func lazyInit() {
 	runtime.LockOSThread()
 	initialized = true
 
-	defer commonLazyInit()
+	var tls *libc.TLS
+
+	defer func() {
+		commonLazyInit()
+
+		go func() {
+			for f := range eventQueue {
+				postEvent(tls, f)
+			}
+		}()
+	}()
 
 	var cacheDir string
 	if cacheDir, Error = getCacheDir(); Error != nil {
 		return
 	}
 
-	tls := libc.NewTLS()
+	tls = libc.NewTLS()
 	zf1 := filepath.Join(cacheDir, tclLibZip)
 	zf2 := filepath.Join(cacheDir, tkLibZip)
 	var cs uintptr
@@ -85,6 +99,8 @@ zipfs mount %s %s
 		Error = fmt.Errorf("failed to initialize the Tk subsystem")
 		return
 	}
+
+	threadID = libtcl.XTcl_GetCurrentThread(tls)
 
 	if Error = interp.RegisterCommand("eventDispatcher", eventDispatcher, nil, nil); Error == nil {
 		setDefaults()
@@ -296,4 +312,45 @@ func malloc(sz int) (r uintptr, err error) {
 func free(p uintptr) (err error) {
 	libc.Xfree(interp.TLS(), p)
 	return nil
+}
+
+func __ccgo_fp(f interface{}) uintptr {
+	type iface [2]uintptr
+	return (*iface)(unsafe.Pointer(&f))[1]
+}
+
+func postEvent(tls *libc.TLS, f func()) (err error) {
+	event := libtcl.XTcl_Alloc(tls, libc.Tsize_t(unsafe.Sizeof(goTclEvent{})))
+	if event == 0 {
+		return fmt.Errorf("OOM")
+	}
+
+	*(*goTclEvent)(unsafe.Pointer(event)) = goTclEvent{
+		e: tclEvent{
+			proc: tclEventCallback,
+		},
+		handle: uintptr(cgo.NewHandle(f)),
+	}
+
+	libtcl.XTcl_ThreadQueueEvent(tls, threadID, event, tcl_queue_tail)
+	libtcl.XTcl_ThreadAlert(tls, threadID)
+	return nil
+}
+
+// typedef int (Tcl_EventProc) (Tcl_Event *evPtr, int flags);
+func tclEventProc(tls *libc.TLS, evPtr uintptr, flags int32) int32 {
+	handle := cgo.Handle((*goTclEvent)(unsafe.Pointer(evPtr)).handle)
+
+	defer handle.Delete()
+
+	switch x := handle.Value().(type) {
+	case func():
+		x()
+	default:
+		panic(todo("unsupported event type: %T", x))
+	}
+
+	// This tells Tcl that the event has been processed and that Tcl should free
+	// the event struct itself using Tcl_Free. This matches our Tcl_Alloc call.
+	return 1
 }

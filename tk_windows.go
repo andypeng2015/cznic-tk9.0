@@ -17,6 +17,7 @@ import (
 	"github.com/evilsocket/islazy/zip"
 	"golang.org/x/sys/windows"
 	"modernc.org/memory"
+	"modernc.org/tk9.0/cgo"
 )
 
 // trcw prints and return caller's position and an optional message tagged with TRC. Output goes to stderr.
@@ -39,18 +40,23 @@ var (
 	// No mutex, the package must be used by a single goroutine only.
 	allocator memory.Allocator
 
-	createCommandProc *windows.Proc
-	deleteCommandProc *windows.Proc
-	evalExProc        *windows.Proc
-	getObjResultProc  *windows.Proc
-	getStringProc     *windows.Proc
-	interp            uintptr
-	newStringObjProc  *windows.Proc
-	runCmdProxy       = windows.NewCallbackCDecl(eventDispatcher)
-	setObjResultProc  *windows.Proc
-	splitListProc     *windows.Proc
-	tclDll            *windows.DLL
-	tkDll             *windows.DLL
+	createCommandProc       *windows.Proc
+	deleteCommandProc       *windows.Proc
+	evalExProc              *windows.Proc
+	getObjResultProc        *windows.Proc
+	getStringProc           *windows.Proc
+	interp                  uintptr
+	newStringObjProc        *windows.Proc
+	runCmdProxy             = windows.NewCallbackCDecl(eventDispatcher)
+	setObjResultProc        *windows.Proc
+	splitListProc           *windows.Proc
+	tclAllocProc            *windows.Proc
+	tclDll                  *windows.DLL
+	tclEventCallback        = windows.NewCallbackCDecl(tclEventProc)
+	tclGetCurrentThreadProc *windows.Proc
+	tclThreadAlertProc      *windows.Proc
+	tclThreadQueueEventProc *windows.Proc
+	tkDll                   *windows.DLL
 )
 
 func lazyInit() {
@@ -62,7 +68,15 @@ func lazyInit() {
 	// trcw("LockOSThread")
 	initialized = true
 
-	defer commonLazyInit()
+	defer func() {
+		commonLazyInit()
+
+		go func() {
+			for f := range eventQueue {
+				postEvent(f)
+			}
+		}()
+	}()
 
 	var cacheDir string
 	if cacheDir, Error = getCacheDir(); Error != nil {
@@ -72,6 +86,8 @@ func lazyInit() {
 	if bindLibs(cacheDir); Error != nil {
 		return
 	}
+
+	threadID, _, _ = tclGetCurrentThreadProc.Call()
 
 	var nm uintptr
 	if nm, Error = cString("eventDispatcher"); Error != nil {
@@ -151,6 +167,22 @@ func bindLibs(cacheDir string) {
 	}
 
 	if tkInit, Error = tkDll.FindProc("Tk_Init"); Error != nil {
+		return
+	}
+
+	if tclAllocProc, Error = tclDll.FindProc("Tcl_Alloc"); Error != nil {
+		return
+	}
+
+	if tclThreadQueueEventProc, Error = tclDll.FindProc("Tcl_ThreadQueueEvent"); Error != nil {
+		return
+	}
+
+	if tclThreadAlertProc, Error = tclDll.FindProc("Tcl_ThreadAlert"); Error != nil {
+		return
+	}
+
+	if tclGetCurrentThreadProc, Error = tclDll.FindProc("Tcl_GetCurrentThread"); Error != nil {
 		return
 	}
 
@@ -380,4 +412,40 @@ func malloc(sz int) (r uintptr, err error) {
 // specific implemetations.
 func free(p uintptr) (err error) {
 	return allocator.UintptrFree(p)
+}
+
+func postEvent(f func()) (err error) {
+	event, _, _ := tclAllocProc.Call(unsafe.Sizeof(goTclEvent{}))
+	if event == 0 {
+		return fmt.Errorf("OOM")
+	}
+
+	*(*goTclEvent)(unsafe.Pointer(event)) = goTclEvent{
+		e: tclEvent{
+			proc: tclEventCallback,
+		},
+		handle: uintptr(cgo.NewHandle(f)),
+	}
+
+	tclThreadQueueEventProc.Call(threadID, event, tcl_queue_tail)
+	tclThreadAlertProc.Call(threadID)
+	return nil
+}
+
+// typedef int (Tcl_EventProc) (Tcl_Event *evPtr, int flags);
+func tclEventProc(evPtr uintptr, flags int32) uintptr {
+	handle := cgo.Handle((*goTclEvent)(unsafe.Pointer(evPtr)).handle)
+
+	defer handle.Delete()
+
+	switch x := handle.Value().(type) {
+	case func():
+		x()
+	default:
+		panic(todo("unsupported event type: %T", x))
+	}
+
+	// This tells Tcl that the event has been processed and that Tcl should free
+	// the event struct itself using Tcl_Free. This matches our Tcl_Alloc call.
+	return 1
 }

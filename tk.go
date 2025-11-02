@@ -77,6 +77,33 @@ const (
 	testHookWaitVar = "TK9_TEST_HOOK_WAIT"
 )
 
+type goTclEvent struct {
+	e      tclEvent
+	handle uintptr
+}
+
+// tcl.h:551
+// typedef int (Tcl_EventProc) (Tcl_Event *evPtr, int flags);
+
+// tcl.h:1245
+//
+//	struct Tcl_Event {
+//	    Tcl_EventProc *proc;	/* Function to call to service this event. */
+//	    struct Tcl_Event *nextPtr;	/* Next in list of pending events, or NULL. */
+//	};
+type tclEvent struct {
+	proc uintptr
+	next uintptr
+}
+
+// tcl.h:1254
+//
+//	typedef enum {
+//	    TCL_QUEUE_TAIL, TCL_QUEUE_HEAD, TCL_QUEUE_MARK,
+//	    TCL_QUEUE_ALERT_IF_EMPTY=4
+//	} Tcl_QueuePosition;
+const tcl_queue_tail = 0
+
 type dllInfo struct {
 	dll      string
 	initProc string
@@ -103,6 +130,7 @@ var (
 	appWithdrawn       bool
 	autocenterDisabled bool
 	cleanupDirs        []string
+	eventQueue         = make(chan func(), 100)
 	exitHandler        Opt
 	finished           atomic.Int32
 	forcedX            = -1
@@ -113,6 +141,7 @@ var (
 	isBuilder          = os.Getenv("MODERNC_BUILDER") != ""
 	isVNC              = os.Getenv("TK9_VNC") == "1"
 	testHookWait       = os.Getenv(testHookWaitVar)
+	threadID           uintptr
 	wmTitle            string
 
 	// https://pdos.csail.mit.edu/archive/rover/RoverDoc/escape_shell_table.html
@@ -8408,4 +8437,24 @@ func MacOnShow(f func()) error {
 		return err
 	}
 	return nil
+}
+
+// PostEvent enqueues 'f' to be executed on the main GUI thread when it becomes
+// idle. PostEvent waits for sending 'f' into a channel. If canDrop is true and
+// the channel is full, the event is dropped.
+//
+// PostEvent is safe for concurrent use by multiple goroutines and can be
+// called from any OS thread.
+func PostEvent(f func(), canDrop bool) {
+	switch {
+	case canDrop:
+		select {
+		case eventQueue <- f:
+			// ok
+		default:
+			// drop
+		}
+	default:
+		eventQueue <- f
+	}
 }

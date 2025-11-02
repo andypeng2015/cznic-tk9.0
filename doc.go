@@ -119,6 +119,8 @@
 //
 // Only selected releases appear here:
 //
+//   - 2025-11-02: v1.73.0 requires OpenBSD 7.8, adds PostEvent, see #95.
+//
 //   - 2025-09-27: v1.72.0 adds support for openbsd/amd64.
 //
 //   - 2025-03-16: v0.65.0 introduces support for many new image formats. See
