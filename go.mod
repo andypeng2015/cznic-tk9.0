@@ -17,7 +17,7 @@ require (
 	modernc.org/libX11 v0.11.23
 	modernc.org/libc v1.66.10
 	modernc.org/libtcl9.0 v0.16.15
-	modernc.org/libtk9.0 v0.16.11
+	modernc.org/libtk9.0 v0.16.12
 	modernc.org/mathutil v1.7.1
 	modernc.org/memory v1.11.0
 	modernc.org/ngrab v0.1.0
@@ -41,8 +41,8 @@ require (
 	modernc.org/libXft v0.10.36 // indirect
 	modernc.org/libXrender v0.9.21 // indirect
 	modernc.org/libbsd v0.11.17 // indirect
-	modernc.org/libexpat v0.10.22 // indirect
-	modernc.org/libfontconfig v0.8.12 // indirect
+	modernc.org/libexpat v0.10.23 // indirect
+	modernc.org/libfontconfig v0.8.13 // indirect
 	modernc.org/libfreetype v0.9.25 // indirect
 	modernc.org/libmd v0.12.24 // indirect
 	modernc.org/libxcb v0.12.4 // indirect
