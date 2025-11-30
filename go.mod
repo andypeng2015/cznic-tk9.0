@@ -16,7 +16,7 @@ require (
 	modernc.org/knuth v0.5.5
 	modernc.org/libX11 v0.11.24
 	modernc.org/libc v1.67.1
-	modernc.org/libtcl9.0 v0.16.15
+	modernc.org/libtcl9.0 v0.17.0
 	modernc.org/libtk9.0 v0.16.13
 	modernc.org/mathutil v1.7.1
 	modernc.org/memory v1.11.0
@@ -46,7 +46,7 @@ require (
 	modernc.org/libfreetype v0.9.26 // indirect
 	modernc.org/libmd v0.12.24 // indirect
 	modernc.org/libxcb v0.12.5 // indirect
-	modernc.org/libz v0.16.23 // indirect
+	modernc.org/libz v0.17.0 // indirect
 	modernc.org/regexp v1.7.9 // indirect
 	modernc.org/sortutil v1.2.1 // indirect
 	modernc.org/strutil v1.2.1 // indirect
