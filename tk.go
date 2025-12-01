@@ -1996,7 +1996,27 @@ func (w *Window) Center() *Window {
 	if w == App {
 		autocenterDisabled = true
 	}
-	evalErr(fmt.Sprintf("tk::PlaceWindow %s center", w))
+
+	// Force Tk to flush pending events so geometry info is accurate
+	Update()
+
+	// Get screen dimensions
+	sw := atoi(WinfoScreenWidth(w))
+	sh := atoi(WinfoScreenHeight(w))
+
+	// Get current window dimensions
+	// Note: If testing at startup before the window is visible,
+	// you might need WinfoReqWidth(w) instead.
+	width := atoi(WinfoWidth(w))
+	height := atoi(WinfoHeight(w))
+
+	// Calculate center
+	x := (sw - width) / 2
+	y := (sh - height) / 2
+
+	// Apply geometry directly without hiding the window
+	// This moves the window to x,y while preserving current width/height
+	WmGeometry(w, fmt.Sprintf("+%d+%d", x, y))
 	return w
 }
 
