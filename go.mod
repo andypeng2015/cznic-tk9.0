@@ -14,7 +14,7 @@ require (
 	golang.org/x/sys v0.37.0
 	modernc.org/fileutil v1.3.40
 	modernc.org/knuth v0.5.5
-	modernc.org/libX11 v0.11.24
+	modernc.org/libX11 v0.11.25
 	modernc.org/libc v1.67.1
 	modernc.org/libtcl9.0 v0.17.0
 	modernc.org/libtk9.0 v0.17.0
@@ -37,7 +37,7 @@ require (
 	modernc.org/fsm v1.3.2 // indirect
 	modernc.org/gc/v3 v3.1.1 // indirect
 	modernc.org/libXau v0.9.19 // indirect
-	modernc.org/libXdmcp v0.12.20 // indirect
+	modernc.org/libXdmcp v0.12.21 // indirect
 	modernc.org/libXft v0.10.41 // indirect
 	modernc.org/libXrender v0.9.23 // indirect
 	modernc.org/libbsd v0.11.17 // indirect
@@ -45,7 +45,7 @@ require (
 	modernc.org/libfontconfig v0.8.13 // indirect
 	modernc.org/libfreetype v0.9.27 // indirect
 	modernc.org/libmd v0.12.24 // indirect
-	modernc.org/libxcb v0.12.5 // indirect
+	modernc.org/libxcb v0.12.7 // indirect
 	modernc.org/libz v0.17.0 // indirect
 	modernc.org/regexp v1.7.9 // indirect
 	modernc.org/sortutil v1.2.1 // indirect
