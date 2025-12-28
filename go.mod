@@ -15,14 +15,14 @@ require (
 	modernc.org/fileutil v1.3.40
 	modernc.org/knuth v0.5.5
 	modernc.org/libX11 v0.11.25
-	modernc.org/libc v1.67.1
+	modernc.org/libc v1.67.2
 	modernc.org/libtcl9.0 v0.17.0
 	modernc.org/libtk9.0 v0.17.0
 	modernc.org/mathutil v1.7.1
 	modernc.org/memory v1.11.0
 	modernc.org/ngrab v0.1.0
 	modernc.org/opt v0.1.4
-	modernc.org/rec v0.3.5
+	modernc.org/rec v0.3.6
 	modernc.org/tcl9.0 v0.17.0
 )
 
