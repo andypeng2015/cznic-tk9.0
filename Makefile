@@ -245,26 +245,27 @@ lib_darwin: download
 # use gmake
 lib_freebsd: download
 	if [ "$(GOOS)" != "freebsd" ]; then exit 1 ; fi
-	rm -rf tcl9.0.1/ tk9.0.1/ Img-2.0.1/ embed/$(GOOS)/$(GOARCH)
+	rm -rf tcl9.0.3/ tk9.0.3/ Img-2.0.1/ embed/$(GOOS)/$(GOARCH)
 	mkdir -p embed/$(GOOS)/$(GOARCH)
 	tar xf $(TCL_TAR)
 	tar xf $(TK_TAR)
 	tar xf $(TK_IMG_TAR)
-	sh -c "cd tcl9.0.1/unix ; ./configure --disable-dll-unloading"
-	make -C tcl9.0.1/unix -j$(GOMAXPROCS)
-	cp -v tcl9.0.1/unix/*.so embed/$(GOOS)/$(GOARCH)
-	sh -c "cd tk9.0.1/unix ; ./configure --with-tcl=$(PWD)/tcl9.0.1/unix"
-	make -C tk9.0.1/unix -j$(GOMAXPROCS)
-	cp -v tk9.0.1/unix/*.so tk9.0.1/unix/libtk9.0.1.zip embed/$(GOOS)/$(GOARCH)
-	sh -c "cd Img-2.0.1 ; ./configure --with-tcl=$(PWD)/tcl9.0.1/unix  --with-tk=$(PWD)/tk9.0.1/unix"
-	make -C Img-2.0.1 -j$(GOMAXPROCS)
+	sh -c "cd tcl9.0.3/unix ; ./configure --disable-dll-unloading"
+	gmake -C tcl9.0.3/unix -j$(GOMAXPROCS)
+	cp -v tcl9.0.3/unix/*.so embed/$(GOOS)/$(GOARCH)
+	sh -c "cd tk9.0.3/unix ; ./configure --with-tcl=$(PWD)/tcl9.0.3/unix"
+	gmake -C tk9.0.3/unix -j$(GOMAXPROCS)
+	cp -v tk9.0.3/unix/*.so tk9.0.3/unix/libtk9.0.3.zip embed/$(GOOS)/$(GOARCH)
+	sh -c "cd Img-2.0.1 ; ./configure --with-tcl=$(PWD)/tcl9.0.3/unix  --with-tk=$(PWD)/tk9.0.3/unix"
+	gmake -C Img-2.0.1 -j$(GOMAXPROCS)
 	find Img-2.0.1 -name \*.so -exec cp {} embed/$(GOOS)/$(GOARCH) \;
 	go run internal/shasig.go - tk_$(GOOS)_$(GOARCH).go
 	gofmt -l -s -w tk_$(GOOS)_$(GOARCH).go
 	zip -j embed/$(GOOS)/$(GOARCH)/lib.zip.tmp embed/$(GOOS)/$(GOARCH)/*
 	rm -f embed/$(GOOS)/$(GOARCH)/*.so embed/$(GOOS)/$(GOARCH)/*.zip
 	mv embed/$(GOOS)/$(GOARCH)/lib.zip.tmp embed/$(GOOS)/$(GOARCH)/lib.zip
-	rm -rf tcl9.0.1/ tk9.0.1/ Img-2.0.1/
+	cp -v tcl9.0.3/unix/libtcl9.0.3.zip embed/$(GOOS)/$(GOARCH)/tcl_library.zip
+	rm -rf tcl9.0.3/ tk9.0.3/ Img-2.0.1/
 	go build -v
 	git status
 
