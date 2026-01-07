@@ -32,6 +32,9 @@ var moreDLLs = []*dllInfo{
 //go:embed embed/linux/arm64/lib.zip
 var libZip []byte
 
+//go:embed embed/linux/arm64/tcl_library.zip
+var libTcl []byte
+
 // Keep last for internal/shasig.go to update.
 var shasig = map[string]string{
 	"libtcl9.0.so":               "5e3bc6ef81a9d50bda00f4963ba2dcbd32931d3906fb2e34ff1f759bb23dddca",

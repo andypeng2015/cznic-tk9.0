@@ -102,6 +102,16 @@ func lazyInit() {
 	setDefaults()
 }
 
+const (
+	libTclMountPoint = "/tcl"
+	libTkMountPoint  = "/tk"
+)
+
+var (
+	tclMount = []byte(libTclMountPoint + "\x00")
+	tkMount  = []byte(libTkMountPoint + "\x00")
+)
+
 func bindLibs(cacheDir string) {
 	var wd string
 	if wd, Error = os.Getwd(); Error != nil {
@@ -124,7 +134,7 @@ func bindLibs(cacheDir string) {
 		return
 	}
 
-	var tclCreateInterpProc, tclInitProc, tkInitProc uintptr
+	var tclCreateInterpProc, tclInitProc, tkInitProc, mountBufProc uintptr
 	if tclCreateInterpProc, Error = purego.Dlsym(tclBinHandle, "Tcl_CreateInterp"); Error != nil {
 		return
 	}
@@ -190,13 +200,26 @@ func bindLibs(cacheDir string) {
 		return
 	}
 
+	if mountBufProc, Error = purego.Dlsym(tclBinHandle, "TclZipfs_MountBuffer"); Error != nil {
+		return
+	}
+
+	if r, _, _ := purego.SyscallN(mountBufProc, interp, uintptr(unsafe.Pointer(&libTcl[0])), uintptr(len(libTcl)), uintptr(unsafe.Pointer(&tclMount[0])), 0); r != tcl_ok {
+		Error = fmt.Errorf("failed to mount Tcl library")
+		return
+	}
+
+	if _, Error = eval(fmt.Sprintf("set tcl_library //zipfs:%s/tcl_library", libTclMountPoint)); Error != nil {
+		return
+	}
+
 	if r, _, _ := purego.SyscallN(tclInitProc, interp); r != tcl_ok {
-		Error = fmt.Errorf("failed to initialize the Tcl interpreter")
+		Error = fmt.Errorf("failed to initialize the Tcl interpreter: %s", tclResult())
 		return
 	}
 
 	if goos == "darwin" {
-		if _, Error := eval("set tcl_interactive 0"); Error != nil {
+		if _, Error = eval("set tcl_interactive 0"); Error != nil {
 			return
 		}
 	}

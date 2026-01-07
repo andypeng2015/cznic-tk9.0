@@ -32,6 +32,9 @@ var moreDLLs = []*dllInfo{
 //go:embed embed/darwin/arm64/lib.zip
 var libZip []byte
 
+//go:embed embed/darwin/arm64/tcl_library.zip
+var libTcl []byte
+
 // Keep last for internal/shasig.go to update.
 var shasig = map[string]string{
 	"libtcl9.0.dylib":               "3ff7244441b91539315f7e25a4eb177eefe5d68277df4c1ad9fa946c873564c2",

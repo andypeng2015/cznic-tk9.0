@@ -5,9 +5,9 @@
 .PHONY:	all clean edit editor test work w65 lib_win lib_linux_ccgo lib_linux_purego \
 	lib_darwin lib_freebsd lib_openbsd build_all_targets demo examples xvfb
 
-TCL_TAR = tcl-core9.0.1-src.tar.gz
+TCL_TAR = tcl-core9.0.3-src.tar.gz
 TCL_TAR_URL = http://prdownloads.sourceforge.net/tcl/$(TCL_TAR)
-TK_TAR = tk9.0.1-src.tar.gz
+TK_TAR = tk9.0.3-src.tar.gz
 TK_TAR_URL = http://prdownloads.sourceforge.net/tcl/$(TK_TAR)
 TK_IMG_TAR = Img-2.0.1.tar.gz
 TK_IMG_URL = http://prdownloads.sourceforge.net/tkimg/$(TK_IMG_TAR)
@@ -193,18 +193,18 @@ lib_linux_ccgo: download
 
 lib_linux_purego: download
 	if [ "$(GOOS)" != "linux" ]; then exit 1 ; fi
-	rm -rf tcl9.0.1/ tk9.0.1/ Img-2.0.1/ embed/$(GOOS)/$(GOARCH)
+	rm -rf tcl9.0.3/ tk9.0.3/ Img-2.0.1/ embed/$(GOOS)/$(GOARCH)
 	mkdir -p embed/$(GOOS)/$(GOARCH)
 	tar xf $(TCL_TAR)
 	tar xf $(TK_TAR)
 	tar xf $(TK_IMG_TAR)
-	sh -c "cd tcl9.0.1/unix ; ./configure --disable-dll-unloading"
-	make -C tcl9.0.1/unix -j$(GOMAXPROCS)
-	cp -v tcl9.0.1/unix/*.so embed/$(GOOS)/$(GOARCH)
-	sh -c "cd tk9.0.1/unix ; ./configure --with-tcl=$(PWD)/tcl9.0.1/unix"
-	make -C tk9.0.1/unix -j$(GOMAXPROCS)
-	cp -v tk9.0.1/unix/*.so tk9.0.1/unix/libtk9.0.1.zip embed/$(GOOS)/$(GOARCH)
-	sh -c "cd Img-2.0.1 ; ./configure --with-tcl=$(PWD)/tcl9.0.1/unix  --with-tk=$(PWD)/tk9.0.1/unix"
+	sh -c "cd tcl9.0.3/unix ; ./configure --disable-dll-unloading"
+	make -C tcl9.0.3/unix -j$(GOMAXPROCS)
+	cp -v tcl9.0.3/unix/*.so embed/$(GOOS)/$(GOARCH)
+	sh -c "cd tk9.0.3/unix ; ./configure --with-tcl=$(PWD)/tcl9.0.3/unix"
+	make -C tk9.0.3/unix -j$(GOMAXPROCS)
+	cp -v tk9.0.3/unix/*.so tk9.0.3/unix/libtk9.0.3.zip embed/$(GOOS)/$(GOARCH)
+	sh -c "cd Img-2.0.1 ; ./configure --with-tcl=$(PWD)/tcl9.0.3/unix  --with-tk=$(PWD)/tk9.0.3/unix"
 	make -C Img-2.0.1 -j$(GOMAXPROCS)
 	find Img-2.0.1 -name \*.so -exec cp {} embed/$(GOOS)/$(GOARCH) \;
 	go run internal/shasig.go - tk_$(GOOS)_$(GOARCH).go
@@ -212,7 +212,8 @@ lib_linux_purego: download
 	zip -j embed/$(GOOS)/$(GOARCH)/lib.zip.tmp embed/$(GOOS)/$(GOARCH)/*
 	rm -f embed/$(GOOS)/$(GOARCH)/*.so embed/$(GOOS)/$(GOARCH)/*.zip
 	mv embed/$(GOOS)/$(GOARCH)/lib.zip.tmp embed/$(GOOS)/$(GOARCH)/lib.zip
-	rm -rf tcl9.0.1/ tk9.0.1/ Img-2.0.1/
+	cp -v tcl9.0.3/unix/libtcl9.0.3.zip embed/$(GOOS)/$(GOARCH)/tcl_library.zip
+	rm -rf tcl9.0.3/ tk9.0.3/ Img-2.0.1/
 	go build -v
 	git status
 
