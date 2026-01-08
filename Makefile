@@ -93,19 +93,19 @@ lib_win: lib_win64 lib_win32 lib_winarm64
 lib_win64: download
 	if [ "$(GOOS)" != "linux" ]; then exit 1 ; fi
 	if [ "$(GOARCH)" != "amd64" ]; then exit 1 ; fi
-	rm -rf tcl9.0.1/ tk9.0.1/ Img-2.0.1/ $(WIN64)
+	rm -rf tcl9.0.3/ tk9.0.3/ Img-2.0.1/ $(WIN64)
 	mkdir -p $(WIN64)
 	tar xf $(TCL_TAR)
 	tar xf $(TK_TAR)
 	tar xf $(TK_IMG_TAR)
 	patch Img-2.0.1/tiff/tiff.c internal/tiff.c.patch
-	sh -c "cd tcl9.0.1/win ; ./configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32"
-	make -C tcl9.0.1/win -j$(GOMAXPROCS)
-	cp -v tcl9.0.1/win/*.dll $(WIN64)
-	sh -c "cd tk9.0.1/win ; ./configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32 --with-tcl=$(PWD)/tcl9.0.1/win"
-	make -C tk9.0.1/win -j$(GOMAXPROCS)
-	cp -v tk9.0.1/win/tcl9tk90.dll tk9.0.1/win/libtk9.0.1.zip $(WIN64)
-	sh -c "cd Img-2.0.1 ; ./configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32 --with-tcl=$(PWD)/tcl9.0.1/win  --with-tk=$(PWD)/tk9.0.1/win"
+	sh -c "cd tcl9.0.3/win ; ./configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32"
+	make -C tcl9.0.3/win -j$(GOMAXPROCS)
+	cp -v tcl9.0.3/win/*.dll $(WIN64)
+	sh -c "cd tk9.0.3/win ; ./configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32 --with-tcl=$(PWD)/tcl9.0.3/win"
+	make -C tk9.0.3/win -j$(GOMAXPROCS)
+	cp -v tk9.0.3/win/tcl9tk90.dll tk9.0.3/win/libtk9.0.3.zip $(WIN64)
+	sh -c "cd Img-2.0.1 ; ./configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32 --with-tcl=$(PWD)/tcl9.0.3/win  --with-tk=$(PWD)/tk9.0.3/win"
 	make -C Img-2.0.1 -j$(GOMAXPROCS)
 	find Img-2.0.1 -name \*.dll -exec cp {} $(WIN64) \;
 	go run internal/shasig.go -goos=windows -goarch=amd64 tk_windows_amd64.go
@@ -113,26 +113,26 @@ lib_win64: download
 	zip -j $(WIN64)/lib.zip.tmp $(WIN64)/*.dll $(WIN64)/*.zip
 	rm -f $(WIN64)/*.dll $(WIN64)/*.zip
 	mv $(WIN64)/lib.zip.tmp $(WIN64)/lib.zip
-	rm -rf tcl9.0.1/ tk9.0.1/ Img-2.0.1/
+	rm -rf tcl9.0.3/ tk9.0.3/ Img-2.0.1/
 	GOOS=windows GOARCH=amd64 go build -v
 	git status
 
 lib_win32: download
 	if [ "$(GOOS)" != "linux" ]; then exit 1 ; fi
 	if [ "$(GOARCH)" != "amd64" ]; then exit 1 ; fi
-	rm -rf tcl9.0.1/ tk9.0.1/ Img-2.0.1/ $(WIN32)
+	rm -rf tcl9.0.3/ tk9.0.3/ Img-2.0.1/ $(WIN32)
 	mkdir -p $(WIN32)
 	tar xf $(TCL_TAR)
 	tar xf $(TK_TAR)
 	tar xf $(TK_IMG_TAR)
 	patch Img-2.0.1/tiff/tiff.c internal/tiff.c.patch
-	sh -c "cd tcl9.0.1/win ; ./configure --build=x86_64-linux-gnu --host=i686-w64-mingw32"
-	make -C tcl9.0.1/win -j$(GOMAXPROCS)
-	cp -v tcl9.0.1/win/*.dll $(WIN32)
-	sh -c "cd tk9.0.1/win ; ./configure --build=x86_64-linux-gnu --host=i686-w64-mingw32 --with-tcl=$(PWD)/tcl9.0.1/win"
-	make -C tk9.0.1/win -j$(GOMAXPROCS)
-	cp -v tk9.0.1/win/tcl9tk90.dll tk9.0.1/win/libtk9.0.1.zip $(WIN32)
-	sh -c "cd Img-2.0.1 ; ./configure --build=x86_64-linux-gnu --host=i686-w64-mingw32 --with-tcl=$(PWD)/tcl9.0.1/win  --with-tk=$(PWD)/tk9.0.1/win"
+	sh -c "cd tcl9.0.3/win ; ./configure --build=x86_64-linux-gnu --host=i686-w64-mingw32"
+	make -C tcl9.0.3/win -j$(GOMAXPROCS)
+	cp -v tcl9.0.3/win/*.dll $(WIN32)
+	sh -c "cd tk9.0.3/win ; ./configure --build=x86_64-linux-gnu --host=i686-w64-mingw32 --with-tcl=$(PWD)/tcl9.0.3/win"
+	make -C tk9.0.3/win -j$(GOMAXPROCS)
+	cp -v tk9.0.3/win/tcl9tk90.dll tk9.0.3/win/libtk9.0.3.zip $(WIN32)
+	sh -c "cd Img-2.0.1 ; ./configure --build=x86_64-linux-gnu --host=i686-w64-mingw32 --with-tcl=$(PWD)/tcl9.0.3/win  --with-tk=$(PWD)/tk9.0.3/win"
 	make -C Img-2.0.1 -j$(GOMAXPROCS)
 	find Img-2.0.1 -name \*.dll -exec cp {} $(WIN32) \;
 	go run internal/shasig.go -goos=windows -goarch=386 tk_windows_386.go
@@ -140,27 +140,27 @@ lib_win32: download
 	zip -j $(WIN32)/lib.zip.tmp $(WIN32)/*.dll $(WIN32)/*.zip
 	rm -f $(WIN32)/*.dll $(WIN32)/*.zip
 	mv $(WIN32)/lib.zip.tmp $(WIN32)/lib.zip
-	rm -rf tcl9.0.1/ tk9.0.1/ Img-2.0.1/
+	rm -rf tcl9.0.3/ tk9.0.3/ Img-2.0.1/
 	GOOS=windows GOARCH=386 go build -v
 	git status
 
 lib_winarm64: download
 	if [ "$(GOOS)" != "linux" ]; then exit 1 ; fi
 	if [ "$(GOARCH)" != "amd64" ]; then exit 1 ; fi
-	rm -rf tcl9.0.1/ tk9.0.1/ Img-2.0.1/ $(WINARM64)
+	rm -rf tcl9.0.3/ tk9.0.3/ Img-2.0.1/ $(WINARM64)
 	mkdir -p $(WINARM64)
 	tar xf $(TCL_TAR)
 	tar xf $(TK_TAR)
 	tar xf $(TK_IMG_TAR)
 	patch Img-2.0.1/tiff/tiff.c internal/tiff.c.patch
 	patch Img-2.0.1/base/tkimg.h internal/tkimg.h.patch
-	sh -c "cd tcl9.0.1/win ; ./configure --build=x86_64-linux-gnu --host=aarch64-w64-mingw32 --enable-64bit=arm64"
-	make -C tcl9.0.1/win -j$(GOMAXPROCS)
-	cp -v tcl9.0.1/win/*.dll $(WINARM64)
-	sh -c "cd tk9.0.1/win ; ./configure --build=x86_64-linux-gnu --host=aarch64-w64-mingw32 --enable-64bit=arm64 --with-tcl=$(PWD)/tcl9.0.1/win"
-	make -C tk9.0.1/win -j$(GOMAXPROCS)
-	cp -v tk9.0.1/win/tcl9tk90.dll tk9.0.1/win/libtk9.0.1.zip $(WINARM64)
-	sh -c "cd Img-2.0.1 ; ./configure --build=x86_64-linux-gnu --host=aarch64-w64-mingw32 --enable-64bit=arm64 --with-tcl=$(PWD)/tcl9.0.1/win  --with-tk=$(PWD)/tk9.0.1/win"
+	sh -c "cd tcl9.0.3/win ; ./configure --build=x86_64-linux-gnu --host=aarch64-w64-mingw32 --enable-64bit=arm64"
+	make -C tcl9.0.3/win -j$(GOMAXPROCS)
+	cp -v tcl9.0.3/win/*.dll $(WINARM64)
+	sh -c "cd tk9.0.3/win ; ./configure --build=x86_64-linux-gnu --host=aarch64-w64-mingw32 --enable-64bit=arm64 --with-tcl=$(PWD)/tcl9.0.3/win"
+	make -C tk9.0.3/win -j$(GOMAXPROCS)
+	cp -v tk9.0.3/win/tcl9tk90.dll tk9.0.3/win/libtk9.0.3.zip $(WINARM64)
+	sh -c "cd Img-2.0.1 ; ./configure --build=x86_64-linux-gnu --host=aarch64-w64-mingw32 --enable-64bit=arm64 --with-tcl=$(PWD)/tcl9.0.3/win  --with-tk=$(PWD)/tk9.0.3/win"
 	make -C Img-2.0.1 -j$(GOMAXPROCS)
 	find Img-2.0.1 -name \*.dll -exec cp {} $(WINARM64) \;
 	go run internal/shasig.go -goos=windows -goarch=arm64 tk_windows_arm64.go
@@ -168,7 +168,7 @@ lib_winarm64: download
 	zip -j $(WINARM64)/lib.zip.tmp $(WINARM64)/*.dll $(WINARM64)/*.zip
 	rm -f $(WINARM64)/*.dll $(WINARM64)/*.zip
 	mv $(WINARM64)/lib.zip.tmp $(WINARM64)/lib.zip
-	rm -rf tcl9.0.1/ tk9.0.1/ Img-2.0.1/
+	rm -rf tcl9.0.3/ tk9.0.3/ Img-2.0.1/
 	GOOS=windows GOARCH=arm64 go build -v
 	git status
 
