@@ -223,6 +223,7 @@ lib_darwin: download
 	mkdir -p embed/$(GOOS)/$(GOARCH)
 	tar xf $(TCL_TAR)
 	tar xf $(TK_TAR)
+	sed -i '' 's/set pct \[expr {\[tk scaling\] \* 75}\]/set s [tk scaling]; if {$$s eq "NaN"} {set s 1.0}; set pct [expr {$$s * 75}]/' tk9.0.3/library/scaling.tcl
 	tar xf $(TK_IMG_TAR)
 	sh -c "cd tcl9.0.3/unix ; ./configure"
 	make -C tcl9.0.3/unix -j$(GOMAXPROCS)
