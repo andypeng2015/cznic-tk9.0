@@ -53,4 +53,4 @@ require (
 	modernc.org/token v1.1.0 // indirect
 )
 
-replace github.com/ebitengine/purego v0.8.4 => gitlab.com/cznic/purego v0.9.1
+replace github.com/ebitengine/purego v0.9.1 => gitlab.com/cznic/purego v0.9.1
