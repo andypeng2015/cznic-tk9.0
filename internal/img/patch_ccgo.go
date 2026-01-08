@@ -2,7 +2,7 @@
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file.
 
-//go:build linux && (386 || arm || loong64 || ppc64le || riscv64 || s390x)
+//go:build linux && (386 || arm || loong64 || ppc64le || riscv64 || s390x || amd64 && tk.purego)
 
 package img
 

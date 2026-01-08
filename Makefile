@@ -180,8 +180,8 @@ lib_linux_ccgo: download
 	patch Img-2.0.1/compat/libpng/pngpriv.h internal/pngpriv.h.patch
 	patch Img-2.0.1/compat/libtiff/libtiff/tif_dirinfo.c internal/tif_dirinfo.c.patch
 	sh -c "cd Img-2.0.1 ; ./configure \
-		--with-tcl=$(HOME)/.config/ccgo/v4/libtcl9.0/linux/$(GOARCH)/tcl9.0.1/unix/ \
-		--with-tk=$(HOME)/.config/ccgo/v4/libtk9.0/linux/$(GOARCH)/tk9.0.1/unix/"
+		--with-tcl=$(HOME)/.config/ccgo/v4/libtcl9.0/linux/$(GOARCH)/tcl9.0.3/unix/ \
+		--with-tk=$(HOME)/.config/ccgo/v4/libtk9.0/linux/$(GOARCH)/tk9.0.3/unix/"
 	ccgo \
 		-ignore-unsupported-alignment \
 		-exec make -C Img-2.0.1 -j$(GOMAXPROCS)
