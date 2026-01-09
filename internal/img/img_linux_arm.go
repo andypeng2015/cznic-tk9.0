@@ -1,4 +1,4 @@
-// Code generated for linux/arm by 'ccgo Img-2.0.1/base/tkimgIO.o.go Img-2.0.1/base/tkimgMap.o.go Img-2.0.1/base/tkimg.o.go Img-2.0.1/base/tkimgStubInit.o.go Img-2.0.1/base/tkimgStubLib.o.go Img-2.0.1/base/tkimgUtils.o.go Img-2.0.1/bmp/bmp.o.go Img-2.0.1/dted/dted.o.go Img-2.0.1/flir/flir.o.go Img-2.0.1/gif/gif.o.go Img-2.0.1/ico/ico.o.go Img-2.0.1/jpeg/jpeg.o.go Img-2.0.1/libjpeg/jaricom.o.go Img-2.0.1/libjpeg/jcapimin.o.go Img-2.0.1/libjpeg/jcapistd.o.go Img-2.0.1/libjpeg/jcarith.o.go Img-2.0.1/libjpeg/jccoefct.o.go Img-2.0.1/libjpeg/jccolor.o.go Img-2.0.1/libjpeg/jcdctmgr.o.go Img-2.0.1/libjpeg/jcinit.o.go Img-2.0.1/libjpeg/jcmainct.o.go Img-2.0.1/libjpeg/jcmarker.o.go Img-2.0.1/libjpeg/jcmaster.o.go Img-2.0.1/libjpeg/jcomapi.o.go Img-2.0.1/libjpeg/jcparam.o.go Img-2.0.1/libjpeg/jcprepct.o.go Img-2.0.1/libjpeg/jcsample.o.go Img-2.0.1/libjpeg/jctrans.o.go Img-2.0.1/libjpeg/jdapimin.o.go Img-2.0.1/libjpeg/jdapistd.o.go Img-2.0.1/libjpeg/jdarith.o.go Img-2.0.1/libjpeg/jdatadst.o.go Img-2.0.1/libjpeg/jdatasrc.o.go Img-2.0.1/libjpeg/jdcoefct.o.go Img-2.0.1/libjpeg/jdcolor.o.go Img-2.0.1/libjpeg/jddctmgr.o.go Img-2.0.1/libjpeg/jdhuff.o.go Img-2.0.1/libjpeg/jdinput.o.go Img-2.0.1/libjpeg/jdmainct.o.go Img-2.0.1/libjpeg/jdmarker.o.go Img-2.0.1/libjpeg/jdmaster.o.go Img-2.0.1/libjpeg/jdmerge.o.go Img-2.0.1/libjpeg/jdpostct.o.go Img-2.0.1/libjpeg/jdsample.o.go Img-2.0.1/libjpeg/jdtrans.o.go Img-2.0.1/libjpeg/jerror.o.go Img-2.0.1/libjpeg/jfdctflt.o.go Img-2.0.1/libjpeg/jfdctfst.o.go Img-2.0.1/libjpeg/jfdctint.o.go Img-2.0.1/libjpeg/jchuff.o.go Img-2.0.1/libjpeg/jidctflt.o.go Img-2.0.1/libjpeg/jidctfst.o.go Img-2.0.1/libjpeg/jidctint.o.go Img-2.0.1/libjpeg/jmemansi.o.go Img-2.0.1/libjpeg/jmemmgr.o.go Img-2.0.1/libjpeg/jpegtcl.o.go Img-2.0.1/libjpeg/jpegtclStubInit.o.go Img-2.0.1/libjpeg/jpegtclStubLib.o.go Img-2.0.1/libjpeg/jquant1.o.go Img-2.0.1/libjpeg/jquant2.o.go Img-2.0.1/libjpeg/jutils.o.go Img-2.0.1/libpng/arm_init.o.go Img-2.0.1/libpng/filter_neon_intrinsics.o.go Img-2.0.1/libpng/palette_neon_intrinsics.o.go Img-2.0.1/libpng/pngerror.o.go Img-2.0.1/libpng/pngget.o.go Img-2.0.1/libpng/pngmem.o.go Img-2.0.1/libpng/png.o.go Img-2.0.1/libpng/pngpread.o.go Img-2.0.1/libpng/pngread.o.go Img-2.0.1/libpng/pngrio.o.go Img-2.0.1/libpng/pngrtran.o.go Img-2.0.1/libpng/pngrutil.o.go Img-2.0.1/libpng/pngset.o.go Img-2.0.1/libpng/pngtcl.o.go Img-2.0.1/libpng/pngtclStubInit.o.go Img-2.0.1/libpng/pngtclStubLib.o.go Img-2.0.1/libpng/pngtrans.o.go Img-2.0.1/libpng/pngwio.o.go Img-2.0.1/libpng/pngwrite.o.go Img-2.0.1/libpng/pngwtran.o.go Img-2.0.1/libpng/pngwutil.o.go Img-2.0.1/libtiff/tif_aux.o.go Img-2.0.1/libtiff/tif_close.o.go Img-2.0.1/libtiff/tif_codec.o.go Img-2.0.1/libtiff/tif_color.o.go Img-2.0.1/libtiff/tif_compress.o.go Img-2.0.1/libtiff/tif_dirinfo.o.go Img-2.0.1/libtiff/tif_dir.o.go Img-2.0.1/libtiff/tif_dirread.o.go Img-2.0.1/libtiff/tif_dirwrite.o.go Img-2.0.1/libtiff/tif_dumpmode.o.go Img-2.0.1/libtiff/tif_error.o.go Img-2.0.1/libtiff/tif_extension.o.go Img-2.0.1/libtiff/tif_fax3.o.go Img-2.0.1/libtiff/tif_fax3sm.o.go Img-2.0.1/libtiff/tif_flush.o.go Img-2.0.1/libtiff/tifftcl.o.go Img-2.0.1/libtiff/tifftclStubInit.o.go Img-2.0.1/libtiff/tifftclStubLib.o.go Img-2.0.1/libtiff/tif_getimage.o.go Img-2.0.1/libtiff/tif_hash_set.o.go Img-2.0.1/libtiff/tif_luv.o.go Img-2.0.1/libtiff/tif_lzw.o.go Img-2.0.1/libtiff/tif_next.o.go Img-2.0.1/libtiff/tif_open.o.go Img-2.0.1/libtiff/tif_packbits.o.go Img-2.0.1/libtiff/tif_predict.o.go Img-2.0.1/libtiff/tif_print.o.go Img-2.0.1/libtiff/tif_read.o.go Img-2.0.1/libtiff/tif_strip.o.go Img-2.0.1/libtiff/tif_swab.o.go Img-2.0.1/libtiff/tif_thunder.o.go Img-2.0.1/libtiff/tif_tile.o.go Img-2.0.1/libtiff/tif_unix.o.go Img-2.0.1/libtiff/tif_version.o.go Img-2.0.1/libtiff/tif_warning.o.go Img-2.0.1/libtiff/tif_write.o.go Img-2.0.1/pcx/pcx.o.go Img-2.0.1/pixmap/pixmap.o.go Img-2.0.1/pixmap/pixmapUnix.o.go Img-2.0.1/png/png.o.go Img-2.0.1/ppm/ppm.o.go Img-2.0.1/ps/ps.o.go Img-2.0.1/raw/raw.o.go Img-2.0.1/sgi/sgi.o.go Img-2.0.1/sun/sun.o.go Img-2.0.1/tga/tga.o.go Img-2.0.1/tiff/tiffJpeg.o.go Img-2.0.1/tiff/tiff.o.go Img-2.0.1/tiff/tiffPixar.o.go Img-2.0.1/tiff/tiffZip.o.go Img-2.0.1/window/window.o.go Img-2.0.1/xbm/xbm.o.go Img-2.0.1/xpm/xpm.o.go Img-2.0.1/zlib/adler32.o.go Img-2.0.1/zlib/compress.o.go Img-2.0.1/zlib/crc32.o.go Img-2.0.1/zlib/deflate.o.go Img-2.0.1/zlib/gzclose.o.go Img-2.0.1/zlib/gzlib.o.go Img-2.0.1/zlib/gzread.o.go Img-2.0.1/zlib/gzwrite.o.go Img-2.0.1/zlib/infback.o.go Img-2.0.1/zlib/inffast.o.go Img-2.0.1/zlib/inflate.o.go Img-2.0.1/zlib/inftrees.o.go Img-2.0.1/zlib/trees.o.go Img-2.0.1/zlib/uncompr.o.go Img-2.0.1/zlib/zlibtcl.o.go Img-2.0.1/zlib/zlibtclStubInit.o.go Img-2.0.1/zlib/zlibtclStubLib.o.go Img-2.0.1/zlib/zutil.o.go /home/jnml/.config/ccgo/v4/libtcl9.0/linux/arm/tcl9.0.1/unix/tclStubLib.o /home/jnml/.config/ccgo/v4/libtk9.0/linux/arm/tk9.0.1/unix/tkStubLib.o --package-name img --prefix-external=X --prefix-field=F --prefix-static-internal=_ --prefix-static-none=_ --prefix-tagged-struct=T --prefix-tagged-union=T --prefix-typename=T --prefix-undefined=_ -ignore-link-errors -lX11 -o internal/img/img_linux_arm.go', DO NOT EDIT.
+// Code generated for linux/arm by 'ccgo Img-2.0.1/base/tkimgIO.o.go Img-2.0.1/base/tkimgMap.o.go Img-2.0.1/base/tkimg.o.go Img-2.0.1/base/tkimgStubInit.o.go Img-2.0.1/base/tkimgStubLib.o.go Img-2.0.1/base/tkimgUtils.o.go Img-2.0.1/bmp/bmp.o.go Img-2.0.1/dted/dted.o.go Img-2.0.1/flir/flir.o.go Img-2.0.1/gif/gif.o.go Img-2.0.1/ico/ico.o.go Img-2.0.1/jpeg/jpeg.o.go Img-2.0.1/libjpeg/jaricom.o.go Img-2.0.1/libjpeg/jcapimin.o.go Img-2.0.1/libjpeg/jcapistd.o.go Img-2.0.1/libjpeg/jcarith.o.go Img-2.0.1/libjpeg/jccoefct.o.go Img-2.0.1/libjpeg/jccolor.o.go Img-2.0.1/libjpeg/jcdctmgr.o.go Img-2.0.1/libjpeg/jcinit.o.go Img-2.0.1/libjpeg/jcmainct.o.go Img-2.0.1/libjpeg/jcmarker.o.go Img-2.0.1/libjpeg/jcmaster.o.go Img-2.0.1/libjpeg/jcomapi.o.go Img-2.0.1/libjpeg/jcparam.o.go Img-2.0.1/libjpeg/jcprepct.o.go Img-2.0.1/libjpeg/jcsample.o.go Img-2.0.1/libjpeg/jctrans.o.go Img-2.0.1/libjpeg/jdapimin.o.go Img-2.0.1/libjpeg/jdapistd.o.go Img-2.0.1/libjpeg/jdarith.o.go Img-2.0.1/libjpeg/jdatadst.o.go Img-2.0.1/libjpeg/jdatasrc.o.go Img-2.0.1/libjpeg/jdcoefct.o.go Img-2.0.1/libjpeg/jdcolor.o.go Img-2.0.1/libjpeg/jddctmgr.o.go Img-2.0.1/libjpeg/jdhuff.o.go Img-2.0.1/libjpeg/jdinput.o.go Img-2.0.1/libjpeg/jdmainct.o.go Img-2.0.1/libjpeg/jdmarker.o.go Img-2.0.1/libjpeg/jdmaster.o.go Img-2.0.1/libjpeg/jdmerge.o.go Img-2.0.1/libjpeg/jdpostct.o.go Img-2.0.1/libjpeg/jdsample.o.go Img-2.0.1/libjpeg/jdtrans.o.go Img-2.0.1/libjpeg/jerror.o.go Img-2.0.1/libjpeg/jfdctflt.o.go Img-2.0.1/libjpeg/jfdctfst.o.go Img-2.0.1/libjpeg/jfdctint.o.go Img-2.0.1/libjpeg/jchuff.o.go Img-2.0.1/libjpeg/jidctflt.o.go Img-2.0.1/libjpeg/jidctfst.o.go Img-2.0.1/libjpeg/jidctint.o.go Img-2.0.1/libjpeg/jmemansi.o.go Img-2.0.1/libjpeg/jmemmgr.o.go Img-2.0.1/libjpeg/jpegtcl.o.go Img-2.0.1/libjpeg/jpegtclStubInit.o.go Img-2.0.1/libjpeg/jpegtclStubLib.o.go Img-2.0.1/libjpeg/jquant1.o.go Img-2.0.1/libjpeg/jquant2.o.go Img-2.0.1/libjpeg/jutils.o.go Img-2.0.1/libpng/arm_init.o.go Img-2.0.1/libpng/filter_neon_intrinsics.o.go Img-2.0.1/libpng/palette_neon_intrinsics.o.go Img-2.0.1/libpng/pngerror.o.go Img-2.0.1/libpng/pngget.o.go Img-2.0.1/libpng/pngmem.o.go Img-2.0.1/libpng/png.o.go Img-2.0.1/libpng/pngpread.o.go Img-2.0.1/libpng/pngread.o.go Img-2.0.1/libpng/pngrio.o.go Img-2.0.1/libpng/pngrtran.o.go Img-2.0.1/libpng/pngrutil.o.go Img-2.0.1/libpng/pngset.o.go Img-2.0.1/libpng/pngtcl.o.go Img-2.0.1/libpng/pngtclStubInit.o.go Img-2.0.1/libpng/pngtclStubLib.o.go Img-2.0.1/libpng/pngtrans.o.go Img-2.0.1/libpng/pngwio.o.go Img-2.0.1/libpng/pngwrite.o.go Img-2.0.1/libpng/pngwtran.o.go Img-2.0.1/libpng/pngwutil.o.go Img-2.0.1/libtiff/tif_aux.o.go Img-2.0.1/libtiff/tif_close.o.go Img-2.0.1/libtiff/tif_codec.o.go Img-2.0.1/libtiff/tif_color.o.go Img-2.0.1/libtiff/tif_compress.o.go Img-2.0.1/libtiff/tif_dirinfo.o.go Img-2.0.1/libtiff/tif_dir.o.go Img-2.0.1/libtiff/tif_dirread.o.go Img-2.0.1/libtiff/tif_dirwrite.o.go Img-2.0.1/libtiff/tif_dumpmode.o.go Img-2.0.1/libtiff/tif_error.o.go Img-2.0.1/libtiff/tif_extension.o.go Img-2.0.1/libtiff/tif_fax3.o.go Img-2.0.1/libtiff/tif_fax3sm.o.go Img-2.0.1/libtiff/tif_flush.o.go Img-2.0.1/libtiff/tifftcl.o.go Img-2.0.1/libtiff/tifftclStubInit.o.go Img-2.0.1/libtiff/tifftclStubLib.o.go Img-2.0.1/libtiff/tif_getimage.o.go Img-2.0.1/libtiff/tif_hash_set.o.go Img-2.0.1/libtiff/tif_luv.o.go Img-2.0.1/libtiff/tif_lzw.o.go Img-2.0.1/libtiff/tif_next.o.go Img-2.0.1/libtiff/tif_open.o.go Img-2.0.1/libtiff/tif_packbits.o.go Img-2.0.1/libtiff/tif_predict.o.go Img-2.0.1/libtiff/tif_print.o.go Img-2.0.1/libtiff/tif_read.o.go Img-2.0.1/libtiff/tif_strip.o.go Img-2.0.1/libtiff/tif_swab.o.go Img-2.0.1/libtiff/tif_thunder.o.go Img-2.0.1/libtiff/tif_tile.o.go Img-2.0.1/libtiff/tif_unix.o.go Img-2.0.1/libtiff/tif_version.o.go Img-2.0.1/libtiff/tif_warning.o.go Img-2.0.1/libtiff/tif_write.o.go Img-2.0.1/pcx/pcx.o.go Img-2.0.1/pixmap/pixmap.o.go Img-2.0.1/pixmap/pixmapUnix.o.go Img-2.0.1/png/png.o.go Img-2.0.1/ppm/ppm.o.go Img-2.0.1/ps/ps.o.go Img-2.0.1/raw/raw.o.go Img-2.0.1/sgi/sgi.o.go Img-2.0.1/sun/sun.o.go Img-2.0.1/tga/tga.o.go Img-2.0.1/tiff/tiffJpeg.o.go Img-2.0.1/tiff/tiff.o.go Img-2.0.1/tiff/tiffPixar.o.go Img-2.0.1/tiff/tiffZip.o.go Img-2.0.1/window/window.o.go Img-2.0.1/xbm/xbm.o.go Img-2.0.1/xpm/xpm.o.go Img-2.0.1/zlib/adler32.o.go Img-2.0.1/zlib/compress.o.go Img-2.0.1/zlib/crc32.o.go Img-2.0.1/zlib/deflate.o.go Img-2.0.1/zlib/gzclose.o.go Img-2.0.1/zlib/gzlib.o.go Img-2.0.1/zlib/gzread.o.go Img-2.0.1/zlib/gzwrite.o.go Img-2.0.1/zlib/infback.o.go Img-2.0.1/zlib/inffast.o.go Img-2.0.1/zlib/inflate.o.go Img-2.0.1/zlib/inftrees.o.go Img-2.0.1/zlib/trees.o.go Img-2.0.1/zlib/uncompr.o.go Img-2.0.1/zlib/zlibtcl.o.go Img-2.0.1/zlib/zlibtclStubInit.o.go Img-2.0.1/zlib/zlibtclStubLib.o.go Img-2.0.1/zlib/zutil.o.go /home/jnml/.config/ccgo/v4/libtcl9.0/linux/arm/tcl9.0.3/unix/tclStubLib.o /home/jnml/.config/ccgo/v4/libtk9.0/linux/arm/tk9.0.3/unix/tkStubLib.o --package-name img --prefix-external=X --prefix-field=F --prefix-static-internal=_ --prefix-static-none=_ --prefix-tagged-struct=T --prefix-tagged-union=T --prefix-typename=T --prefix-undefined=_ -ignore-link-errors -lX11 -o internal/img/img_linux_arm.go', DO NOT EDIT.
 
 //go:build linux && arm
 
@@ -420,7 +420,7 @@ const TCL_PARSE_MISSING_VAR_BRACE = 7
 const TCL_PARSE_QUOTE_EXTRA = 1
 const TCL_PARSE_SUCCESS = 0
 const TCL_PARSE_SYNTAX = 8
-const TCL_PATCH_LEVEL = "9.0.1"
+const TCL_PATCH_LEVEL = "9.0.3"
 const TCL_REG_ADVANCED = 000003
 const TCL_REG_ADVF = 000002
 const TCL_REG_BASIC = 000000
@@ -436,7 +436,7 @@ const TCL_REG_NOTBOL = 0001
 const TCL_REG_NOTEOL = 0002
 const TCL_REG_QUOTE = 000004
 const TCL_RELEASE_LEVEL = "TCL_FINAL_RELEASE"
-const TCL_RELEASE_SERIAL = 1
+const TCL_RELEASE_SERIAL = 3
 const TCL_RETURN = 2
 const TCL_SERVICE_ALL = 1
 const TCL_SERVICE_NONE = 0
@@ -547,12 +547,12 @@ const TK_OFFSET_RIGHT = 16
 const TK_OFFSET_TOP = 32
 const TK_OPTION_NULL_OK = "TCL_NULL_OK"
 const TK_PARTIAL_OK = 4
-const TK_PATCH_LEVEL = "9.0.1"
+const TK_PATCH_LEVEL = "9.0.3"
 const TK_PHOTO_COMPOSITE_OVERLAY = 0
 const TK_PHOTO_COMPOSITE_SET = 1
 const TK_PROP_PROPCHANGE = 0x40000
 const TK_RELEASE_LEVEL = "TCL_FINAL_RELEASE"
-const TK_RELEASE_SERIAL = 1
+const TK_RELEASE_SERIAL = 3
 const TK_RELIEF_FLAT = 0
 const TK_RELIEF_GROOVE = 1
 const TK_RELIEF_RAISED = 2
@@ -2264,7 +2264,7 @@ type TTclStubs = struct {
 	Freserved419                            uintptr
 	Freserved420                            uintptr
 	Freserved421                            uintptr
-	Freserved422                            uintptr
+	Ftcl_CreateHashEntry                    uintptr
 	Ftcl_InitCustomHashTable                uintptr
 	Ftcl_InitObjHashTable                   uintptr
 	Ftcl_CommandTraceInfo                   uintptr
@@ -12232,7 +12232,7 @@ func _output(tls *libc.TLS, statePtr uintptr, code int32) {
 	}
 	*(*int32)(unsafe.Pointer(statePtr + 40076)) += (*TGIFState_t)(unsafe.Pointer(statePtr)).Fn_bits
 	for (*TGIFState_t)(unsafe.Pointer(statePtr)).Fcur_bits >= int32(8) {
-		_char_out(tls, statePtr, libc.Int32FromUint32((*TGIFState_t)(unsafe.Pointer(statePtr)).Fcur_accum&libc.Uint32FromInt32(0xff)))
+		_char_out(tls, statePtr, libc.Int32FromUint32(uint32((*TGIFState_t)(unsafe.Pointer(statePtr)).Fcur_accum&libc.Uint32FromInt32(0xff))))
 		*(*uint32)(unsafe.Pointer(statePtr + 40072)) >>= uint32(8)
 		*(*int32)(unsafe.Pointer(statePtr + 40076)) -= int32(8)
 	}
@@ -12260,7 +12260,7 @@ func _output(tls *libc.TLS, statePtr uintptr, code int32) {
 		 * At EOF, write the rest of the buffer.
 		 */
 		for (*TGIFState_t)(unsafe.Pointer(statePtr)).Fcur_bits > 0 {
-			_char_out(tls, statePtr, libc.Int32FromUint32((*TGIFState_t)(unsafe.Pointer(statePtr)).Fcur_accum&libc.Uint32FromInt32(0xff)))
+			_char_out(tls, statePtr, libc.Int32FromUint32(uint32((*TGIFState_t)(unsafe.Pointer(statePtr)).Fcur_accum&libc.Uint32FromInt32(0xff))))
 			*(*uint32)(unsafe.Pointer(statePtr + 40072)) >>= uint32(8)
 			*(*int32)(unsafe.Pointer(statePtr + 40076)) -= int32(8)
 		}
@@ -16283,12 +16283,12 @@ func _finish_pass(tls *libc.TLS, cinfo Tj_compress_ptr) {
 				}
 			}
 		}
-		_emit_byte(tls, (*Tarith_entropy_encoder)(unsafe.Pointer(e)).Fc>>libc.Int32FromInt32(19)&libc.Int32FromInt32(0xFF), cinfo)
+		_emit_byte(tls, int32((*Tarith_entropy_encoder)(unsafe.Pointer(e)).Fc>>libc.Int32FromInt32(19)&libc.Int32FromInt32(0xFF)), cinfo)
 		if (*Tarith_entropy_encoder)(unsafe.Pointer(e)).Fc>>libc.Int32FromInt32(19)&int32(0xFF) == int32(0xFF) {
 			_emit_byte(tls, 0x00, cinfo)
 		}
 		if (*Tarith_entropy_encoder)(unsafe.Pointer(e)).Fc&int32(0x7F800) != 0 {
-			_emit_byte(tls, (*Tarith_entropy_encoder)(unsafe.Pointer(e)).Fc>>libc.Int32FromInt32(11)&libc.Int32FromInt32(0xFF), cinfo)
+			_emit_byte(tls, int32((*Tarith_entropy_encoder)(unsafe.Pointer(e)).Fc>>libc.Int32FromInt32(11)&libc.Int32FromInt32(0xFF)), cinfo)
 			if (*Tarith_entropy_encoder)(unsafe.Pointer(e)).Fc>>libc.Int32FromInt32(11)&int32(0xFF) == int32(0xFF) {
 				_emit_byte(tls, 0x00, cinfo)
 			}
@@ -16399,7 +16399,7 @@ func _arith_encode(tls *libc.TLS, cinfo Tj_compress_ptr, st uintptr, val int32) 
 				 * that the new buffer byte can't be 0xFF here
 				 * (see page 160 in the P&M JPEG book). */
 				/* New output byte, might overflow later */
-				(*Tarith_entropy_encoder)(unsafe.Pointer(e)).Fbuffer = temp & libc.Int32FromInt32(0xFF)
+				(*Tarith_entropy_encoder)(unsafe.Pointer(e)).Fbuffer = int32(temp & libc.Int32FromInt32(0xFF))
 			} else {
 				if temp == int32(0xFF) {
 					(*Tarith_entropy_encoder)(unsafe.Pointer(e)).Fsc++ /* stack 0xFF byte (which might overflow later) */
@@ -16456,7 +16456,7 @@ func _arith_encode(tls *libc.TLS, cinfo Tj_compress_ptr, st uintptr, val int32) 
 						}
 					}
 					/* New output byte (can still overflow) */
-					(*Tarith_entropy_encoder)(unsafe.Pointer(e)).Fbuffer = temp & libc.Int32FromInt32(0xFF)
+					(*Tarith_entropy_encoder)(unsafe.Pointer(e)).Fbuffer = int32(temp & libc.Int32FromInt32(0xFF))
 				}
 			}
 			*(*TINT32)(unsafe.Pointer(e + 12)) &= int32(0x7FFFF)
@@ -16585,10 +16585,10 @@ func _encode_mcu_DC_first(tls *libc.TLS, cinfo Tj_compress_ptr, MCU_data TJBLOCK
 			}
 			_arith_encode(tls, cinfo, st, 0)
 			/* Section F.1.4.4.1.2: Establish dc_context conditioning category */
-			if m < libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 152 + uintptr(tbl)))>>libc.Int32FromInt32(1) {
+			if m < int32(libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 152 + uintptr(tbl)))>>libc.Int32FromInt32(1)) {
 				*(*int32)(unsafe.Pointer(entropy + 52 + uintptr(ci)*4)) = 0
 			} else {
-				if m > libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 168 + uintptr(tbl)))>>libc.Int32FromInt32(1) {
+				if m > int32(libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 168 + uintptr(tbl)))>>libc.Int32FromInt32(1)) {
 					*(*int32)(unsafe.Pointer(entropy + 52 + uintptr(ci)*4)) += int32(8)
 				}
 			} /* large diff category */
@@ -17009,10 +17009,10 @@ func _encode_mcu(tls *libc.TLS, cinfo Tj_compress_ptr, MCU_data TJBLOCKARRAY) (r
 			}
 			_arith_encode(tls, cinfo, st, 0)
 			/* Section F.1.4.4.1.2: Establish dc_context conditioning category */
-			if m < libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 152 + uintptr(tbl)))>>libc.Int32FromInt32(1) {
+			if m < int32(libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 152 + uintptr(tbl)))>>libc.Int32FromInt32(1)) {
 				*(*int32)(unsafe.Pointer(entropy + 52 + uintptr(ci)*4)) = 0
 			} else {
-				if m > libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 168 + uintptr(tbl)))>>libc.Int32FromInt32(1) {
+				if m > int32(libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 168 + uintptr(tbl)))>>libc.Int32FromInt32(1)) {
 					*(*int32)(unsafe.Pointer(entropy + 52 + uintptr(ci)*4)) += int32(8)
 				}
 			} /* large diff category */
@@ -17879,20 +17879,20 @@ func _rgb_ycc_start(tls *libc.TLS, cinfo Tj_compress_ptr) {
 			break
 		}
 		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+R_Y_OFF)*4)) = int32(libc.Float64FromFloat64(0.299)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * i
-		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+libc.Int32FromInt32(1)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1)))*4)) = int32(libc.Float64FromFloat64(0.587)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * i
-		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+libc.Int32FromInt32(2)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1)))*4)) = int32(libc.Float64FromFloat64(0.114)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*i + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))
-		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+libc.Int32FromInt32(3)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1)))*4)) = -int32(libc.Float64FromFloat64(0.168735892)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * i
-		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+libc.Int32FromInt32(4)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1)))*4)) = -int32(libc.Float64FromFloat64(0.331264108)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * i
+		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+int32(libc.Int32FromInt32(1)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))))*4)) = int32(libc.Float64FromFloat64(0.587)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * i
+		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+int32(libc.Int32FromInt32(2)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))))*4)) = int32(libc.Float64FromFloat64(0.114)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*i + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))
+		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+int32(libc.Int32FromInt32(3)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))))*4)) = -int32(libc.Float64FromFloat64(0.168735892)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * i
+		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+int32(libc.Int32FromInt32(4)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))))*4)) = -int32(libc.Float64FromFloat64(0.331264108)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * i
 		/* We use a rounding fudge-factor of 0.5-epsilon for Cb and Cr.
 		 * This ensures that the maximum output will round to MAXJSAMPLE
 		 * not MAXJSAMPLE+1, and thus that we don't have to range-limit.
 		 */
-		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+libc.Int32FromInt32(5)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1)))*4)) = i<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1)) + libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(SCALEBITS) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1)) - int32(1)
+		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+int32(libc.Int32FromInt32(5)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))))*4)) = i<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1)) + libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(SCALEBITS) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1)) - int32(1)
 		/*  B=>Cb and R=>Cr tables are the same
 		    rgb_ycc_tab[i+R_CR_OFF] = (i << (SCALEBITS-1)) + CBCR_OFFSET + ONE_HALF-1;
 		*/
-		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+libc.Int32FromInt32(6)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1)))*4)) = -int32(libc.Float64FromFloat64(0.418687589)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * i
-		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+libc.Int32FromInt32(7)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1)))*4)) = -int32(libc.Float64FromFloat64(0.081312411)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * i
+		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+int32(libc.Int32FromInt32(6)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))))*4)) = -int32(libc.Float64FromFloat64(0.418687589)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * i
+		*(*TINT32)(unsafe.Pointer(rgb_ycc_tab + uintptr(i+int32(libc.Int32FromInt32(7)*(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))))*4)) = -int32(libc.Float64FromFloat64(0.081312411)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * i
 		goto _2
 	_2:
 		;
@@ -18827,7 +18827,7 @@ func _start_pass_fdctmgr(tls *libc.TLS, cinfo Tj_compress_ptr) {
 				} else {
 					v6 = libc.Int32FromInt32(CONST_BITS) - libc.Int32FromInt32(3)
 				}
-				*(*TDCTELEM)(unsafe.Pointer(dtbl + uintptr(i)*4)) = (libc.Int32FromUint16(*(*TUINT16)(unsafe.Pointer(qtbl + uintptr(i)*2)))*int32(_aanscales[i]) + libc.Int32FromInt32(1)<<(v5-libc.Int32FromInt32(1))) >> v6
+				*(*TDCTELEM)(unsafe.Pointer(dtbl + uintptr(i)*4)) = int32((libc.Int32FromUint16(*(*TUINT16)(unsafe.Pointer(qtbl + uintptr(i)*2)))*int32(_aanscales[i]) + libc.Int32FromInt32(1)<<(v5-libc.Int32FromInt32(1))) >> v6)
 				goto _4
 			_4:
 				;
@@ -22875,7 +22875,7 @@ func _int_downsample(tls *libc.TLS, cinfo Tj_compress_ptr, compptr uintptr, inpu
 					}
 					v5 = inptr
 					inptr++
-					outvalue += libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(v5)))
+					outvalue += int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(v5))))
 					goto _4
 				_4:
 					;
@@ -23050,10 +23050,10 @@ func _h2v2_smooth_downsample(tls *libc.TLS, cinfo Tj_compress_ptr, compptr uintp
 		above_ptr = *(*TJSAMPROW)(unsafe.Pointer(input_data + uintptr(inrow-int32(1))*4))
 		below_ptr = *(*TJSAMPROW)(unsafe.Pointer(input_data + uintptr(inrow+int32(2))*4))
 		/* Special case for first column: pretend column -1 is same as column 0 */
-		membersum = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + 1)))
-		neighsum = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + 2)))
+		membersum = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + 1))))
+		neighsum = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + 2))))
 		neighsum += neighsum
-		neighsum += libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + 2)))
+		neighsum += int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + 2))))
 		membersum = membersum*memberscale + neighsum*neighscale
 		v2 = outptr
 		outptr++
@@ -23068,13 +23068,13 @@ func _h2v2_smooth_downsample(tls *libc.TLS, cinfo Tj_compress_ptr, compptr uintp
 				break
 			}
 			/* sum of pixels directly mapped to this output element */
-			membersum = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + 1)))
+			membersum = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + 1))))
 			/* sum of edge-neighbor pixels */
-			neighsum = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + 2)))
+			neighsum = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + 2))))
 			/* The edge-neighbors count twice as much as corner-neighbors */
 			neighsum += neighsum
 			/* Add in the corner-neighbors */
-			neighsum += libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + 2)))
+			neighsum += int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + 2))))
 			/* form final output scaled up by 2^16 */
 			membersum = membersum*memberscale + neighsum*neighscale
 			/* round, descale and output it */
@@ -23091,10 +23091,10 @@ func _h2v2_smooth_downsample(tls *libc.TLS, cinfo Tj_compress_ptr, compptr uintp
 			colctr--
 		}
 		/* Special case for last column */
-		membersum = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + 1)))
-		neighsum = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + 1)))
+		membersum = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + 1))))
+		neighsum = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr0 + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1 + 1))))
 		neighsum += neighsum
-		neighsum += libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + 1)))
+		neighsum += int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + uintptr(-libc.Int32FromInt32(1))))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr + 1))))
 		membersum = membersum*memberscale + neighsum*neighscale
 		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = libc.Uint8FromInt32((membersum + libc.Int32FromInt32(32768)) >> libc.Int32FromInt32(16))
 		inrow += int32(2)
@@ -23143,7 +23143,7 @@ func _fullsize_smooth_downsample(tls *libc.TLS, cinfo Tj_compress_ptr, compptr u
 		colsum = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(v2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(v3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr)))
 		v4 = inptr
 		inptr++
-		membersum = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(v4)))
+		membersum = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(v4))))
 		nextcolsum = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr)))
 		neighsum = colsum + (colsum - membersum) + nextcolsum
 		membersum = membersum*memberscale + neighsum*neighscale
@@ -23159,7 +23159,7 @@ func _fullsize_smooth_downsample(tls *libc.TLS, cinfo Tj_compress_ptr, compptr u
 			}
 			v7 = inptr
 			inptr++
-			membersum = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(v7)))
+			membersum = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(v7))))
 			above_ptr++
 			below_ptr++
 			nextcolsum = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(above_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(below_ptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr)))
@@ -23176,7 +23176,7 @@ func _fullsize_smooth_downsample(tls *libc.TLS, cinfo Tj_compress_ptr, compptr u
 			colctr--
 		}
 		/* Special case for last column */
-		membersum = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr)))
+		membersum = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr))))
 		neighsum = lastcolsum + (colsum - membersum) + colsum
 		membersum = membersum*memberscale + neighsum*neighscale
 		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = libc.Uint8FromInt32((membersum + libc.Int32FromInt32(32768)) >> libc.Int32FromInt32(16))
@@ -24646,10 +24646,10 @@ func _decode_mcu_DC_first(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBLO
 				}
 			}
 			/* Section F.1.4.4.1.2: Establish dc_context conditioning category */
-			if m < libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 232 + uintptr(tbl)))>>libc.Int32FromInt32(1) {
+			if m < int32(libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 232 + uintptr(tbl)))>>libc.Int32FromInt32(1)) {
 				*(*int32)(unsafe.Pointer(entropy + 40 + uintptr(ci)*4)) = 0
 			} else {
-				if m > libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 248 + uintptr(tbl)))>>libc.Int32FromInt32(1) {
+				if m > int32(libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 248 + uintptr(tbl)))>>libc.Int32FromInt32(1)) {
 					*(*int32)(unsafe.Pointer(entropy + 40 + uintptr(ci)*4)) = int32(12) + sign*int32(4)
 				} else {
 					*(*int32)(unsafe.Pointer(entropy + 40 + uintptr(ci)*4)) = int32(4) + sign*int32(4)
@@ -24970,10 +24970,10 @@ func _decode_mcu(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBLOCKARRAY) 
 				}
 			}
 			/* Section F.1.4.4.1.2: Establish dc_context conditioning category */
-			if m < libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 232 + uintptr(tbl)))>>libc.Int32FromInt32(1) {
+			if m < int32(libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 232 + uintptr(tbl)))>>libc.Int32FromInt32(1)) {
 				*(*int32)(unsafe.Pointer(entropy + 40 + uintptr(ci)*4)) = 0
 			} else {
-				if m > libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 248 + uintptr(tbl)))>>libc.Int32FromInt32(1) {
+				if m > int32(libc.Int32FromInt32(1)<<*(*TUINT8)(unsafe.Pointer(cinfo + 248 + uintptr(tbl)))>>libc.Int32FromInt32(1)) {
 					*(*int32)(unsafe.Pointer(entropy + 40 + uintptr(ci)*4)) = int32(12) + sign*int32(4)
 				} else {
 					*(*int32)(unsafe.Pointer(entropy + 40 + uintptr(ci)*4)) = int32(4) + sign*int32(4)
@@ -26414,12 +26414,12 @@ func _decompress_smooth_data(tls *libc.TLS, cinfo Tj_decompress_ptr, output_buf 
 				if v11 != 0 && int32((*(*TJBLOCK)(unsafe.Pointer(bp)))[int32(1)]) == 0 {
 					num = int32(36) * Q00 * (DC4 - DC6)
 					if num >= 0 {
-						pred = (Q01<<libc.Int32FromInt32(7) + num) / (Q01 << libc.Int32FromInt32(8))
+						pred = int32((Q01<<libc.Int32FromInt32(7) + num) / (Q01 << libc.Int32FromInt32(8)))
 						if Al > 0 && pred >= int32(1)<<Al {
 							pred = int32(1)<<Al - int32(1)
 						}
 					} else {
-						pred = (Q01<<libc.Int32FromInt32(7) - num) / (Q01 << libc.Int32FromInt32(8))
+						pred = int32((Q01<<libc.Int32FromInt32(7) - num) / (Q01 << libc.Int32FromInt32(8)))
 						if Al > 0 && pred >= int32(1)<<Al {
 							pred = int32(1)<<Al - int32(1)
 						}
@@ -26433,12 +26433,12 @@ func _decompress_smooth_data(tls *libc.TLS, cinfo Tj_decompress_ptr, output_buf 
 				if v12 != 0 && int32((*(*TJBLOCK)(unsafe.Pointer(bp)))[int32(8)]) == 0 {
 					num = int32(36) * Q00 * (DC2 - DC8)
 					if num >= 0 {
-						pred = (Q10<<libc.Int32FromInt32(7) + num) / (Q10 << libc.Int32FromInt32(8))
+						pred = int32((Q10<<libc.Int32FromInt32(7) + num) / (Q10 << libc.Int32FromInt32(8)))
 						if Al > 0 && pred >= int32(1)<<Al {
 							pred = int32(1)<<Al - int32(1)
 						}
 					} else {
-						pred = (Q10<<libc.Int32FromInt32(7) - num) / (Q10 << libc.Int32FromInt32(8))
+						pred = int32((Q10<<libc.Int32FromInt32(7) - num) / (Q10 << libc.Int32FromInt32(8)))
 						if Al > 0 && pred >= int32(1)<<Al {
 							pred = int32(1)<<Al - int32(1)
 						}
@@ -26450,14 +26450,14 @@ func _decompress_smooth_data(tls *libc.TLS, cinfo Tj_decompress_ptr, output_buf 
 				v13 = *(*int32)(unsafe.Pointer(coef_bits + 3*4))
 				Al = v13
 				if v13 != 0 && int32((*(*TJBLOCK)(unsafe.Pointer(bp)))[int32(16)]) == 0 {
-					num = int32(9) * Q00 * (DC2 + DC8 - libc.Int32FromInt32(2)*DC5)
+					num = int32(9) * Q00 * int32(DC2+DC8-libc.Int32FromInt32(2)*DC5)
 					if num >= 0 {
-						pred = (Q20<<libc.Int32FromInt32(7) + num) / (Q20 << libc.Int32FromInt32(8))
+						pred = int32((Q20<<libc.Int32FromInt32(7) + num) / (Q20 << libc.Int32FromInt32(8)))
 						if Al > 0 && pred >= int32(1)<<Al {
 							pred = int32(1)<<Al - int32(1)
 						}
 					} else {
-						pred = (Q20<<libc.Int32FromInt32(7) - num) / (Q20 << libc.Int32FromInt32(8))
+						pred = int32((Q20<<libc.Int32FromInt32(7) - num) / (Q20 << libc.Int32FromInt32(8)))
 						if Al > 0 && pred >= int32(1)<<Al {
 							pred = int32(1)<<Al - int32(1)
 						}
@@ -26471,12 +26471,12 @@ func _decompress_smooth_data(tls *libc.TLS, cinfo Tj_decompress_ptr, output_buf 
 				if v14 != 0 && int32((*(*TJBLOCK)(unsafe.Pointer(bp)))[int32(9)]) == 0 {
 					num = int32(5) * Q00 * (DC1 - DC3 - DC7 + DC9)
 					if num >= 0 {
-						pred = (Q11<<libc.Int32FromInt32(7) + num) / (Q11 << libc.Int32FromInt32(8))
+						pred = int32((Q11<<libc.Int32FromInt32(7) + num) / (Q11 << libc.Int32FromInt32(8)))
 						if Al > 0 && pred >= int32(1)<<Al {
 							pred = int32(1)<<Al - int32(1)
 						}
 					} else {
-						pred = (Q11<<libc.Int32FromInt32(7) - num) / (Q11 << libc.Int32FromInt32(8))
+						pred = int32((Q11<<libc.Int32FromInt32(7) - num) / (Q11 << libc.Int32FromInt32(8)))
 						if Al > 0 && pred >= int32(1)<<Al {
 							pred = int32(1)<<Al - int32(1)
 						}
@@ -26488,14 +26488,14 @@ func _decompress_smooth_data(tls *libc.TLS, cinfo Tj_decompress_ptr, output_buf 
 				v15 = *(*int32)(unsafe.Pointer(coef_bits + 5*4))
 				Al = v15
 				if v15 != 0 && int32((*(*TJBLOCK)(unsafe.Pointer(bp)))[int32(2)]) == 0 {
-					num = int32(9) * Q00 * (DC4 + DC6 - libc.Int32FromInt32(2)*DC5)
+					num = int32(9) * Q00 * int32(DC4+DC6-libc.Int32FromInt32(2)*DC5)
 					if num >= 0 {
-						pred = (Q02<<libc.Int32FromInt32(7) + num) / (Q02 << libc.Int32FromInt32(8))
+						pred = int32((Q02<<libc.Int32FromInt32(7) + num) / (Q02 << libc.Int32FromInt32(8)))
 						if Al > 0 && pred >= int32(1)<<Al {
 							pred = int32(1)<<Al - int32(1)
 						}
 					} else {
-						pred = (Q02<<libc.Int32FromInt32(7) - num) / (Q02 << libc.Int32FromInt32(8))
+						pred = int32((Q02<<libc.Int32FromInt32(7) - num) / (Q02 << libc.Int32FromInt32(8)))
 						if Al > 0 && pred >= int32(1)<<Al {
 							pred = int32(1)<<Al - int32(1)
 						}
@@ -26702,7 +26702,7 @@ func _build_ycc_rgb_table(tls *libc.TLS, cinfo Tj_decompress_ptr) {
 	(*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCr_g_tab = (*(*func(*libc.TLS, Tj_common_ptr, int32, Tsize_t) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_memory_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fmem)).Falloc_small})))(tls, cinfo, int32(JPOOL_IMAGE), libc.Uint32FromInt32(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))*libc.Uint32FromInt64(4))
 	(*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCb_g_tab = (*(*func(*libc.TLS, Tj_common_ptr, int32, Tsize_t) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_memory_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fmem)).Falloc_small})))(tls, cinfo, int32(JPOOL_IMAGE), libc.Uint32FromInt32(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))*libc.Uint32FromInt64(4))
 	i = 0
-	x = -libc.Int32FromInt32(CENTERJSAMPLE)
+	x = int32(-libc.Int32FromInt32(CENTERJSAMPLE))
 	for {
 		if !(i <= int32(MAXJSAMPLE)) {
 			break
@@ -26710,9 +26710,9 @@ func _build_ycc_rgb_table(tls *libc.TLS, cinfo Tj_decompress_ptr) {
 		/* i is the actual input pixel value, in the range 0..MAXJSAMPLE */
 		/* The Cb or Cr value we are thinking of is x = i - CENTERJSAMPLE */
 		/* Cr=>R value is nearest int to 1.402 * x */
-		*(*int32)(unsafe.Pointer((*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCr_r_tab + uintptr(i)*4)) = (int32(libc.Float64FromFloat64(1.402)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS)
+		*(*int32)(unsafe.Pointer((*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCr_r_tab + uintptr(i)*4)) = int32((int32(libc.Float64FromFloat64(1.402)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS))
 		/* Cb=>B value is nearest int to 1.772 * x */
-		*(*int32)(unsafe.Pointer((*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCb_b_tab + uintptr(i)*4)) = (int32(libc.Float64FromFloat64(1.772)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS)
+		*(*int32)(unsafe.Pointer((*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCb_b_tab + uintptr(i)*4)) = int32((int32(libc.Float64FromFloat64(1.772)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS))
 		/* Cr=>G value is scaled-up -0.714136286 * x */
 		*(*TINT32)(unsafe.Pointer((*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCr_g_tab + uintptr(i)*4)) = -int32(libc.Float64FromFloat64(0.714136286)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * x
 		/* Cb=>G value is scaled-up -0.344136286 * x */
@@ -26738,7 +26738,7 @@ func _build_bg_ycc_rgb_table(tls *libc.TLS, cinfo Tj_decompress_ptr) {
 	(*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCr_g_tab = (*(*func(*libc.TLS, Tj_common_ptr, int32, Tsize_t) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_memory_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fmem)).Falloc_small})))(tls, cinfo, int32(JPOOL_IMAGE), libc.Uint32FromInt32(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))*libc.Uint32FromInt64(4))
 	(*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCb_g_tab = (*(*func(*libc.TLS, Tj_common_ptr, int32, Tsize_t) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_memory_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fmem)).Falloc_small})))(tls, cinfo, int32(JPOOL_IMAGE), libc.Uint32FromInt32(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))*libc.Uint32FromInt64(4))
 	i = 0
-	x = -libc.Int32FromInt32(CENTERJSAMPLE)
+	x = int32(-libc.Int32FromInt32(CENTERJSAMPLE))
 	for {
 		if !(i <= int32(MAXJSAMPLE)) {
 			break
@@ -26746,9 +26746,9 @@ func _build_bg_ycc_rgb_table(tls *libc.TLS, cinfo Tj_decompress_ptr) {
 		/* i is the actual input pixel value, in the range 0..MAXJSAMPLE */
 		/* The Cb or Cr value we are thinking of is x = i - CENTERJSAMPLE */
 		/* Cr=>R value is nearest int to 2.804 * x */
-		*(*int32)(unsafe.Pointer((*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCr_r_tab + uintptr(i)*4)) = (int32(libc.Float64FromFloat64(2.804)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS)
+		*(*int32)(unsafe.Pointer((*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCr_r_tab + uintptr(i)*4)) = int32((int32(libc.Float64FromFloat64(2.804)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS))
 		/* Cb=>B value is nearest int to 3.544 * x */
-		*(*int32)(unsafe.Pointer((*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCb_b_tab + uintptr(i)*4)) = (int32(libc.Float64FromFloat64(3.544)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS)
+		*(*int32)(unsafe.Pointer((*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCb_b_tab + uintptr(i)*4)) = int32((int32(libc.Float64FromFloat64(3.544)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS))
 		/* Cr=>G value is scaled-up -1.428272572 * x */
 		*(*TINT32)(unsafe.Pointer((*Tmy_color_deconverter)(unsafe.Pointer(cconvert)).FCr_g_tab + uintptr(i)*4)) = -int32(libc.Float64FromFloat64(1.428272572)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * x
 		/* Cb=>G value is scaled-up -0.688272572 * x */
@@ -26814,7 +26814,7 @@ func _ycc_rgb_convert(tls *libc.TLS, cinfo Tj_decompress_ptr, input_buf TJSAMPIM
 			 * for extended gamut (sYCC) and wide gamut (bg-sYCC) encodings.
 			 */
 			*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(y+*(*int32)(unsafe.Pointer(Crrtab + uintptr(cr)*4)))))
-			*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(y+(*(*TINT32)(unsafe.Pointer(Cbgtab + uintptr(cb)*4))+*(*TINT32)(unsafe.Pointer(Crgtab + uintptr(cr)*4)))>>libc.Int32FromInt32(SCALEBITS))))
+			*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(y+int32((*(*TINT32)(unsafe.Pointer(Cbgtab + uintptr(cb)*4))+*(*TINT32)(unsafe.Pointer(Crgtab + uintptr(cr)*4)))>>libc.Int32FromInt32(SCALEBITS)))))
 			*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(y+*(*int32)(unsafe.Pointer(Cbbtab + uintptr(cb)*4)))))
 			outptr += uintptr(RGB_PIXELSIZE)
 			goto _3
@@ -27212,7 +27212,7 @@ func _ycck_cmyk_convert(tls *libc.TLS, cinfo Tj_decompress_ptr, input_buf TJSAMP
 			 * and for extended gamut encodings (sYCC).
 			 */
 			*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(MAXJSAMPLE)-(y+*(*int32)(unsafe.Pointer(Crrtab + uintptr(cr)*4)))))) /* red */
-			*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(MAXJSAMPLE)-(y+(*(*TINT32)(unsafe.Pointer(Cbgtab + uintptr(cb)*4))+*(*TINT32)(unsafe.Pointer(Crgtab + uintptr(cr)*4)))>>libc.Int32FromInt32(SCALEBITS)))))
+			*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(MAXJSAMPLE)-(y+int32((*(*TINT32)(unsafe.Pointer(Cbgtab + uintptr(cb)*4))+*(*TINT32)(unsafe.Pointer(Crgtab + uintptr(cr)*4)))>>libc.Int32FromInt32(SCALEBITS))))))
 			*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(MAXJSAMPLE)-(y+*(*int32)(unsafe.Pointer(Cbbtab + uintptr(cb)*4)))))) /* blue */
 			/* K passes through unchanged */
 			*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(inptr3 + uintptr(col))) /* don't need GETJSAMPLE here */
@@ -27737,7 +27737,7 @@ func _start_pass2(tls *libc.TLS, cinfo Tj_decompress_ptr) {
 				if !(i < int32(DCTSIZE2)) {
 					break
 				}
-				*(*TIFAST_MULT_TYPE)(unsafe.Pointer(ifmtbl + uintptr(i)*4)) = (libc.Int32FromUint16(*(*TUINT16)(unsafe.Pointer(qtbl + uintptr(i)*2)))*int32(_aanscales1[i]) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS)-libc.Int32FromInt32(IFAST_SCALE_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS) - libc.Int32FromInt32(IFAST_SCALE_BITS))
+				*(*TIFAST_MULT_TYPE)(unsafe.Pointer(ifmtbl + uintptr(i)*4)) = int32((libc.Int32FromUint16(*(*TUINT16)(unsafe.Pointer(qtbl + uintptr(i)*2)))*int32(_aanscales1[i]) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS)-libc.Int32FromInt32(IFAST_SCALE_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS) - libc.Int32FromInt32(IFAST_SCALE_BITS)))
 				goto _3
 			_3:
 				;
@@ -28599,7 +28599,7 @@ no_more_bytes:
 			(*Thuff_entropy_decoder)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fentropy)).Finsufficient_data = int32(TRUE1)
 		}
 		/* Fill the buffer with zero bits */
-		get_buffer <<= libc.Int32FromInt32(BIT_BUF_SIZE) - libc.Int32FromInt32(7) - bits_left
+		get_buffer <<= int32(libc.Int32FromInt32(BIT_BUF_SIZE) - libc.Int32FromInt32(7) - bits_left)
 		bits_left = libc.Int32FromInt32(BIT_BUF_SIZE) - libc.Int32FromInt32(7)
 	}
 _2:
@@ -28652,7 +28652,7 @@ func _jpeg_huff_decode(tls *libc.TLS, state uintptr, get_buffer Tbit_buf_type, b
 		bits_left = (*Tbitread_working_state)(unsafe.Pointer(state)).Fbits_left
 	}
 	bits_left -= l
-	code = get_buffer >> bits_left & _bmask[l]
+	code = int32(get_buffer>>bits_left) & _bmask[l]
 	/* Collect the rest of the Huffman code one bit at a time. */
 	/* This is per Figure F.16 in the JPEG spec. */
 	for code > *(*TINT32)(unsafe.Pointer(htbl + uintptr(l)*4)) {
@@ -28665,7 +28665,7 @@ func _jpeg_huff_decode(tls *libc.TLS, state uintptr, get_buffer Tbit_buf_type, b
 			bits_left = (*Tbitread_working_state)(unsafe.Pointer(state)).Fbits_left
 		}
 		bits_left -= int32(1)
-		code |= get_buffer >> bits_left & _bmask[int32(1)]
+		code |= int32(get_buffer>>bits_left) & _bmask[int32(1)]
 		l++
 	}
 	/* Unload the local registers */
@@ -28811,7 +28811,7 @@ func _decode_mcu_DC_first1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBL
 					goto label1
 				}
 			}
-			look = get_buffer >> (bits_left - libc.Int32FromInt32(HUFF_LOOKAHEAD)) & _bmask[int32(HUFF_LOOKAHEAD)]
+			look = int32(get_buffer>>(bits_left-libc.Int32FromInt32(HUFF_LOOKAHEAD))) & _bmask[int32(HUFF_LOOKAHEAD)]
 			v4 = *(*int32)(unsafe.Pointer(tbl + 144 + uintptr(look)*4))
 			nb = v4
 			if !(v4 != 0) {
@@ -28844,7 +28844,7 @@ func _decode_mcu_DC_first1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBL
 					bits_left = (*(*Tbitread_working_state)(unsafe.Pointer(bp))).Fbits_left
 				}
 				bits_left -= s
-				r = get_buffer >> bits_left & _bmask[s]
+				r = int32(get_buffer>>bits_left) & _bmask[s]
 				if r <= _bmask[s-int32(1)] {
 					v6 = r - _bmask[s]
 				} else {
@@ -28938,7 +28938,7 @@ func _decode_mcu_AC_first1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBL
 						goto label2
 					}
 				}
-				look = get_buffer >> (bits_left - libc.Int32FromInt32(HUFF_LOOKAHEAD)) & _bmask[int32(HUFF_LOOKAHEAD)]
+				look = int32(get_buffer>>(bits_left-libc.Int32FromInt32(HUFF_LOOKAHEAD))) & _bmask[int32(HUFF_LOOKAHEAD)]
 				v4 = *(*int32)(unsafe.Pointer(tbl + 144 + uintptr(look)*4))
 				nb = v4
 				if !(v4 != 0) {
@@ -28974,7 +28974,7 @@ func _decode_mcu_AC_first1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBL
 						bits_left = (*(*Tbitread_working_state)(unsafe.Pointer(bp))).Fbits_left
 					}
 					bits_left -= s
-					r = get_buffer >> bits_left & _bmask[s]
+					r = int32(get_buffer>>bits_left) & _bmask[s]
 					if r <= _bmask[s-int32(1)] {
 						v6 = r - _bmask[s]
 					} else {
@@ -28995,7 +28995,7 @@ func _decode_mcu_AC_first1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBL
 								bits_left = (*(*Tbitread_working_state)(unsafe.Pointer(bp))).Fbits_left
 							}
 							bits_left -= r
-							r = get_buffer >> bits_left & _bmask[r]
+							r = int32(get_buffer>>bits_left) & _bmask[r]
 							EOBRUN += libc.Uint32FromInt32(r)
 							EOBRUN-- /* this band is processed at this moment */
 						}
@@ -29072,7 +29072,7 @@ func _decode_mcu_DC_refine1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJB
 			bits_left = (*(*Tbitread_working_state)(unsafe.Pointer(bp))).Fbits_left
 		}
 		bits_left -= int32(1)
-		if get_buffer>>bits_left&_bmask[int32(1)] != 0 {
+		if int32(get_buffer>>bits_left)&_bmask[int32(1)] != 0 {
 			p2 = *(*TJBLOCKROW)(unsafe.Pointer(MCU_data + uintptr(blkn)*4))
 			*(*TJCOEF)(unsafe.Pointer(p2)) = TJCOEF(int32(*(*TJCOEF)(unsafe.Pointer(p2))) | int32(p1))
 		}
@@ -29159,7 +29159,7 @@ func _decode_mcu_AC_refine1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJB
 						goto label3
 					}
 				}
-				look = get_buffer >> (bits_left - libc.Int32FromInt32(HUFF_LOOKAHEAD)) & _bmask[int32(HUFF_LOOKAHEAD)]
+				look = int32(get_buffer>>(bits_left-libc.Int32FromInt32(HUFF_LOOKAHEAD))) & _bmask[int32(HUFF_LOOKAHEAD)]
 				v3 = *(*int32)(unsafe.Pointer(tbl + 144 + uintptr(look)*4))
 				nb = v3
 				if !(v3 != 0) {
@@ -29198,7 +29198,7 @@ func _decode_mcu_AC_refine1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJB
 						bits_left = (*(*Tbitread_working_state)(unsafe.Pointer(bp))).Fbits_left
 					}
 					bits_left -= int32(1)
-					if get_buffer>>bits_left&_bmask[int32(1)] != 0 {
+					if int32(get_buffer>>bits_left)&_bmask[int32(1)] != 0 {
 						s = int32(p1)
 					} else {
 						s = int32(m1)
@@ -29215,7 +29215,7 @@ func _decode_mcu_AC_refine1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJB
 								bits_left = (*(*Tbitread_working_state)(unsafe.Pointer(bp))).Fbits_left
 							}
 							bits_left -= r
-							r = get_buffer >> bits_left & _bmask[r]
+							r = int32(get_buffer>>bits_left) & _bmask[r]
 							EOBRUN += libc.Uint32FromInt32(r)
 						}
 						break /* rest of block is handled by EOB logic */
@@ -29237,7 +29237,7 @@ func _decode_mcu_AC_refine1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJB
 							bits_left = (*(*Tbitread_working_state)(unsafe.Pointer(bp))).Fbits_left
 						}
 						bits_left -= int32(1)
-						if get_buffer>>bits_left&_bmask[int32(1)] != 0 {
+						if int32(get_buffer>>bits_left)&_bmask[int32(1)] != 0 {
 							if int32(*(*TJCOEF)(unsafe.Pointer(thiscoef)))&int32(p1) == 0 { /* do nothing if already set it */
 								if int32(*(*TJCOEF)(unsafe.Pointer(thiscoef))) >= 0 {
 									p5 = thiscoef
@@ -29286,7 +29286,7 @@ func _decode_mcu_AC_refine1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJB
 						bits_left = (*(*Tbitread_working_state)(unsafe.Pointer(bp))).Fbits_left
 					}
 					bits_left -= int32(1)
-					if get_buffer>>bits_left&_bmask[int32(1)] != 0 {
+					if int32(get_buffer>>bits_left)&_bmask[int32(1)] != 0 {
 						if int32(*(*TJCOEF)(unsafe.Pointer(thiscoef)))&int32(p1) == 0 { /* do nothing if already changed it */
 							if int32(*(*TJCOEF)(unsafe.Pointer(thiscoef))) >= 0 {
 								p9 = thiscoef
@@ -29385,7 +29385,7 @@ func _decode_mcu_sub(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBLOCKARR
 					goto label1
 				}
 			}
-			look = get_buffer >> (bits_left - libc.Int32FromInt32(HUFF_LOOKAHEAD)) & _bmask[int32(HUFF_LOOKAHEAD)]
+			look = int32(get_buffer>>(bits_left-libc.Int32FromInt32(HUFF_LOOKAHEAD))) & _bmask[int32(HUFF_LOOKAHEAD)]
 			v4 = *(*int32)(unsafe.Pointer(htbl + 144 + uintptr(look)*4))
 			nb = v4
 			if !(v4 != 0) {
@@ -29423,7 +29423,7 @@ func _decode_mcu_sub(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBLOCKARR
 						bits_left = (*(*Tbitread_working_state)(unsafe.Pointer(bp))).Fbits_left
 					}
 					bits_left -= s
-					r = get_buffer >> bits_left & _bmask[s]
+					r = int32(get_buffer>>bits_left) & _bmask[s]
 					if r <= _bmask[s-int32(1)] {
 						v6 = r - _bmask[s]
 					} else {
@@ -29453,7 +29453,7 @@ func _decode_mcu_sub(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBLOCKARR
 							goto label2
 						}
 					}
-					look1 = get_buffer >> (bits_left - libc.Int32FromInt32(HUFF_LOOKAHEAD)) & _bmask[int32(HUFF_LOOKAHEAD)]
+					look1 = int32(get_buffer>>(bits_left-libc.Int32FromInt32(HUFF_LOOKAHEAD))) & _bmask[int32(HUFF_LOOKAHEAD)]
 					v10 = *(*int32)(unsafe.Pointer(htbl + 144 + uintptr(look1)*4))
 					nb1 = v10
 					if !(v10 != 0) {
@@ -29489,7 +29489,7 @@ func _decode_mcu_sub(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBLOCKARR
 							bits_left = (*(*Tbitread_working_state)(unsafe.Pointer(bp))).Fbits_left
 						}
 						bits_left -= s
-						r = get_buffer >> bits_left & _bmask[s]
+						r = int32(get_buffer>>bits_left) & _bmask[s]
 						if r <= _bmask[s-int32(1)] {
 							v12 = r - _bmask[s]
 						} else {
@@ -29541,7 +29541,7 @@ func _decode_mcu_sub(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBLOCKARR
 						goto label3
 					}
 				}
-				look2 = get_buffer >> (bits_left - libc.Int32FromInt32(HUFF_LOOKAHEAD)) & _bmask[int32(HUFF_LOOKAHEAD)]
+				look2 = int32(get_buffer>>(bits_left-libc.Int32FromInt32(HUFF_LOOKAHEAD))) & _bmask[int32(HUFF_LOOKAHEAD)]
 				v16 = *(*int32)(unsafe.Pointer(htbl + 144 + uintptr(look2)*4))
 				nb2 = v16
 				if !(v16 != 0) {
@@ -29666,7 +29666,7 @@ func _decode_mcu1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBLOCKARRAY)
 					goto label1
 				}
 			}
-			look = get_buffer >> (bits_left - libc.Int32FromInt32(HUFF_LOOKAHEAD)) & _bmask[int32(HUFF_LOOKAHEAD)]
+			look = int32(get_buffer>>(bits_left-libc.Int32FromInt32(HUFF_LOOKAHEAD))) & _bmask[int32(HUFF_LOOKAHEAD)]
 			v4 = *(*int32)(unsafe.Pointer(htbl + 144 + uintptr(look)*4))
 			nb = v4
 			if !(v4 != 0) {
@@ -29704,7 +29704,7 @@ func _decode_mcu1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBLOCKARRAY)
 						bits_left = (*(*Tbitread_working_state)(unsafe.Pointer(bp))).Fbits_left
 					}
 					bits_left -= s
-					r = get_buffer >> bits_left & _bmask[s]
+					r = int32(get_buffer>>bits_left) & _bmask[s]
 					if r <= _bmask[s-int32(1)] {
 						v6 = r - _bmask[s]
 					} else {
@@ -29734,7 +29734,7 @@ func _decode_mcu1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBLOCKARRAY)
 							goto label2
 						}
 					}
-					look1 = get_buffer >> (bits_left - libc.Int32FromInt32(HUFF_LOOKAHEAD)) & _bmask[int32(HUFF_LOOKAHEAD)]
+					look1 = int32(get_buffer>>(bits_left-libc.Int32FromInt32(HUFF_LOOKAHEAD))) & _bmask[int32(HUFF_LOOKAHEAD)]
 					v10 = *(*int32)(unsafe.Pointer(htbl + 144 + uintptr(look1)*4))
 					nb1 = v10
 					if !(v10 != 0) {
@@ -29770,7 +29770,7 @@ func _decode_mcu1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBLOCKARRAY)
 							bits_left = (*(*Tbitread_working_state)(unsafe.Pointer(bp))).Fbits_left
 						}
 						bits_left -= s
-						r = get_buffer >> bits_left & _bmask[s]
+						r = int32(get_buffer>>bits_left) & _bmask[s]
 						if r <= _bmask[s-int32(1)] {
 							v12 = r - _bmask[s]
 						} else {
@@ -29822,7 +29822,7 @@ func _decode_mcu1(tls *libc.TLS, cinfo Tj_decompress_ptr, MCU_data TJBLOCKARRAY)
 						goto label3
 					}
 				}
-				look2 = get_buffer >> (bits_left - libc.Int32FromInt32(HUFF_LOOKAHEAD)) & _bmask[int32(HUFF_LOOKAHEAD)]
+				look2 = int32(get_buffer>>(bits_left-libc.Int32FromInt32(HUFF_LOOKAHEAD))) & _bmask[int32(HUFF_LOOKAHEAD)]
 				v16 = *(*int32)(unsafe.Pointer(htbl + 144 + uintptr(look2)*4))
 				nb2 = v16
 				if !(v16 != 0) {
@@ -31635,7 +31635,7 @@ func _get_sof(tls *libc.TLS, cinfo Tj_decompress_ptr, is_baseline Tboolean, is_p
 		(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Ferr)).Fmsg_code = int32(JERR_EMPTY_IMAGE)
 		(*(*func(*libc.TLS, Tj_common_ptr))(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Ferr)).Ferror_exit})))(tls, cinfo)
 	}
-	if length != (*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fnum_components*libc.Int32FromInt32(3) {
+	if length != int32((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fnum_components*libc.Int32FromInt32(3)) {
 		(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Ferr)).Fmsg_code = int32(JERR_BAD_LENGTH)
 		(*(*func(*libc.TLS, Tj_common_ptr))(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Ferr)).Ferror_exit})))(tls, cinfo)
 	}
@@ -31790,7 +31790,7 @@ func _get_sos(tls *libc.TLS, cinfo Tj_decompress_ptr) (r Tboolean) {
 	(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Ferr)).Fmsg_code = int32(JTRC_SOS)
 	*(*int32)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Ferr + 24)) = n
 	(*(*func(*libc.TLS, Tj_common_ptr, int32))(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Ferr)).Femit_message})))(tls, cinfo, int32(1))
-	if length != n*libc.Int32FromInt32(2)+libc.Int32FromInt32(6) || n > int32(MAX_COMPS_IN_SCAN) || n == 0 && !((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fprogressive_mode != 0) {
+	if length != int32(n*libc.Int32FromInt32(2)+libc.Int32FromInt32(6)) || n > int32(MAX_COMPS_IN_SCAN) || n == 0 && !((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fprogressive_mode != 0) {
 		/* pseudo SOS marker only allowed in progressive mode */
 		(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Ferr)).Fmsg_code = int32(JERR_BAD_LENGTH)
 		(*(*func(*libc.TLS, Tj_common_ptr))(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Ferr)).Ferror_exit})))(tls, cinfo)
@@ -32112,7 +32112,7 @@ func _get_dht(tls *libc.TLS, cinfo Tj_decompress_ptr) (r Tboolean) {
 			;
 			i++
 		}
-		length -= libc.Int32FromInt32(1) + libc.Int32FromInt32(16)
+		length -= int32(libc.Int32FromInt32(1) + libc.Int32FromInt32(16))
 		_mp = (*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Ferr + 24
 		*(*int32)(unsafe.Pointer(_mp)) = libc.Int32FromUint8((*(*[17]TUINT8)(unsafe.Pointer(bp)))[int32(1)])
 		*(*int32)(unsafe.Pointer(_mp + 1*4)) = libc.Int32FromUint8((*(*[17]TUINT8)(unsafe.Pointer(bp)))[int32(2)])
@@ -32255,7 +32255,7 @@ func _get_dqt(tls *libc.TLS, cinfo Tj_decompress_ptr) (r Tboolean) {
 		}
 		quant_ptr = *(*uintptr)(unsafe.Pointer(cinfo + 164 + uintptr(n)*4))
 		if prec != 0 {
-			if length < libc.Int32FromInt32(DCTSIZE2)*libc.Int32FromInt32(2) {
+			if length < int32(libc.Int32FromInt32(DCTSIZE2)*libc.Int32FromInt32(2)) {
 				/* Initialize full table for safety. */
 				i = 0
 				for {
@@ -33738,7 +33738,7 @@ func Xjpeg_save_markers(tls *libc.TLS, cinfo Tj_decompress_ptr, marker_code int3
 	/* Length limit mustn't be larger than what we can allocate
 	 * (should only be a concern in a 16-bit environment).
 	 */
-	maxlength = libc.Int32FromUint32(libc.Uint32FromInt32((*Tjpeg_memory_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fmem)).Fmax_alloc_chunk) - libc.Uint32FromInt64(20))
+	maxlength = libc.Int32FromUint32(libc.Uint32FromInt32((*Tjpeg_memory_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fmem)).Fmax_alloc_chunk) - uint32(libc.Uint32FromInt64(20)))
 	if libc.Int32FromUint32(length_limit) > maxlength {
 		length_limit = libc.Uint32FromInt32(maxlength)
 	}
@@ -34351,7 +34351,7 @@ func _build_ycc_rgb_table1(tls *libc.TLS, cinfo Tj_decompress_ptr) {
 	(*Tmy_upsampler)(unsafe.Pointer(upsample)).FCr_g_tab = (*(*func(*libc.TLS, Tj_common_ptr, int32, Tsize_t) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_memory_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fmem)).Falloc_small})))(tls, cinfo, int32(JPOOL_IMAGE), libc.Uint32FromInt32(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))*libc.Uint32FromInt64(4))
 	(*Tmy_upsampler)(unsafe.Pointer(upsample)).FCb_g_tab = (*(*func(*libc.TLS, Tj_common_ptr, int32, Tsize_t) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_memory_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fmem)).Falloc_small})))(tls, cinfo, int32(JPOOL_IMAGE), libc.Uint32FromInt32(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))*libc.Uint32FromInt64(4))
 	i = 0
-	x = -libc.Int32FromInt32(CENTERJSAMPLE)
+	x = int32(-libc.Int32FromInt32(CENTERJSAMPLE))
 	for {
 		if !(i <= int32(MAXJSAMPLE)) {
 			break
@@ -34359,9 +34359,9 @@ func _build_ycc_rgb_table1(tls *libc.TLS, cinfo Tj_decompress_ptr) {
 		/* i is the actual input pixel value, in the range 0..MAXJSAMPLE */
 		/* The Cb or Cr value we are thinking of is x = i - CENTERJSAMPLE */
 		/* Cr=>R value is nearest int to 1.402 * x */
-		*(*int32)(unsafe.Pointer((*Tmy_upsampler)(unsafe.Pointer(upsample)).FCr_r_tab + uintptr(i)*4)) = (int32(libc.Float64FromFloat64(1.402)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS)
+		*(*int32)(unsafe.Pointer((*Tmy_upsampler)(unsafe.Pointer(upsample)).FCr_r_tab + uintptr(i)*4)) = int32((int32(libc.Float64FromFloat64(1.402)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS))
 		/* Cb=>B value is nearest int to 1.772 * x */
-		*(*int32)(unsafe.Pointer((*Tmy_upsampler)(unsafe.Pointer(upsample)).FCb_b_tab + uintptr(i)*4)) = (int32(libc.Float64FromFloat64(1.772)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS)
+		*(*int32)(unsafe.Pointer((*Tmy_upsampler)(unsafe.Pointer(upsample)).FCb_b_tab + uintptr(i)*4)) = int32((int32(libc.Float64FromFloat64(1.772)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS))
 		/* Cr=>G value is scaled-up -0.714136286 * x */
 		*(*TINT32)(unsafe.Pointer((*Tmy_upsampler)(unsafe.Pointer(upsample)).FCr_g_tab + uintptr(i)*4)) = -int32(libc.Float64FromFloat64(0.714136286)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * x
 		/* Cb=>G value is scaled-up -0.344136286 * x */
@@ -34387,7 +34387,7 @@ func _build_bg_ycc_rgb_table1(tls *libc.TLS, cinfo Tj_decompress_ptr) {
 	(*Tmy_upsampler)(unsafe.Pointer(upsample)).FCr_g_tab = (*(*func(*libc.TLS, Tj_common_ptr, int32, Tsize_t) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_memory_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fmem)).Falloc_small})))(tls, cinfo, int32(JPOOL_IMAGE), libc.Uint32FromInt32(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))*libc.Uint32FromInt64(4))
 	(*Tmy_upsampler)(unsafe.Pointer(upsample)).FCb_g_tab = (*(*func(*libc.TLS, Tj_common_ptr, int32, Tsize_t) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_memory_mgr)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fmem)).Falloc_small})))(tls, cinfo, int32(JPOOL_IMAGE), libc.Uint32FromInt32(libc.Int32FromInt32(MAXJSAMPLE)+libc.Int32FromInt32(1))*libc.Uint32FromInt64(4))
 	i = 0
-	x = -libc.Int32FromInt32(CENTERJSAMPLE)
+	x = int32(-libc.Int32FromInt32(CENTERJSAMPLE))
 	for {
 		if !(i <= int32(MAXJSAMPLE)) {
 			break
@@ -34395,9 +34395,9 @@ func _build_bg_ycc_rgb_table1(tls *libc.TLS, cinfo Tj_decompress_ptr) {
 		/* i is the actual input pixel value, in the range 0..MAXJSAMPLE */
 		/* The Cb or Cr value we are thinking of is x = i - CENTERJSAMPLE */
 		/* Cr=>R value is nearest int to 2.804 * x */
-		*(*int32)(unsafe.Pointer((*Tmy_upsampler)(unsafe.Pointer(upsample)).FCr_r_tab + uintptr(i)*4)) = (int32(libc.Float64FromFloat64(2.804)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS)
+		*(*int32)(unsafe.Pointer((*Tmy_upsampler)(unsafe.Pointer(upsample)).FCr_r_tab + uintptr(i)*4)) = int32((int32(libc.Float64FromFloat64(2.804)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS))
 		/* Cb=>B value is nearest int to 3.544 * x */
-		*(*int32)(unsafe.Pointer((*Tmy_upsampler)(unsafe.Pointer(upsample)).FCb_b_tab + uintptr(i)*4)) = (int32(libc.Float64FromFloat64(3.544)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS)
+		*(*int32)(unsafe.Pointer((*Tmy_upsampler)(unsafe.Pointer(upsample)).FCb_b_tab + uintptr(i)*4)) = int32((int32(libc.Float64FromFloat64(3.544)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5))*x + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(SCALEBITS)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(SCALEBITS))
 		/* Cr=>G value is scaled-up -1.428272572 * x */
 		*(*TINT32)(unsafe.Pointer((*Tmy_upsampler)(unsafe.Pointer(upsample)).FCr_g_tab + uintptr(i)*4)) = -int32(libc.Float64FromFloat64(1.428272572)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(SCALEBITS))+libc.Float64FromFloat64(0.5)) * x
 		/* Cb=>G value is scaled-up -0.688272572 * x */
@@ -34530,7 +34530,7 @@ func _h2v1_merged_upsample(tls *libc.TLS, cinfo Tj_decompress_ptr, input_buf TJS
 		v3 = inptr2
 		inptr2++
 		cr = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(v3)))
-		cgreen = (*(*TINT32)(unsafe.Pointer(Cbgtab + uintptr(cb)*4)) + *(*TINT32)(unsafe.Pointer(Crgtab + uintptr(cr)*4))) >> libc.Int32FromInt32(SCALEBITS)
+		cgreen = int32((*(*TINT32)(unsafe.Pointer(Cbgtab + uintptr(cb)*4)) + *(*TINT32)(unsafe.Pointer(Crgtab + uintptr(cr)*4))) >> libc.Int32FromInt32(SCALEBITS))
 		cblue = *(*int32)(unsafe.Pointer(Cbbtab + uintptr(cb)*4))
 		cred = *(*int32)(unsafe.Pointer(Crrtab + uintptr(cr)*4))
 		/* Fetch 2 Y values and emit 2 pixels */
@@ -34559,7 +34559,7 @@ func _h2v1_merged_upsample(tls *libc.TLS, cinfo Tj_decompress_ptr, input_buf TJS
 		cb = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1)))
 		cr = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr2)))
 		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(y+*(*int32)(unsafe.Pointer(Crrtab + uintptr(cr)*4)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(y+(*(*TINT32)(unsafe.Pointer(Cbgtab + uintptr(cb)*4))+*(*TINT32)(unsafe.Pointer(Crgtab + uintptr(cr)*4)))>>libc.Int32FromInt32(SCALEBITS))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(y+int32((*(*TINT32)(unsafe.Pointer(Cbgtab + uintptr(cb)*4))+*(*TINT32)(unsafe.Pointer(Crgtab + uintptr(cr)*4)))>>libc.Int32FromInt32(SCALEBITS)))))
 		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(y+*(*int32)(unsafe.Pointer(Cbbtab + uintptr(cb)*4)))))
 	}
 }
@@ -34600,7 +34600,7 @@ func _h2v2_merged_upsample(tls *libc.TLS, cinfo Tj_decompress_ptr, input_buf TJS
 		v3 = inptr2
 		inptr2++
 		cr = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(v3)))
-		cgreen = (*(*TINT32)(unsafe.Pointer(Cbgtab + uintptr(cb)*4)) + *(*TINT32)(unsafe.Pointer(Crgtab + uintptr(cr)*4))) >> libc.Int32FromInt32(SCALEBITS)
+		cgreen = int32((*(*TINT32)(unsafe.Pointer(Cbgtab + uintptr(cb)*4)) + *(*TINT32)(unsafe.Pointer(Crgtab + uintptr(cr)*4))) >> libc.Int32FromInt32(SCALEBITS))
 		cblue = *(*int32)(unsafe.Pointer(Cbbtab + uintptr(cb)*4))
 		cred = *(*int32)(unsafe.Pointer(Crrtab + uintptr(cr)*4))
 		/* Fetch 4 Y values and emit 4 pixels */
@@ -34641,7 +34641,7 @@ func _h2v2_merged_upsample(tls *libc.TLS, cinfo Tj_decompress_ptr, input_buf TJS
 	if (*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Foutput_width&uint32(1) != 0 {
 		cb = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr1)))
 		cr = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr2)))
-		cgreen = (*(*TINT32)(unsafe.Pointer(Cbgtab + uintptr(cb)*4)) + *(*TINT32)(unsafe.Pointer(Crgtab + uintptr(cr)*4))) >> libc.Int32FromInt32(SCALEBITS)
+		cgreen = int32((*(*TINT32)(unsafe.Pointer(Cbgtab + uintptr(cb)*4)) + *(*TINT32)(unsafe.Pointer(Crgtab + uintptr(cr)*4))) >> libc.Int32FromInt32(SCALEBITS))
 		cblue = *(*int32)(unsafe.Pointer(Cbbtab + uintptr(cb)*4))
 		cred = *(*int32)(unsafe.Pointer(Crrtab + uintptr(cr)*4))
 		y = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(inptr00)))
@@ -35748,19 +35748,19 @@ func Xjpeg_fdct_ifast(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		/* Apply unsigned->signed conversion. */
 		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = tmp10 + tmp11 - libc.Int32FromInt32(8)*libc.Int32FromInt32(CENTERJSAMPLE) /* phase 3 */
 		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = tmp10 - tmp11
-		z1 = (tmp12 + tmp13) * libc.Int32FromInt32(181) >> libc.Int32FromInt32(CONST_BITS1) /* c4 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = tmp13 + z1                            /* phase 5 */
+		z1 = int32((tmp12 + tmp13) * libc.Int32FromInt32(181) >> libc.Int32FromInt32(CONST_BITS1)) /* c4 */
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = tmp13 + z1                                   /* phase 5 */
 		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = tmp13 - z1
 		/* Odd part */
 		tmp10 = tmp4 + tmp5 /* phase 2 */
 		tmp11 = tmp5 + tmp6
 		tmp12 = tmp6 + tmp7
 		/* The rotator is modified from fig 4-8 to avoid extra negations. */
-		z5 = (tmp10 - tmp12) * libc.Int32FromInt32(98) >> libc.Int32FromInt32(CONST_BITS1) /* c6 */
-		z2 = tmp10*libc.Int32FromInt32(139)>>libc.Int32FromInt32(CONST_BITS1) + z5         /* c2-c6 */
-		z4 = tmp12*libc.Int32FromInt32(334)>>libc.Int32FromInt32(CONST_BITS1) + z5         /* c2+c6 */
-		z3 = tmp11 * libc.Int32FromInt32(181) >> libc.Int32FromInt32(CONST_BITS1)          /* c4 */
-		z11 = tmp7 + z3                                                                    /* phase 5 */
+		z5 = int32((tmp10 - tmp12) * libc.Int32FromInt32(98) >> libc.Int32FromInt32(CONST_BITS1)) /* c6 */
+		z2 = int32(tmp10*libc.Int32FromInt32(139)>>libc.Int32FromInt32(CONST_BITS1)) + z5         /* c2-c6 */
+		z4 = int32(tmp12*libc.Int32FromInt32(334)>>libc.Int32FromInt32(CONST_BITS1)) + z5         /* c2+c6 */
+		z3 = int32(tmp11 * libc.Int32FromInt32(181) >> libc.Int32FromInt32(CONST_BITS1))          /* c4 */
+		z11 = tmp7 + z3                                                                           /* phase 5 */
 		z13 = tmp7 - z3
 		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = z13 + z2 /* phase 6 */
 		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = z13 - z2
@@ -35794,7 +35794,7 @@ func Xjpeg_fdct_ifast(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp12 = tmp1 - tmp2
 		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = tmp10 + tmp11 /* phase 3 */
 		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = tmp10 - tmp11
-		z1 = (tmp12 + tmp13) * libc.Int32FromInt32(181) >> libc.Int32FromInt32(CONST_BITS1)                                 /* c4 */
+		z1 = int32((tmp12 + tmp13) * libc.Int32FromInt32(181) >> libc.Int32FromInt32(CONST_BITS1))                          /* c4 */
 		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = tmp13 + z1 /* phase 5 */
 		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = tmp13 - z1
 		/* Odd part */
@@ -35802,11 +35802,11 @@ func Xjpeg_fdct_ifast(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp11 = tmp5 + tmp6
 		tmp12 = tmp6 + tmp7
 		/* The rotator is modified from fig 4-8 to avoid extra negations. */
-		z5 = (tmp10 - tmp12) * libc.Int32FromInt32(98) >> libc.Int32FromInt32(CONST_BITS1) /* c6 */
-		z2 = tmp10*libc.Int32FromInt32(139)>>libc.Int32FromInt32(CONST_BITS1) + z5         /* c2-c6 */
-		z4 = tmp12*libc.Int32FromInt32(334)>>libc.Int32FromInt32(CONST_BITS1) + z5         /* c2+c6 */
-		z3 = tmp11 * libc.Int32FromInt32(181) >> libc.Int32FromInt32(CONST_BITS1)          /* c4 */
-		z11 = tmp7 + z3                                                                    /* phase 5 */
+		z5 = int32((tmp10 - tmp12) * libc.Int32FromInt32(98) >> libc.Int32FromInt32(CONST_BITS1)) /* c6 */
+		z2 = int32(tmp10*libc.Int32FromInt32(139)>>libc.Int32FromInt32(CONST_BITS1)) + z5         /* c2-c6 */
+		z4 = int32(tmp12*libc.Int32FromInt32(334)>>libc.Int32FromInt32(CONST_BITS1)) + z5         /* c2+c6 */
+		z3 = int32(tmp11 * libc.Int32FromInt32(181) >> libc.Int32FromInt32(CONST_BITS1))          /* c4 */
+		z11 = tmp7 + z3                                                                           /* phase 5 */
 		z13 = tmp7 - z3
 		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = z13 + z2 /* phase 6 */
 		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = z13 - z2
@@ -35929,26 +35929,26 @@ func Xjpeg_fdct_islow(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		/* Even part per LL&M figure 1 --- note that published figure is faulty;
 		 * rotator "c1" should be "c6".
 		 */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
 		tmp10 = tmp0 + tmp3
 		tmp12 = tmp0 - tmp3
 		tmp11 = tmp1 + tmp2
 		tmp13 = tmp1 - tmp2
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp11 - libc.Int32FromInt32(8)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = (tmp10 - tmp11) << libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp11 - int32(libc.Int32FromInt32(8)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32((tmp10 - tmp11) << libc.Int32FromInt32(PASS1_BITS))
 		z1 = (tmp12 + tmp13) * libc.Int32FromInt32(4433) /* c6 */
 		/* Add fudge factor here for final descale. */
 		z1 += libc.Int32FromInt32(1) << (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (z1 + tmp12*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (z1 - tmp13*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((z1 + tmp12*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((z1 - tmp13*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part per figure 8 --- note paper omits factor of sqrt(2).
 		 * i0..i3 in the paper are tmp0..tmp3 here.
 		 */
@@ -35971,10 +35971,10 @@ func Xjpeg_fdct_islow(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp2 = tmp2 * libc.Int32FromInt32(16819)         /*  c1+c3-c5+c7 */
 		tmp1 += z1 + tmp13
 		tmp2 += z1 + tmp12
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = tmp0 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = tmp1 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = tmp2 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = tmp3 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32(tmp0 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32(tmp1 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32(tmp2 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32(tmp3 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -36008,13 +36008,13 @@ func Xjpeg_fdct_islow(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp1 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4))
 		tmp2 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4))
 		tmp3 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp11) >> libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = (tmp10 - tmp11) >> libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp11) >> libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32((tmp10 - tmp11) >> libc.Int32FromInt32(PASS1_BITS))
 		z1 = (tmp12 + tmp13) * libc.Int32FromInt32(4433) /* c6 */
 		/* Add fudge factor here for final descale. */
 		z1 += libc.Int32FromInt32(1) << (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (z1 + tmp12*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (z1 - tmp13*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((z1 + tmp12*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((z1 - tmp13*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part per figure 8 --- note paper omits factor of sqrt(2).
 		 * i0..i3 in the paper are tmp0..tmp3 here.
 		 */
@@ -36037,10 +36037,10 @@ func Xjpeg_fdct_islow(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp2 = tmp2 * libc.Int32FromInt32(16819)         /*  c1+c3-c5+c7 */
 		tmp1 += z1 + tmp13
 		tmp2 += z1 + tmp12
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = tmp0 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = tmp1 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = tmp2 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = tmp3 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32(tmp0 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32(tmp1 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32(tmp2 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32(tmp3 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -36073,27 +36073,27 @@ func Xjpeg_fdct_7x7(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		}
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
-		tmp10 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp11 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp12 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
+		tmp10 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp11 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp12 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
 		z1 = tmp0 + tmp2
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (z1 + tmp1 + tmp3 - libc.Int32FromInt32(7)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((z1 + tmp1 + tmp3 - int32(libc.Int32FromInt32(7)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(PASS1_BITS))
 		tmp3 += tmp3
 		z1 -= tmp3
 		z1 -= tmp3
 		z1 = z1 * int32(libc.Float64FromFloat64(0.353553391)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))            /* (c2+c6-c4)/2 */
 		z2 = (tmp0 - tmp2) * int32(libc.Float64FromFloat64(0.920609002)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c2+c4-c6)/2 */
 		z3 = (tmp1 - tmp2) * int32(libc.Float64FromFloat64(0.314692123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (z1 + z2 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((z1 + z2 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		z1 -= z2
 		z2 = (tmp0 - tmp1) * int32(libc.Float64FromFloat64(0.881747734)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c4 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = (z2 + z3 - (tmp1-tmp3)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32((z2 + z3 - (tmp1-tmp3)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp1 = (tmp10 + tmp11) * int32(libc.Float64FromFloat64(0.935414347)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c3+c1-c5)/2 */
 		tmp2 = (tmp10 - tmp11) * int32(libc.Float64FromFloat64(0.170262339)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c3+c5-c1)/2 */
@@ -36104,9 +36104,9 @@ func Xjpeg_fdct_7x7(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp3 = (tmp10 + tmp12) * int32(libc.Float64FromFloat64(0.613604268)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c5 */
 		tmp0 += tmp3
 		tmp2 += tmp3 + tmp12*int32(libc.Float64FromFloat64(1.870828693)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c3+c1-c5 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -36135,18 +36135,18 @@ func Xjpeg_fdct_7x7(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp11 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4))
 		tmp12 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4))
 		z1 = tmp0 + tmp2
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((z1+tmp1+tmp3)*int32(libc.Float64FromFloat64(1.306122449)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((z1+tmp1+tmp3)*int32(libc.Float64FromFloat64(1.306122449)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		tmp3 += tmp3
 		z1 -= tmp3
 		z1 -= tmp3
 		z1 = z1 * int32(libc.Float64FromFloat64(0.46178402)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))             /* (c2+c6-c4)/2 */
 		z2 = (tmp0 - tmp2) * int32(libc.Float64FromFloat64(1.202428084)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c2+c4-c6)/2 */
 		z3 = (tmp1 - tmp2) * int32(libc.Float64FromFloat64(0.411026446)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (z1 + z2 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((z1 + z2 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		z1 -= z2
 		z2 = (tmp0 - tmp1) * int32(libc.Float64FromFloat64(1.151670509)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c4 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = (z2 + z3 - (tmp1-tmp3)*int32(libc.Float64FromFloat64(0.923568041)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32((z2 + z3 - (tmp1-tmp3)*int32(libc.Float64FromFloat64(0.923568041)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp1 = (tmp10 + tmp11) * int32(libc.Float64FromFloat64(1.221765677)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c3+c1-c5)/2 */
 		tmp2 = (tmp10 - tmp11) * int32(libc.Float64FromFloat64(0.222383464)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c3+c5-c1)/2 */
@@ -36157,9 +36157,9 @@ func Xjpeg_fdct_7x7(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp3 = (tmp10 + tmp12) * int32(libc.Float64FromFloat64(0.80144231)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c5 */
 		tmp0 += tmp3
 		tmp2 += tmp3 + tmp12*int32(libc.Float64FromFloat64(2.443531355)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c3+c1-c5 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -36192,23 +36192,23 @@ func Xjpeg_fdct_6x6(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		}
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp11 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp11 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
 		tmp10 = tmp0 + tmp2
 		tmp12 = tmp0 - tmp2
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp11 - libc.Int32FromInt32(6)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp12*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = ((tmp10-tmp11-tmp11)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp11 - int32(libc.Int32FromInt32(6)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp12*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32(((tmp10-tmp11-tmp11)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp10 = ((tmp0+tmp2)*int32(libc.Float64FromFloat64(0.366025404)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = tmp10 + (tmp0+tmp1)<<libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp0 - tmp1 - tmp2) << libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = tmp10 + (tmp2-tmp1)<<libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32(tmp10 + (tmp0+tmp1)<<libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp0 - tmp1 - tmp2) << libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32(tmp10 + (tmp2-tmp1)<<libc.Int32FromInt32(PASS1_BITS))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -36237,14 +36237,14 @@ func Xjpeg_fdct_6x6(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp0 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4))
 		tmp1 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4))
 		tmp2 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp10+tmp11)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp12*int32(libc.Float64FromFloat64(2.177324216)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = ((tmp10-tmp11-tmp11)*int32(libc.Float64FromFloat64(1.257078722)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp10+tmp11)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp12*int32(libc.Float64FromFloat64(2.177324216)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32(((tmp10-tmp11-tmp11)*int32(libc.Float64FromFloat64(1.257078722)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp10 = (tmp0 + tmp2) * int32(libc.Float64FromFloat64(0.650711829)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c5 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp10 + (tmp0+tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = ((tmp0-tmp1-tmp2)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp10 + (tmp2-tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp10 + (tmp0+tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32(((tmp0-tmp1-tmp2)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp10 + (tmp2-tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -36279,24 +36279,24 @@ func Xjpeg_fdct_5x5(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		}
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))))
 		tmp10 = tmp0 + tmp1
 		tmp11 = tmp0 - tmp1
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp2 - libc.Int32FromInt32(5)*libc.Int32FromInt32(CENTERJSAMPLE)) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp2 - int32(libc.Int32FromInt32(5)*libc.Int32FromInt32(CENTERJSAMPLE))) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		tmp11 = tmp11 * int32(libc.Float64FromFloat64(0.790569415)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c2+c4)/2 */
 		tmp10 -= tmp2 << int32(2)
 		tmp10 = tmp10 * int32(libc.Float64FromFloat64(0.353553391)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c2-c4)/2 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp11 + tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = (tmp11 - tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp11 + tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32((tmp11 - tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
 		/* Odd part */
 		tmp10 = (tmp0 + tmp1) * int32(libc.Float64FromFloat64(0.831253876)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c3 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp10 + tmp0*int32(libc.Float64FromFloat64(0.513743148)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp10 - tmp1*int32(libc.Float64FromFloat64(2.176250899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp10 + tmp0*int32(libc.Float64FromFloat64(0.513743148)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp10 - tmp1*int32(libc.Float64FromFloat64(2.176250899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -36324,16 +36324,16 @@ func Xjpeg_fdct_5x5(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp11 = tmp0 - tmp1
 		tmp0 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4))
 		tmp1 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp10+tmp2)*int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp10+tmp2)*int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		tmp11 = tmp11 * int32(libc.Float64FromFloat64(1.011928851)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c2+c4)/2 */
 		tmp10 -= tmp2 << int32(2)
 		tmp10 = tmp10 * int32(libc.Float64FromFloat64(0.45254834)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c2-c4)/2 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp11 + tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = (tmp11 - tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp11 + tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32((tmp11 - tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp10 = (tmp0 + tmp1) * int32(libc.Float64FromFloat64(1.064004961)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c3 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp10 + tmp0*int32(libc.Float64FromFloat64(0.65759123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp10 - tmp1*int32(libc.Float64FromFloat64(2.785601151)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp10 + tmp0*int32(libc.Float64FromFloat64(0.65759123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp10 - tmp1*int32(libc.Float64FromFloat64(2.785601151)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -36367,19 +36367,19 @@ func Xjpeg_fdct_4x4(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		}
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2)))
-		tmp10 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
-		tmp11 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))))
+		tmp10 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
+		tmp11 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp0 + tmp1 - libc.Int32FromInt32(4)*libc.Int32FromInt32(CENTERJSAMPLE)) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp0 - tmp1) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp0 + tmp1 - int32(libc.Int32FromInt32(4)*libc.Int32FromInt32(CENTERJSAMPLE))) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp0 - tmp1) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2)))
 		/* Odd part */
 		tmp0 = (tmp10 + tmp11) * libc.Int32FromInt32(4433) /* c6 */
 		/* Add fudge factor here for final descale. */
 		tmp0 += libc.Int32FromInt32(1) << (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(3))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp0 + tmp10*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp0 - tmp11*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp0 + tmp10*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp0 - tmp11*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(2)))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -36403,14 +36403,14 @@ func Xjpeg_fdct_4x4(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp1 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) + *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4))
 		tmp10 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4))
 		tmp11 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = (tmp0 + tmp1) >> libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp0 - tmp1) >> libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32((tmp0 + tmp1) >> libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp0 - tmp1) >> libc.Int32FromInt32(PASS1_BITS))
 		/* Odd part */
 		tmp0 = (tmp10 + tmp11) * libc.Int32FromInt32(4433) /* c6 */
 		/* Add fudge factor here for final descale. */
 		tmp0 += libc.Int32FromInt32(1) << (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp0 + tmp10*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp0 - tmp11*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp0 + tmp10*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp0 - tmp11*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -36445,14 +36445,14 @@ func Xjpeg_fdct_3x3(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		}
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp0 + tmp1 - libc.Int32FromInt32(3)*libc.Int32FromInt32(CENTERJSAMPLE)) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = ((tmp0-tmp1-tmp1)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp0 + tmp1 - int32(libc.Int32FromInt32(3)*libc.Int32FromInt32(CENTERJSAMPLE))) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32(((tmp0-tmp1-tmp1)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(2)))
 		/* Odd part */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp2*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp2*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(2)))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -36476,10 +36476,10 @@ func Xjpeg_fdct_3x3(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp0 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) + *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4))
 		tmp1 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4))
 		tmp2 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp0+tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = ((tmp0-tmp1-tmp1)*int32(libc.Float64FromFloat64(1.257078722)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp0+tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32(((tmp0-tmp1-tmp1)*int32(libc.Float64FromFloat64(1.257078722)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp2*int32(libc.Float64FromFloat64(2.177324216)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp2*int32(libc.Float64FromFloat64(2.177324216)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -36559,33 +36559,33 @@ func Xjpeg_fdct_9x9(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 	for {
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
-		tmp10 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp11 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp12 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp13 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
+		tmp10 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp11 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp12 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp13 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
 		z1 = tmp0 + tmp2 + tmp3
 		z2 = tmp1 + tmp4
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (z1 + z2 - libc.Int32FromInt32(9)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(1)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = ((z1-z2-z2)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((z1 + z2 - int32(libc.Int32FromInt32(9)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32(((z1-z2-z2)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
 		z1 = (tmp0 - tmp2) * int32(libc.Float64FromFloat64(1.328926049)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c2 */
 		z2 = (tmp1 - tmp4 - tmp4) * int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = ((tmp2-tmp3)*int32(libc.Float64FromFloat64(1.083350441)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = ((tmp3-tmp0)*int32(libc.Float64FromFloat64(0.245575608)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + z1 - z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32(((tmp2-tmp3)*int32(libc.Float64FromFloat64(1.083350441)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32(((tmp3-tmp0)*int32(libc.Float64FromFloat64(0.245575608)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + z1 - z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
 		/* Odd part */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = ((tmp10-tmp12-tmp13)*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32(((tmp10-tmp12-tmp13)*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
 		tmp11 = tmp11 * int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))          /* c3 */
 		tmp0 = (tmp10 + tmp12) * int32(libc.Float64FromFloat64(0.909038955)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c5 */
 		tmp1 = (tmp10 + tmp13) * int32(libc.Float64FromFloat64(0.483689525)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c7 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp11 + tmp0 + tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp11 + tmp0 + tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
 		tmp2 = (tmp12 - tmp13) * int32(libc.Float64FromFloat64(1.392728481)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c1 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp0 - tmp11 - tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = (tmp1 - tmp11 + tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp0 - tmp11 - tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32((tmp1 - tmp11 + tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
 		ctr++
 		if ctr != int32(DCTSIZE) {
 			if ctr == int32(9) {
@@ -36623,21 +36623,21 @@ func Xjpeg_fdct_9x9(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp13 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4))
 		z1 = tmp0 + tmp2 + tmp3
 		z2 = tmp1 + tmp4
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((z1+z2)*int32(libc.Float64FromFloat64(1.580246914)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = ((z1-z2-z2)*int32(libc.Float64FromFloat64(1.117403309)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((z1+z2)*int32(libc.Float64FromFloat64(1.580246914)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32(((z1-z2-z2)*int32(libc.Float64FromFloat64(1.117403309)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		z1 = (tmp0 - tmp2) * int32(libc.Float64FromFloat64(2.100031287)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c2 */
 		z2 = (tmp1 - tmp4 - tmp4) * int32(libc.Float64FromFloat64(1.117403309)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = ((tmp2-tmp3)*int32(libc.Float64FromFloat64(1.71196119)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = ((tmp3-tmp0)*int32(libc.Float64FromFloat64(0.388070096)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + z1 - z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32(((tmp2-tmp3)*int32(libc.Float64FromFloat64(1.71196119)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32(((tmp3-tmp0)*int32(libc.Float64FromFloat64(0.388070096)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + z1 - z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		/* Odd part */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = ((tmp10-tmp12-tmp13)*int32(libc.Float64FromFloat64(1.935399303)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32(((tmp10-tmp12-tmp13)*int32(libc.Float64FromFloat64(1.935399303)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		tmp11 = tmp11 * int32(libc.Float64FromFloat64(1.935399303)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))          /* c3 */
 		tmp0 = (tmp10 + tmp12) * int32(libc.Float64FromFloat64(1.436506004)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c5 */
 		tmp1 = (tmp10 + tmp13) * int32(libc.Float64FromFloat64(0.764348879)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c7 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp11 + tmp0 + tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp11 + tmp0 + tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		tmp2 = (tmp12 - tmp13) * int32(libc.Float64FromFloat64(2.200854883)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c1 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp0 - tmp11 - tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = (tmp1 - tmp11 + tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp0 - tmp11 - tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32((tmp1 - tmp11 + tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		dataptr += 4 /* advance pointer to next column */
 		wsptr += 4   /* advance pointer to next column */
 		goto _2
@@ -36670,37 +36670,37 @@ func Xjpeg_fdct_10x10(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 	for {
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp12 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp12 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
 		tmp10 = tmp0 + tmp4
 		tmp13 = tmp0 - tmp4
 		tmp11 = tmp1 + tmp3
 		tmp14 = tmp1 - tmp3
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp11 + tmp12 - libc.Int32FromInt32(10)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(1)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp11 + tmp12 - int32(libc.Int32FromInt32(10)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(1))
 		tmp12 += tmp12
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = ((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.144122806)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp11-tmp12)*int32(libc.Float64FromFloat64(0.437016024)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32(((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.144122806)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp11-tmp12)*int32(libc.Float64FromFloat64(0.437016024)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
 		tmp10 = (tmp13 + tmp14) * int32(libc.Float64FromFloat64(0.831253876)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp10 + tmp13*int32(libc.Float64FromFloat64(0.513743148)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (tmp10 - tmp14*int32(libc.Float64FromFloat64(2.176250899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp10 + tmp13*int32(libc.Float64FromFloat64(0.513743148)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((tmp10 - tmp14*int32(libc.Float64FromFloat64(2.176250899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
 		/* Odd part */
 		tmp10 = tmp0 + tmp4
 		tmp11 = tmp1 - tmp3
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp10 - tmp11 - tmp2) << libc.Int32FromInt32(1)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp10 - tmp11 - tmp2) << libc.Int32FromInt32(1))
 		tmp2 <<= int32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp0*int32(libc.Float64FromFloat64(1.396802247)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp1*int32(libc.Float64FromFloat64(1.260073511)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp2 + tmp3*int32(libc.Float64FromFloat64(0.642039522)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.221231742)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp0*int32(libc.Float64FromFloat64(1.396802247)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp1*int32(libc.Float64FromFloat64(1.260073511)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp2 + tmp3*int32(libc.Float64FromFloat64(0.642039522)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.221231742)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
 		tmp12 = (tmp0-tmp4)*int32(libc.Float64FromFloat64(0.951056516)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp1+tmp3)*int32(libc.Float64FromFloat64(0.587785252)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c1-c9)/2 */
 		tmp13 = (tmp10+tmp11)*int32(libc.Float64FromFloat64(0.309016994)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp11<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)) - tmp2
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp12 + tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = (tmp12 - tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp12 + tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32((tmp12 - tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
 		ctr++
 		if ctr != int32(DCTSIZE) {
 			if ctr == int32(10) {
@@ -36741,22 +36741,22 @@ func Xjpeg_fdct_10x10(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp2 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4))
 		tmp3 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4))
 		tmp4 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp10+tmp11+tmp12)*int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp10+tmp11+tmp12)*int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		tmp12 += tmp12
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = ((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.464477191)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp11-tmp12)*int32(libc.Float64FromFloat64(0.559380511)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32(((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.464477191)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp11-tmp12)*int32(libc.Float64FromFloat64(0.559380511)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		tmp10 = (tmp13 + tmp14) * int32(libc.Float64FromFloat64(1.064004961)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp10 + tmp13*int32(libc.Float64FromFloat64(0.65759123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (tmp10 - tmp14*int32(libc.Float64FromFloat64(2.785601151)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp10 + tmp13*int32(libc.Float64FromFloat64(0.65759123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((tmp10 - tmp14*int32(libc.Float64FromFloat64(2.785601151)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		/* Odd part */
 		tmp10 = tmp0 + tmp4
 		tmp11 = tmp1 - tmp3
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = ((tmp10-tmp11-tmp2)*int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32(((tmp10-tmp11-tmp2)*int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		tmp2 = tmp2 * int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* 32/25 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp0*int32(libc.Float64FromFloat64(1.787906876)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp1*int32(libc.Float64FromFloat64(1.612894094)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp2 + tmp3*int32(libc.Float64FromFloat64(0.821810588)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.28317663)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp0*int32(libc.Float64FromFloat64(1.787906876)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp1*int32(libc.Float64FromFloat64(1.612894094)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp2 + tmp3*int32(libc.Float64FromFloat64(0.821810588)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.28317663)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		tmp12 = (tmp0-tmp4)*int32(libc.Float64FromFloat64(1.217352341)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp1+tmp3)*int32(libc.Float64FromFloat64(0.752365123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c1-c9)/2 */
 		tmp13 = (tmp10+tmp11)*int32(libc.Float64FromFloat64(0.395541753)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp11*int32(libc.Float64FromFloat64(0.64)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp2     /* 16/25 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp12 + tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = (tmp12 - tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp12 + tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32((tmp12 - tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		dataptr += 4 /* advance pointer to next column */
 		wsptr += 4   /* advance pointer to next column */
 		goto _2
@@ -36789,19 +36789,19 @@ func Xjpeg_fdct_11x11(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 	for {
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp10 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp11 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp12 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp13 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp14 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp10 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp11 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp12 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp13 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp14 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp0 + tmp1 + tmp2 + tmp3 + tmp4 + tmp5 - libc.Int32FromInt32(11)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(1)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp0 + tmp1 + tmp2 + tmp3 + tmp4 + tmp5 - int32(libc.Int32FromInt32(11)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(1))
 		tmp5 += tmp5
 		tmp0 -= tmp5
 		tmp1 -= tmp5
@@ -36811,9 +36811,9 @@ func Xjpeg_fdct_11x11(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		z1 = (tmp0+tmp3)*int32(libc.Float64FromFloat64(1.356927976)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp2+tmp4)*int32(libc.Float64FromFloat64(0.201263574)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c10 */
 		z2 = (tmp1 - tmp3) * int32(libc.Float64FromFloat64(0.926112931)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                      /* c6 */
 		z3 = (tmp0 - tmp1) * int32(libc.Float64FromFloat64(1.189712156)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                      /* c4 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (z1 + z2 - tmp3*int32(libc.Float64FromFloat64(1.01830059)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp4*int32(libc.Float64FromFloat64(1.39097573)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = (z2 + z3 + tmp1*int32(libc.Float64FromFloat64(0.06233565)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp2*int32(libc.Float64FromFloat64(1.356927976)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.587485545)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (z1 + z3 - tmp0*int32(libc.Float64FromFloat64(1.6205272)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp2*int32(libc.Float64FromFloat64(0.78874912)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((z1 + z2 - tmp3*int32(libc.Float64FromFloat64(1.01830059)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp4*int32(libc.Float64FromFloat64(1.39097573)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32((z2 + z3 + tmp1*int32(libc.Float64FromFloat64(0.06233565)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp2*int32(libc.Float64FromFloat64(1.356927976)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.587485545)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((z1 + z3 - tmp0*int32(libc.Float64FromFloat64(1.6205272)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp2*int32(libc.Float64FromFloat64(0.78874912)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
 		/* Odd part */
 		tmp1 = (tmp10 + tmp11) * int32(libc.Float64FromFloat64(1.286413905)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                             /* c3 */
 		tmp2 = (tmp10 + tmp12) * int32(libc.Float64FromFloat64(1.068791298)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                             /* c5 */
@@ -36825,10 +36825,10 @@ func Xjpeg_fdct_11x11(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp10 = (tmp12 + tmp13) * int32(libc.Float64FromFloat64(0.398430003)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                            /* c9 */
 		tmp2 += tmp4 + tmp10 - tmp12*int32(libc.Float64FromFloat64(1.989053629)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp14*int32(libc.Float64FromFloat64(1.399818907)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))      /* c1 */
 		tmp3 += tmp5 + tmp10 + tmp13*int32(libc.Float64FromFloat64(1.305598626)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp14*int32(libc.Float64FromFloat64(1.286413905)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))      /* c3 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = (tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32((tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(1)))
 		ctr++
 		if ctr != int32(DCTSIZE) {
 			if ctr == int32(11) {
@@ -36866,7 +36866,7 @@ func Xjpeg_fdct_11x11(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp12 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4))
 		tmp13 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4))
 		tmp14 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp0+tmp1+tmp2+tmp3+tmp4+tmp5)*int32(libc.Float64FromFloat64(1.05785124)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp0+tmp1+tmp2+tmp3+tmp4+tmp5)*int32(libc.Float64FromFloat64(1.05785124)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		tmp5 += tmp5
 		tmp0 -= tmp5
 		tmp1 -= tmp5
@@ -36876,9 +36876,9 @@ func Xjpeg_fdct_11x11(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		z1 = (tmp0+tmp3)*int32(libc.Float64FromFloat64(1.435427942)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp2+tmp4)*int32(libc.Float64FromFloat64(0.212906922)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c10 */
 		z2 = (tmp1 - tmp3) * int32(libc.Float64FromFloat64(0.979689713)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                      /* c6 */
 		z3 = (tmp0 - tmp1) * int32(libc.Float64FromFloat64(1.258538479)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                      /* c4 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (z1 + z2 - tmp3*int32(libc.Float64FromFloat64(1.077210542)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp4*int32(libc.Float64FromFloat64(1.4714454)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = (z2 + z3 + tmp1*int32(libc.Float64FromFloat64(0.065941844)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp2*int32(libc.Float64FromFloat64(1.435427942)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.621472312)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (z1 + z3 - tmp0*int32(libc.Float64FromFloat64(1.714276708)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp2*int32(libc.Float64FromFloat64(0.834379234)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((z1 + z2 - tmp3*int32(libc.Float64FromFloat64(1.077210542)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp4*int32(libc.Float64FromFloat64(1.4714454)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32((z2 + z3 + tmp1*int32(libc.Float64FromFloat64(0.065941844)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp2*int32(libc.Float64FromFloat64(1.435427942)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.621472312)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((z1 + z3 - tmp0*int32(libc.Float64FromFloat64(1.714276708)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp2*int32(libc.Float64FromFloat64(0.834379234)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		/* Odd part */
 		tmp1 = (tmp10 + tmp11) * int32(libc.Float64FromFloat64(1.360834544)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                             /* c3 */
 		tmp2 = (tmp10 + tmp12) * int32(libc.Float64FromFloat64(1.130622199)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                             /* c5 */
@@ -36890,10 +36890,10 @@ func Xjpeg_fdct_11x11(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp10 = (tmp12 + tmp13) * int32(libc.Float64FromFloat64(0.421479672)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                            /* c9 */
 		tmp2 += tmp4 + tmp10 - tmp12*int32(libc.Float64FromFloat64(2.104122847)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp14*int32(libc.Float64FromFloat64(1.480800167)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))      /* c1 */
 		tmp3 += tmp5 + tmp10 + tmp13*int32(libc.Float64FromFloat64(1.381129125)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp14*int32(libc.Float64FromFloat64(1.360834544)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))      /* c3 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = (tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32((tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		dataptr += 4 /* advance pointer to next column */
 		wsptr += 4   /* advance pointer to next column */
 		goto _2
@@ -36924,29 +36924,29 @@ func Xjpeg_fdct_12x12(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 	for {
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
 		tmp10 = tmp0 + tmp5
 		tmp13 = tmp0 - tmp5
 		tmp11 = tmp1 + tmp4
 		tmp14 = tmp1 - tmp4
 		tmp12 = tmp2 + tmp3
 		tmp15 = tmp2 - tmp3
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = tmp10 + tmp11 + tmp12 - libc.Int32FromInt32(12)*libc.Int32FromInt32(CENTERJSAMPLE)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = tmp10 + tmp11 + tmp12 - int32(libc.Int32FromInt32(12)*libc.Int32FromInt32(CENTERJSAMPLE))
 		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = tmp13 - tmp14 - tmp15
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = ((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp14 - tmp15 + (tmp13+tmp15)*int32(libc.Float64FromFloat64(1.366025404)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32(((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp14 - tmp15 + (tmp13+tmp15)*int32(libc.Float64FromFloat64(1.366025404)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
 		/* Odd part */
 		tmp10 = (tmp1 + tmp4) * libc.Int32FromInt32(4433)                                                                                                                                                                                                                                                                                 /* c9 */
 		tmp14 = tmp10 + tmp1*libc.Int32FromInt32(6270)                                                                                                                                                                                                                                                                                    /* c3-c9 */
@@ -36958,10 +36958,10 @@ func Xjpeg_fdct_12x12(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp12 += tmp11 - tmp15 - tmp2*int32(libc.Float64FromFloat64(2.339493912)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp5*int32(libc.Float64FromFloat64(0.860918669)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c7 */
 		tmp13 += tmp11 - tmp14 + tmp3*int32(libc.Float64FromFloat64(0.725788011)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(1.121971054)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c5 */
 		tmp11 = tmp15 + (tmp0-tmp3)*int32(libc.Float64FromFloat64(1.306562965)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp2+tmp5)*libc.Int32FromInt32(4433)                                                                                                                    /* c9 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = (tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32((tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
 		ctr++
 		if ctr != int32(DCTSIZE) {
 			if ctr == int32(12) {
@@ -37006,10 +37006,10 @@ func Xjpeg_fdct_12x12(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp3 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4))
 		tmp4 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4))
 		tmp5 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp10+tmp11+tmp12)*int32(libc.Float64FromFloat64(0.888888889)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = ((tmp13-tmp14-tmp15)*int32(libc.Float64FromFloat64(0.888888889)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = ((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.088662108)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = ((tmp14-tmp15)*int32(libc.Float64FromFloat64(0.888888889)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp13+tmp15)*int32(libc.Float64FromFloat64(1.214244803)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp10+tmp11+tmp12)*int32(libc.Float64FromFloat64(0.888888889)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32(((tmp13-tmp14-tmp15)*int32(libc.Float64FromFloat64(0.888888889)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32(((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.088662108)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32(((tmp14-tmp15)*int32(libc.Float64FromFloat64(0.888888889)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp13+tmp15)*int32(libc.Float64FromFloat64(1.214244803)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
 		/* Odd part */
 		tmp10 = (tmp1 + tmp4) * int32(libc.Float64FromFloat64(0.4810632)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                                  /* c9 */
 		tmp14 = tmp10 + tmp1*int32(libc.Float64FromFloat64(0.680326102)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                                   /* c3-c9 */
@@ -37021,10 +37021,10 @@ func Xjpeg_fdct_12x12(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp12 += tmp11 - tmp15 - tmp2*int32(libc.Float64FromFloat64(2.079550144)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp5*int32(libc.Float64FromFloat64(0.765261039)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c7 */
 		tmp13 += tmp11 - tmp14 + tmp3*int32(libc.Float64FromFloat64(0.645144899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(0.997307603)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c5 */
 		tmp11 = tmp15 + (tmp0-tmp3)*int32(libc.Float64FromFloat64(1.161389302)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp2+tmp5)*int32(libc.Float64FromFloat64(0.4810632)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))     /* c9 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = (tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32((tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
 		dataptr += 4 /* advance pointer to next column */
 		wsptr += 4   /* advance pointer to next column */
 		goto _2
@@ -37055,21 +37055,21 @@ func Xjpeg_fdct_13x13(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 	for {
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp6 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp10 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12)))
-		tmp11 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp12 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp13 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp14 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp15 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp6 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp10 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12))))
+		tmp11 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp12 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp13 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp14 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp15 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = tmp0 + tmp1 + tmp2 + tmp3 + tmp4 + tmp5 + tmp6 - libc.Int32FromInt32(13)*libc.Int32FromInt32(CENTERJSAMPLE)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = tmp0 + tmp1 + tmp2 + tmp3 + tmp4 + tmp5 + tmp6 - int32(libc.Int32FromInt32(13)*libc.Int32FromInt32(CENTERJSAMPLE))
 		tmp6 += tmp6
 		tmp0 -= tmp6
 		tmp1 -= tmp6
@@ -37077,11 +37077,11 @@ func Xjpeg_fdct_13x13(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp3 -= tmp6
 		tmp4 -= tmp6
 		tmp5 -= tmp6
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp0*int32(libc.Float64FromFloat64(1.373119086)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp1*int32(libc.Float64FromFloat64(1.058554052)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp2*int32(libc.Float64FromFloat64(0.501487041)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp3*int32(libc.Float64FromFloat64(0.170464608)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp4*int32(libc.Float64FromFloat64(0.803364869)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(1.25222392)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp0*int32(libc.Float64FromFloat64(1.373119086)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp1*int32(libc.Float64FromFloat64(1.058554052)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp2*int32(libc.Float64FromFloat64(0.501487041)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp3*int32(libc.Float64FromFloat64(0.170464608)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp4*int32(libc.Float64FromFloat64(0.803364869)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(1.25222392)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
 		z1 = (tmp0-tmp2)*int32(libc.Float64FromFloat64(1.155388986)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp3-tmp4)*int32(libc.Float64FromFloat64(0.435816023)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp1-tmp5)*int32(libc.Float64FromFloat64(0.316450131)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c8-c12)/2 */
 		z2 = (tmp0+tmp2)*int32(libc.Float64FromFloat64(0.096834934)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp3+tmp4)*int32(libc.Float64FromFloat64(0.937303064)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp1+tmp5)*int32(libc.Float64FromFloat64(0.486914739)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c8+c12)/2 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = (z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (z1 - z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32((z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((z1 - z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
 		/* Odd part */
 		tmp1 = (tmp10 + tmp11) * int32(libc.Float64FromFloat64(1.322312651)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                           /* c3 */
 		tmp2 = (tmp10 + tmp12) * int32(libc.Float64FromFloat64(1.163874945)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                           /* c5 */
@@ -37093,10 +37093,10 @@ func Xjpeg_fdct_13x13(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp6 = (tmp12 + tmp13) * -int32(libc.Float64FromFloat64(0.657217813)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                          /* -c9 */
 		tmp2 += tmp4 + tmp6 - tmp12*int32(libc.Float64FromFloat64(1.572116027)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp15*int32(libc.Float64FromFloat64(2.260109708)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))     /* c3+c7 */
 		tmp3 += tmp5 + tmp6 + tmp13*int32(libc.Float64FromFloat64(2.205608352)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp15*int32(libc.Float64FromFloat64(1.742345811)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))     /* c1+c11 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = (tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32((tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
 		ctr++
 		if ctr != int32(DCTSIZE) {
 			if ctr == int32(13) {
@@ -37136,7 +37136,7 @@ func Xjpeg_fdct_13x13(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp13 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4))
 		tmp14 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4))
 		tmp15 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp0+tmp1+tmp2+tmp3+tmp4+tmp5+tmp6)*int32(libc.Float64FromFloat64(0.75739645)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp0+tmp1+tmp2+tmp3+tmp4+tmp5+tmp6)*int32(libc.Float64FromFloat64(0.75739645)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
 		tmp6 += tmp6
 		tmp0 -= tmp6
 		tmp1 -= tmp6
@@ -37144,11 +37144,11 @@ func Xjpeg_fdct_13x13(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp3 -= tmp6
 		tmp4 -= tmp6
 		tmp5 -= tmp6
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp0*int32(libc.Float64FromFloat64(1.039995521)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp1*int32(libc.Float64FromFloat64(0.801745081)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp2*int32(libc.Float64FromFloat64(0.379824504)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp3*int32(libc.Float64FromFloat64(0.129109289)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp4*int32(libc.Float64FromFloat64(0.6084657)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(0.948429952)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp0*int32(libc.Float64FromFloat64(1.039995521)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp1*int32(libc.Float64FromFloat64(0.801745081)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp2*int32(libc.Float64FromFloat64(0.379824504)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp3*int32(libc.Float64FromFloat64(0.129109289)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp4*int32(libc.Float64FromFloat64(0.6084657)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(0.948429952)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
 		z1 = (tmp0-tmp2)*int32(libc.Float64FromFloat64(0.875087516)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp3-tmp4)*int32(libc.Float64FromFloat64(0.330085509)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp1-tmp5)*int32(libc.Float64FromFloat64(0.239678205)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c8-c12)/2 */
 		z2 = (tmp0+tmp2)*int32(libc.Float64FromFloat64(0.073342435)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp3+tmp4)*int32(libc.Float64FromFloat64(0.709910013)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp1+tmp5)*int32(libc.Float64FromFloat64(0.368787494)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c8+c12)/2 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = (z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (z1 - z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32((z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((z1 - z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
 		/* Odd part */
 		tmp1 = (tmp10 + tmp11) * int32(libc.Float64FromFloat64(1.001514908)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                             /* c3 */
 		tmp2 = (tmp10 + tmp12) * int32(libc.Float64FromFloat64(0.881514751)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                             /* c5 */
@@ -37160,10 +37160,10 @@ func Xjpeg_fdct_13x13(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp6 = (tmp12 + tmp13) * -int32(libc.Float64FromFloat64(0.497774438)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                            /* -c9 */
 		tmp2 += tmp4 + tmp6 - tmp12*int32(libc.Float64FromFloat64(1.190715098)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp15*int32(libc.Float64FromFloat64(1.711799069)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))       /* c3+c7 */
 		tmp3 += tmp5 + tmp6 + tmp13*int32(libc.Float64FromFloat64(1.670519935)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp15*int32(libc.Float64FromFloat64(1.319646532)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))       /* c1+c11 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = (tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32((tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
 		dataptr += 4 /* advance pointer to next column */
 		wsptr += 4   /* advance pointer to next column */
 		goto _2
@@ -37194,33 +37194,33 @@ func Xjpeg_fdct_14x14(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 	for {
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp13 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp6 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp13 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp6 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
 		tmp10 = tmp0 + tmp6
 		tmp14 = tmp0 - tmp6
 		tmp11 = tmp1 + tmp5
 		tmp15 = tmp1 - tmp5
 		tmp12 = tmp2 + tmp4
 		tmp16 = tmp2 - tmp4
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp6 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp6 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = tmp10 + tmp11 + tmp12 + tmp13 - libc.Int32FromInt32(14)*libc.Int32FromInt32(CENTERJSAMPLE)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = tmp10 + tmp11 + tmp12 + tmp13 - int32(libc.Int32FromInt32(14)*libc.Int32FromInt32(CENTERJSAMPLE))
 		tmp13 += tmp13
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = ((tmp10-tmp13)*int32(libc.Float64FromFloat64(1.274162392)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp13)*int32(libc.Float64FromFloat64(0.314692123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp12-tmp13)*int32(libc.Float64FromFloat64(0.881747734)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32(((tmp10-tmp13)*int32(libc.Float64FromFloat64(1.274162392)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp13)*int32(libc.Float64FromFloat64(0.314692123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp12-tmp13)*int32(libc.Float64FromFloat64(0.881747734)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
 		tmp10 = (tmp14 + tmp15) * int32(libc.Float64FromFloat64(1.105676686)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp10 + tmp14*int32(libc.Float64FromFloat64(0.27307959)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(0.613604268)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (tmp10 - tmp15*int32(libc.Float64FromFloat64(1.719280954)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp16*int32(libc.Float64FromFloat64(1.378756276)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp10 + tmp14*int32(libc.Float64FromFloat64(0.27307959)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(0.613604268)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((tmp10 - tmp15*int32(libc.Float64FromFloat64(1.719280954)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp16*int32(libc.Float64FromFloat64(1.378756276)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
 		/* Odd part */
 		tmp10 = tmp1 + tmp2
 		tmp11 = tmp5 - tmp4
@@ -37230,10 +37230,10 @@ func Xjpeg_fdct_14x14(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp11 = tmp11 * int32(libc.Float64FromFloat64(1.405321284)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))  /* c1 */
 		tmp10 += tmp11 - tmp3
 		tmp11 = (tmp0+tmp2)*int32(libc.Float64FromFloat64(1.197448846)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp4+tmp6)*int32(libc.Float64FromFloat64(0.752406978)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c9 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp10 + tmp11 - tmp2*int32(libc.Float64FromFloat64(2.373959773)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(1.119999435)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp10 + tmp11 - tmp2*int32(libc.Float64FromFloat64(2.373959773)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(1.119999435)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
 		tmp12 = (tmp0+tmp1)*int32(libc.Float64FromFloat64(1.334852607)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp5-tmp6)*int32(libc.Float64FromFloat64(0.467085129)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c11 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp10 + tmp12 - tmp1*int32(libc.Float64FromFloat64(0.424103948)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(3.069855259)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp11 + tmp12 + tmp3 + tmp6 - (tmp0+tmp6)*int32(libc.Float64FromFloat64(1.126980169)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp10 + tmp12 - tmp1*int32(libc.Float64FromFloat64(0.424103948)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(3.069855259)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp11 + tmp12 + tmp3 + tmp6 - (tmp0+tmp6)*int32(libc.Float64FromFloat64(1.126980169)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
 		ctr++
 		if ctr != int32(DCTSIZE) {
 			if ctr == int32(14) {
@@ -37280,25 +37280,25 @@ func Xjpeg_fdct_14x14(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp4 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4))
 		tmp5 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4))
 		tmp6 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp10+tmp11+tmp12+tmp13)*int32(libc.Float64FromFloat64(0.653061224)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp10+tmp11+tmp12+tmp13)*int32(libc.Float64FromFloat64(0.653061224)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
 		tmp13 += tmp13
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = ((tmp10-tmp13)*int32(libc.Float64FromFloat64(0.832106052)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp13)*int32(libc.Float64FromFloat64(0.205513223)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp12-tmp13)*int32(libc.Float64FromFloat64(0.575835255)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32(((tmp10-tmp13)*int32(libc.Float64FromFloat64(0.832106052)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp13)*int32(libc.Float64FromFloat64(0.205513223)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp12-tmp13)*int32(libc.Float64FromFloat64(0.575835255)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
 		tmp10 = (tmp14 + tmp15) * int32(libc.Float64FromFloat64(0.72207457)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp10 + tmp14*int32(libc.Float64FromFloat64(0.178337691)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(0.400721155)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (tmp10 - tmp15*int32(libc.Float64FromFloat64(1.122795725)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp16*int32(libc.Float64FromFloat64(0.900412262)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp10 + tmp14*int32(libc.Float64FromFloat64(0.178337691)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(0.400721155)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((tmp10 - tmp15*int32(libc.Float64FromFloat64(1.122795725)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp16*int32(libc.Float64FromFloat64(0.900412262)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
 		/* Odd part */
 		tmp10 = tmp1 + tmp2
 		tmp11 = tmp5 - tmp4
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = ((tmp0-tmp10+tmp3-tmp11-tmp6)*int32(libc.Float64FromFloat64(0.653061224)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32(((tmp0-tmp10+tmp3-tmp11-tmp6)*int32(libc.Float64FromFloat64(0.653061224)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
 		tmp3 = tmp3 * int32(libc.Float64FromFloat64(0.653061224)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))    /* 32/49 */
 		tmp10 = tmp10 * -int32(libc.Float64FromFloat64(0.103406812)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* -c13 */
 		tmp11 = tmp11 * int32(libc.Float64FromFloat64(0.917760839)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))  /* c1 */
 		tmp10 += tmp11 - tmp3
 		tmp11 = (tmp0+tmp2)*int32(libc.Float64FromFloat64(0.78200741)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp4+tmp6)*int32(libc.Float64FromFloat64(0.491367823)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c9 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp10 + tmp11 - tmp2*int32(libc.Float64FromFloat64(1.550341076)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.731428202)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp10 + tmp11 - tmp2*int32(libc.Float64FromFloat64(1.550341076)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.731428202)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
 		tmp12 = (tmp0+tmp1)*int32(libc.Float64FromFloat64(0.871740478)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp5-tmp6)*int32(libc.Float64FromFloat64(0.305035186)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c11 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp10 + tmp12 - tmp1*int32(libc.Float64FromFloat64(0.276965844)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(2.004803435)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp11 + tmp12 + tmp3 - tmp0*int32(libc.Float64FromFloat64(0.735987049)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp6*int32(libc.Float64FromFloat64(0.082925825)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp10 + tmp12 - tmp1*int32(libc.Float64FromFloat64(0.276965844)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(2.004803435)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp11 + tmp12 + tmp3 - tmp0*int32(libc.Float64FromFloat64(0.735987049)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp6*int32(libc.Float64FromFloat64(0.082925825)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(1)))
 		dataptr += 4 /* advance pointer to next column */
 		wsptr += 4   /* advance pointer to next column */
 		goto _2
@@ -37329,34 +37329,34 @@ func Xjpeg_fdct_15x15(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 	for {
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 14)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp6 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp7 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp10 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 14)))
-		tmp11 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13)))
-		tmp12 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12)))
-		tmp13 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp14 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp15 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp16 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 14))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp6 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp7 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp10 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 14))))
+		tmp11 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13))))
+		tmp12 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12))))
+		tmp13 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp14 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp15 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp16 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
 		z1 = tmp0 + tmp4 + tmp5
 		z2 = tmp1 + tmp3 + tmp6
 		z3 = tmp2 + tmp7
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = z1 + z2 + z3 - libc.Int32FromInt32(15)*libc.Int32FromInt32(CENTERJSAMPLE)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = z1 + z2 + z3 - int32(libc.Int32FromInt32(15)*libc.Int32FromInt32(CENTERJSAMPLE))
 		z3 += z3
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = ((z1-z3)*int32(libc.Float64FromFloat64(1.144122806)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (z2-z3)*int32(libc.Float64FromFloat64(0.437016024)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32(((z1-z3)*int32(libc.Float64FromFloat64(1.144122806)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (z2-z3)*int32(libc.Float64FromFloat64(0.437016024)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
 		tmp2 += (tmp1+tmp4)>>int32(1) - tmp7 - tmp7
 		z1 = (tmp3-tmp2)*int32(libc.Float64FromFloat64(1.531135173)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp6-tmp2)*int32(libc.Float64FromFloat64(2.238241955)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                          /* c4+c8 */
 		z2 = (tmp5-tmp2)*int32(libc.Float64FromFloat64(0.798468008)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp0-tmp2)*int32(libc.Float64FromFloat64(0.091361227)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                          /* c2-c4 */
 		z3 = (tmp0-tmp3)*int32(libc.Float64FromFloat64(1.383309603)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp6-tmp5)*int32(libc.Float64FromFloat64(0.946293579)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp1-tmp4)*int32(libc.Float64FromFloat64(0.790569415)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c6+c12)/2 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (z1 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = (z2 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((z1 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32((z2 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
 		/* Odd part */
 		tmp2 = (tmp10 - tmp12 - tmp13 + tmp15 + tmp16) * int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                                                                                                                                                           /* c5 */
 		tmp1 = (tmp10-tmp14-tmp15)*int32(libc.Float64FromFloat64(1.344997024)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp13-tmp16)*int32(libc.Float64FromFloat64(0.831253876)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                /* c9 */
@@ -37364,10 +37364,10 @@ func Xjpeg_fdct_15x15(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp4 = (tmp10-tmp16)*int32(libc.Float64FromFloat64(1.406466353)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11+tmp14)*int32(libc.Float64FromFloat64(1.344997024)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp13+tmp15)*int32(libc.Float64FromFloat64(0.575212477)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c11 */
 		tmp0 = tmp13*int32(libc.Float64FromFloat64(0.475753014)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp14*int32(libc.Float64FromFloat64(0.513743148)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(1.700497885)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4 + tmp12          /* c1+c13 */
 		tmp3 = tmp10*-int32(libc.Float64FromFloat64(0.355500862)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp11*int32(libc.Float64FromFloat64(2.176250899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp15*int32(libc.Float64FromFloat64(0.86924401)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4 - tmp12          /* c11+c13 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = (tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32((tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1))) >> libc.Int32FromInt32(CONST_BITS2))
 		ctr++
 		if ctr != int32(DCTSIZE) {
 			if ctr == int32(15) {
@@ -37412,15 +37412,15 @@ func Xjpeg_fdct_15x15(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		z1 = tmp0 + tmp4 + tmp5
 		z2 = tmp1 + tmp3 + tmp6
 		z3 = tmp2 + tmp7
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((z1+z2+z3)*int32(libc.Float64FromFloat64(1.137777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((z1+z2+z3)*int32(libc.Float64FromFloat64(1.137777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		z3 += z3
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = ((z1-z3)*int32(libc.Float64FromFloat64(1.301757503)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (z2-z3)*int32(libc.Float64FromFloat64(0.497227121)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32(((z1-z3)*int32(libc.Float64FromFloat64(1.301757503)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (z2-z3)*int32(libc.Float64FromFloat64(0.497227121)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		tmp2 += (tmp1+tmp4)>>int32(1) - tmp7 - tmp7
 		z1 = (tmp3-tmp2)*int32(libc.Float64FromFloat64(1.742091575)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp6-tmp2)*int32(libc.Float64FromFloat64(2.546621957)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                          /* c4+c8 */
 		z2 = (tmp5-tmp2)*int32(libc.Float64FromFloat64(0.908479156)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp0-tmp2)*int32(libc.Float64FromFloat64(0.103948774)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                          /* c2-c4 */
 		z3 = (tmp0-tmp3)*int32(libc.Float64FromFloat64(1.573898926)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp6-tmp5)*int32(libc.Float64FromFloat64(1.076671805)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp1-tmp4)*int32(libc.Float64FromFloat64(0.899492312)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c6+c12)/2 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (z1 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = (z2 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((z1 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32((z2 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		/* Odd part */
 		tmp2 = (tmp10 - tmp12 - tmp13 + tmp15 + tmp16) * int32(libc.Float64FromFloat64(1.393487498)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                                                                                                                                                           /* c5 */
 		tmp1 = (tmp10-tmp14-tmp15)*int32(libc.Float64FromFloat64(1.530307725)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp13-tmp16)*int32(libc.Float64FromFloat64(0.945782187)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                /* c9 */
@@ -37428,10 +37428,10 @@ func Xjpeg_fdct_15x15(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp4 = (tmp10-tmp16)*int32(libc.Float64FromFloat64(1.600246161)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11+tmp14)*int32(libc.Float64FromFloat64(1.530307725)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp13+tmp15)*int32(libc.Float64FromFloat64(0.654463974)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c11 */
 		tmp0 = tmp13*int32(libc.Float64FromFloat64(0.541301207)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp14*int32(libc.Float64FromFloat64(0.584525538)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(1.934788705)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4 + tmp12          /* c1+c13 */
 		tmp3 = tmp10*-int32(libc.Float64FromFloat64(0.40448098)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp11*int32(libc.Float64FromFloat64(2.476089912)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp15*int32(libc.Float64FromFloat64(0.989006518)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4 - tmp12          /* c11+c13 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = (tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32((tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(2)))
 		dataptr += 4 /* advance pointer to next column */
 		wsptr += 4   /* advance pointer to next column */
 		goto _2
@@ -37463,14 +37463,14 @@ func Xjpeg_fdct_16x16(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 	for {
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 15)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 14)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp6 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp7 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 15))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 14))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp6 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp7 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
 		tmp10 = tmp0 + tmp7
 		tmp14 = tmp0 - tmp7
 		tmp11 = tmp1 + tmp6
@@ -37479,20 +37479,20 @@ func Xjpeg_fdct_16x16(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp16 = tmp2 - tmp5
 		tmp13 = tmp3 + tmp4
 		tmp17 = tmp3 - tmp4
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 15)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 14)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp6 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp7 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 15))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 14))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp6 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp7 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp11 + tmp12 + tmp13 - libc.Int32FromInt32(16)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = ((tmp10-tmp13)*int32(libc.Float64FromFloat64(1.306562965)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp12)*libc.Int32FromInt32(4433) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp11 + tmp12 + tmp13 - int32(libc.Int32FromInt32(16)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32(((tmp10-tmp13)*int32(libc.Float64FromFloat64(1.306562965)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp12)*libc.Int32FromInt32(4433) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		tmp10 = (tmp17-tmp15)*int32(libc.Float64FromFloat64(0.275899379)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp14-tmp16)*int32(libc.Float64FromFloat64(1.387039845)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c2[16] = c1[8] */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp10 + tmp15*int32(libc.Float64FromFloat64(1.451774982)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(2.172734804)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (tmp10 - tmp14*int32(libc.Float64FromFloat64(0.211164243)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp17*int32(libc.Float64FromFloat64(1.061594338)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp10 + tmp15*int32(libc.Float64FromFloat64(1.451774982)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(2.172734804)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((tmp10 - tmp14*int32(libc.Float64FromFloat64(0.211164243)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp17*int32(libc.Float64FromFloat64(1.061594338)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp11 = (tmp0+tmp1)*int32(libc.Float64FromFloat64(1.353318001)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp6-tmp7)*int32(libc.Float64FromFloat64(0.410524528)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))           /* c13 */
 		tmp12 = (tmp0+tmp2)*int32(libc.Float64FromFloat64(1.247225013)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp5+tmp7)*int32(libc.Float64FromFloat64(0.666655658)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))           /* c11 */
@@ -37504,10 +37504,10 @@ func Xjpeg_fdct_16x16(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp11 += tmp14 + tmp15 + tmp1*int32(libc.Float64FromFloat64(0.071888074)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp6*int32(libc.Float64FromFloat64(1.663905119)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c7+c13+c1-c5 */
 		tmp12 += tmp14 + tmp16 - tmp2*int32(libc.Float64FromFloat64(1.125726048)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp5*int32(libc.Float64FromFloat64(1.227391138)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c9-c11+c1-c13 */
 		tmp13 += tmp15 + tmp16 + tmp3*int32(libc.Float64FromFloat64(1.065388962)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(2.167985692)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c1+c13+c5-c9 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = (tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32((tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		ctr++
 		if ctr != int32(DCTSIZE) {
 			if ctr == libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2) {
@@ -37558,11 +37558,11 @@ func Xjpeg_fdct_16x16(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp5 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4))
 		tmp6 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4))
 		tmp7 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp11 + tmp12 + tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = ((tmp10-tmp13)*int32(libc.Float64FromFloat64(1.306562965)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp12)*libc.Int32FromInt32(4433) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp11 + tmp12 + tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32(((tmp10-tmp13)*int32(libc.Float64FromFloat64(1.306562965)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp12)*libc.Int32FromInt32(4433) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2)))
 		tmp10 = (tmp17-tmp15)*int32(libc.Float64FromFloat64(0.275899379)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp14-tmp16)*int32(libc.Float64FromFloat64(1.387039845)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c2[16] = c1[8] */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp10 + tmp15*int32(libc.Float64FromFloat64(1.451774982)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(2.172734804)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (tmp10 - tmp14*int32(libc.Float64FromFloat64(0.211164243)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp17*int32(libc.Float64FromFloat64(1.061594338)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp10 + tmp15*int32(libc.Float64FromFloat64(1.451774982)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(2.172734804)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((tmp10 - tmp14*int32(libc.Float64FromFloat64(0.211164243)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp17*int32(libc.Float64FromFloat64(1.061594338)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2)))
 		/* Odd part */
 		tmp11 = (tmp0+tmp1)*int32(libc.Float64FromFloat64(1.353318001)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp6-tmp7)*int32(libc.Float64FromFloat64(0.410524528)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))           /* c13 */
 		tmp12 = (tmp0+tmp2)*int32(libc.Float64FromFloat64(1.247225013)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp5+tmp7)*int32(libc.Float64FromFloat64(0.666655658)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))           /* c11 */
@@ -37574,10 +37574,10 @@ func Xjpeg_fdct_16x16(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, star
 		tmp11 += tmp14 + tmp15 + tmp1*int32(libc.Float64FromFloat64(0.071888074)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp6*int32(libc.Float64FromFloat64(1.663905119)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c7+c13+c1-c5 */
 		tmp12 += tmp14 + tmp16 - tmp2*int32(libc.Float64FromFloat64(1.125726048)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp5*int32(libc.Float64FromFloat64(1.227391138)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c9-c11+c1-c13 */
 		tmp13 += tmp15 + tmp16 + tmp3*int32(libc.Float64FromFloat64(1.065388962)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(2.167985692)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c1+c13+c5-c9 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = (tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32((tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(2)))
 		dataptr += 4 /* advance pointer to next column */
 		wsptr += 4   /* advance pointer to next column */
 		goto _2
@@ -37612,14 +37612,14 @@ func Xjpeg_fdct_16x8(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		}
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 15)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 14)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp6 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp7 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 15))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 14))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp6 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp7 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
 		tmp10 = tmp0 + tmp7
 		tmp14 = tmp0 - tmp7
 		tmp11 = tmp1 + tmp6
@@ -37628,20 +37628,20 @@ func Xjpeg_fdct_16x8(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp16 = tmp2 - tmp5
 		tmp13 = tmp3 + tmp4
 		tmp17 = tmp3 - tmp4
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 15)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 14)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp6 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp7 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 15))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 14))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp6 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp7 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp11 + tmp12 + tmp13 - libc.Int32FromInt32(16)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = ((tmp10-tmp13)*int32(libc.Float64FromFloat64(1.306562965)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp12)*libc.Int32FromInt32(4433) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp11 + tmp12 + tmp13 - int32(libc.Int32FromInt32(16)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32(((tmp10-tmp13)*int32(libc.Float64FromFloat64(1.306562965)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp12)*libc.Int32FromInt32(4433) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		tmp10 = (tmp17-tmp15)*int32(libc.Float64FromFloat64(0.275899379)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp14-tmp16)*int32(libc.Float64FromFloat64(1.387039845)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c2[16] = c1[8] */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp10 + tmp15*int32(libc.Float64FromFloat64(1.451774982)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(2.172734804)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (tmp10 - tmp14*int32(libc.Float64FromFloat64(0.211164243)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp17*int32(libc.Float64FromFloat64(1.061594338)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp10 + tmp15*int32(libc.Float64FromFloat64(1.451774982)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(2.172734804)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((tmp10 - tmp14*int32(libc.Float64FromFloat64(0.211164243)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp17*int32(libc.Float64FromFloat64(1.061594338)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp11 = (tmp0+tmp1)*int32(libc.Float64FromFloat64(1.353318001)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp6-tmp7)*int32(libc.Float64FromFloat64(0.410524528)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))           /* c13 */
 		tmp12 = (tmp0+tmp2)*int32(libc.Float64FromFloat64(1.247225013)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp5+tmp7)*int32(libc.Float64FromFloat64(0.666655658)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))           /* c11 */
@@ -37653,10 +37653,10 @@ func Xjpeg_fdct_16x8(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp11 += tmp14 + tmp15 + tmp1*int32(libc.Float64FromFloat64(0.071888074)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp6*int32(libc.Float64FromFloat64(1.663905119)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c7+c13+c1-c5 */
 		tmp12 += tmp14 + tmp16 - tmp2*int32(libc.Float64FromFloat64(1.125726048)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp5*int32(libc.Float64FromFloat64(1.227391138)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c9-c11+c1-c13 */
 		tmp13 += tmp15 + tmp16 + tmp3*int32(libc.Float64FromFloat64(1.065388962)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(2.167985692)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c1+c13+c5-c9 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = (tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32((tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -37690,11 +37690,11 @@ func Xjpeg_fdct_16x8(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp1 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4))
 		tmp2 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4))
 		tmp3 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = (tmp10 - tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32((tmp10 - tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		z1 = (tmp12 + tmp13) * libc.Int32FromInt32(4433) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (z1 + tmp12*libc.Int32FromInt32(6270) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (z1 - tmp13*libc.Int32FromInt32(15137) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((z1 + tmp12*libc.Int32FromInt32(6270) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((z1 - tmp13*libc.Int32FromInt32(15137) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		/* Odd part per figure 8 --- note paper omits factor of sqrt(2).
 		 * i0..i3 in the paper are tmp0..tmp3 here.
 		 */
@@ -37715,10 +37715,10 @@ func Xjpeg_fdct_16x8(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp2 = tmp2 * libc.Int32FromInt32(16819)         /*  c1+c3-c5+c7 */
 		tmp1 += z1 + tmp13
 		tmp2 += z1 + tmp12
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = (tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32((tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -37753,46 +37753,46 @@ func Xjpeg_fdct_14x7(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		}
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp13 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp6 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp13 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp6 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
 		tmp10 = tmp0 + tmp6
 		tmp14 = tmp0 - tmp6
 		tmp11 = tmp1 + tmp5
 		tmp15 = tmp1 - tmp5
 		tmp12 = tmp2 + tmp4
 		tmp16 = tmp2 - tmp4
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp6 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 13))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 12))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp6 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp11 + tmp12 + tmp13 - libc.Int32FromInt32(14)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp11 + tmp12 + tmp13 - int32(libc.Int32FromInt32(14)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(PASS1_BITS))
 		tmp13 += tmp13
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = ((tmp10-tmp13)*int32(libc.Float64FromFloat64(1.274162392)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp13)*int32(libc.Float64FromFloat64(0.314692123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp12-tmp13)*int32(libc.Float64FromFloat64(0.881747734)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32(((tmp10-tmp13)*int32(libc.Float64FromFloat64(1.274162392)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp13)*int32(libc.Float64FromFloat64(0.314692123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp12-tmp13)*int32(libc.Float64FromFloat64(0.881747734)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		tmp10 = (tmp14 + tmp15) * int32(libc.Float64FromFloat64(1.105676686)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp10 + tmp14*int32(libc.Float64FromFloat64(0.27307959)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(0.613604268)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (tmp10 - tmp15*int32(libc.Float64FromFloat64(1.719280954)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp16*int32(libc.Float64FromFloat64(1.378756276)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp10 + tmp14*int32(libc.Float64FromFloat64(0.27307959)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(0.613604268)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((tmp10 - tmp15*int32(libc.Float64FromFloat64(1.719280954)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp16*int32(libc.Float64FromFloat64(1.378756276)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp10 = tmp1 + tmp2
 		tmp11 = tmp5 - tmp4
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = (tmp0 - tmp10 + tmp3 - tmp11 - tmp6) << libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32((tmp0 - tmp10 + tmp3 - tmp11 - tmp6) << libc.Int32FromInt32(PASS1_BITS))
 		tmp3 <<= int32(CONST_BITS2)
 		tmp10 = tmp10 * -int32(libc.Float64FromFloat64(0.158341681)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* -c13 */
 		tmp11 = tmp11 * int32(libc.Float64FromFloat64(1.405321284)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))  /* c1 */
 		tmp10 += tmp11 - tmp3
 		tmp11 = (tmp0+tmp2)*int32(libc.Float64FromFloat64(1.197448846)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp4+tmp6)*int32(libc.Float64FromFloat64(0.752406978)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c9 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp10 + tmp11 - tmp2*int32(libc.Float64FromFloat64(2.373959773)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(1.119999435)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp10 + tmp11 - tmp2*int32(libc.Float64FromFloat64(2.373959773)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(1.119999435)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		tmp12 = (tmp0+tmp1)*int32(libc.Float64FromFloat64(1.334852607)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp5-tmp6)*int32(libc.Float64FromFloat64(0.467085129)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c11 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp10 + tmp12 - tmp1*int32(libc.Float64FromFloat64(0.424103948)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(3.069855259)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp11 + tmp12 + tmp3 + tmp6 - (tmp0+tmp6)*int32(libc.Float64FromFloat64(1.126980169)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp10 + tmp12 - tmp1*int32(libc.Float64FromFloat64(0.424103948)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(3.069855259)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp11 + tmp12 + tmp3 + tmp6 - (tmp0+tmp6)*int32(libc.Float64FromFloat64(1.126980169)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -37821,18 +37821,18 @@ func Xjpeg_fdct_14x7(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp11 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4))
 		tmp12 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4))
 		z1 = tmp0 + tmp2
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((z1+tmp1+tmp3)*int32(libc.Float64FromFloat64(1.306122449)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((z1+tmp1+tmp3)*int32(libc.Float64FromFloat64(1.306122449)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		tmp3 += tmp3
 		z1 -= tmp3
 		z1 -= tmp3
 		z1 = z1 * int32(libc.Float64FromFloat64(0.46178402)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))             /* (c2+c6-c4)/2 */
 		z2 = (tmp0 - tmp2) * int32(libc.Float64FromFloat64(1.202428084)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c2+c4-c6)/2 */
 		z3 = (tmp1 - tmp2) * int32(libc.Float64FromFloat64(0.411026446)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (z1 + z2 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((z1 + z2 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		z1 -= z2
 		z2 = (tmp0 - tmp1) * int32(libc.Float64FromFloat64(1.151670509)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c4 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = (z2 + z3 - (tmp1-tmp3)*int32(libc.Float64FromFloat64(0.923568041)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32((z2 + z3 - (tmp1-tmp3)*int32(libc.Float64FromFloat64(0.923568041)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		/* Odd part */
 		tmp1 = (tmp10 + tmp11) * int32(libc.Float64FromFloat64(1.221765677)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c3+c1-c5)/2 */
 		tmp2 = (tmp10 - tmp11) * int32(libc.Float64FromFloat64(0.222383464)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c3+c5-c1)/2 */
@@ -37843,9 +37843,9 @@ func Xjpeg_fdct_14x7(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp3 = (tmp10 + tmp12) * int32(libc.Float64FromFloat64(0.80144231)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c5 */
 		tmp0 += tmp3
 		tmp2 += tmp3 + tmp12*int32(libc.Float64FromFloat64(2.443531355)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c3+c1-c5 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -37880,29 +37880,29 @@ func Xjpeg_fdct_12x6(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		}
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
 		tmp10 = tmp0 + tmp5
 		tmp13 = tmp0 - tmp5
 		tmp11 = tmp1 + tmp4
 		tmp14 = tmp1 - tmp4
 		tmp12 = tmp2 + tmp3
 		tmp15 = tmp2 - tmp3
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp5 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 11))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 10))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp5 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp11 + tmp12 - libc.Int32FromInt32(12)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (tmp13 - tmp14 - tmp15) << libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = ((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp14 - tmp15 + (tmp13+tmp15)*int32(libc.Float64FromFloat64(1.366025404)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp11 + tmp12 - int32(libc.Int32FromInt32(12)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((tmp13 - tmp14 - tmp15) << libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32(((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp14 - tmp15 + (tmp13+tmp15)*int32(libc.Float64FromFloat64(1.366025404)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp10 = (tmp1 + tmp4) * libc.Int32FromInt32(4433)                                                                                                                                                                                                                                                                                 /* c9 */
 		tmp14 = tmp10 + tmp1*libc.Int32FromInt32(6270)                                                                                                                                                                                                                                                                                    /* c3-c9 */
@@ -37914,10 +37914,10 @@ func Xjpeg_fdct_12x6(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp12 += tmp11 - tmp15 - tmp2*int32(libc.Float64FromFloat64(2.339493912)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp5*int32(libc.Float64FromFloat64(0.860918669)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c7 */
 		tmp13 += tmp11 - tmp14 + tmp3*int32(libc.Float64FromFloat64(0.725788011)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(1.121971054)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c5 */
 		tmp11 = tmp15 + (tmp0-tmp3)*int32(libc.Float64FromFloat64(1.306562965)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp2+tmp5)*libc.Int32FromInt32(4433)                                                                                                                    /* c9 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = (tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32((tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -37946,14 +37946,14 @@ func Xjpeg_fdct_12x6(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp0 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4))
 		tmp1 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4))
 		tmp2 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp10+tmp11)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp12*int32(libc.Float64FromFloat64(2.177324216)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = ((tmp10-tmp11-tmp11)*int32(libc.Float64FromFloat64(1.257078722)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp10+tmp11)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp12*int32(libc.Float64FromFloat64(2.177324216)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32(((tmp10-tmp11-tmp11)*int32(libc.Float64FromFloat64(1.257078722)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		/* Odd part */
 		tmp10 = (tmp0 + tmp2) * int32(libc.Float64FromFloat64(0.650711829)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c5 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp10 + (tmp0+tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = ((tmp0-tmp1-tmp2)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp10 + (tmp2-tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp10 + (tmp0+tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32(((tmp0-tmp1-tmp2)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp10 + (tmp2-tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -37988,37 +37988,37 @@ func Xjpeg_fdct_10x5(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		}
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp12 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp12 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
 		tmp10 = tmp0 + tmp4
 		tmp13 = tmp0 - tmp4
 		tmp11 = tmp1 + tmp3
 		tmp14 = tmp1 - tmp3
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp4 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 9))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 8))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp4 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp11 + tmp12 - libc.Int32FromInt32(10)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp11 + tmp12 - int32(libc.Int32FromInt32(10)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(PASS1_BITS))
 		tmp12 += tmp12
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = ((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.144122806)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp11-tmp12)*int32(libc.Float64FromFloat64(0.437016024)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32(((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.144122806)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp11-tmp12)*int32(libc.Float64FromFloat64(0.437016024)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		tmp10 = (tmp13 + tmp14) * int32(libc.Float64FromFloat64(0.831253876)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp10 + tmp13*int32(libc.Float64FromFloat64(0.513743148)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (tmp10 - tmp14*int32(libc.Float64FromFloat64(2.176250899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp10 + tmp13*int32(libc.Float64FromFloat64(0.513743148)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((tmp10 - tmp14*int32(libc.Float64FromFloat64(2.176250899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp10 = tmp0 + tmp4
 		tmp11 = tmp1 - tmp3
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp10 - tmp11 - tmp2) << libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp10 - tmp11 - tmp2) << libc.Int32FromInt32(PASS1_BITS))
 		tmp2 <<= int32(CONST_BITS2)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp0*int32(libc.Float64FromFloat64(1.396802247)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp1*int32(libc.Float64FromFloat64(1.260073511)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp2 + tmp3*int32(libc.Float64FromFloat64(0.642039522)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.221231742)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp0*int32(libc.Float64FromFloat64(1.396802247)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp1*int32(libc.Float64FromFloat64(1.260073511)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp2 + tmp3*int32(libc.Float64FromFloat64(0.642039522)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.221231742)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		tmp12 = (tmp0-tmp4)*int32(libc.Float64FromFloat64(0.951056516)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp1+tmp3)*int32(libc.Float64FromFloat64(0.587785252)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c1-c9)/2 */
 		tmp13 = (tmp10+tmp11)*int32(libc.Float64FromFloat64(0.309016994)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp11<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(1)) - tmp2
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp12 + tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = (tmp12 - tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp12 + tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32((tmp12 - tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -38046,16 +38046,16 @@ func Xjpeg_fdct_10x5(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp11 = tmp0 - tmp1
 		tmp0 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4))
 		tmp1 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp10+tmp2)*int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp10+tmp2)*int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		tmp11 = tmp11 * int32(libc.Float64FromFloat64(1.011928851)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c2+c4)/2 */
 		tmp10 -= tmp2 << int32(2)
 		tmp10 = tmp10 * int32(libc.Float64FromFloat64(0.45254834)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c2-c4)/2 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp11 + tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = (tmp11 - tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp11 + tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32((tmp11 - tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp10 = (tmp0 + tmp1) * int32(libc.Float64FromFloat64(1.064004961)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c3 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp10 + tmp0*int32(libc.Float64FromFloat64(0.65759123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp10 - tmp1*int32(libc.Float64FromFloat64(2.785601151)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp10 + tmp0*int32(libc.Float64FromFloat64(0.65759123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp10 - tmp1*int32(libc.Float64FromFloat64(2.785601151)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -38093,26 +38093,26 @@ func Xjpeg_fdct_8x4(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		/* Even part per LL&M figure 1 --- note that published figure is faulty;
 		 * rotator "c1" should be "c6".
 		 */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
 		tmp10 = tmp0 + tmp3
 		tmp12 = tmp0 - tmp3
 		tmp11 = tmp1 + tmp2
 		tmp13 = tmp1 - tmp2
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp11 - libc.Int32FromInt32(8)*libc.Int32FromInt32(CENTERJSAMPLE)) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = (tmp10 - tmp11) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp11 - int32(libc.Int32FromInt32(8)*libc.Int32FromInt32(CENTERJSAMPLE))) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32((tmp10 - tmp11) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		z1 = (tmp12 + tmp13) * libc.Int32FromInt32(4433) /* c6 */
 		/* Add fudge factor here for final descale. */
 		z1 += libc.Int32FromInt32(1) << (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (z1 + tmp12*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (z1 - tmp13*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((z1 + tmp12*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((z1 - tmp13*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
 		/* Odd part per figure 8 --- note paper omits factor of sqrt(2).
 		 * i0..i3 in the paper are tmp0..tmp3 here.
 		 */
@@ -38135,10 +38135,10 @@ func Xjpeg_fdct_8x4(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp2 = tmp2 * libc.Int32FromInt32(16819)         /*  c1+c3-c5+c7 */
 		tmp1 += z1 + tmp13
 		tmp2 += z1 + tmp12
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = tmp0 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = tmp1 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = tmp2 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = tmp3 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32(tmp0 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32(tmp1 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32(tmp2 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32(tmp3 >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -38163,14 +38163,14 @@ func Xjpeg_fdct_8x4(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp1 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) + *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4))
 		tmp10 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4))
 		tmp11 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = (tmp0 + tmp1) >> libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp0 - tmp1) >> libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32((tmp0 + tmp1) >> libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp0 - tmp1) >> libc.Int32FromInt32(PASS1_BITS))
 		/* Odd part */
 		tmp0 = (tmp10 + tmp11) * libc.Int32FromInt32(4433) /* c6 */
 		/* Add fudge factor here for final descale. */
 		tmp0 += libc.Int32FromInt32(1) << (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp0 + tmp10*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp0 - tmp11*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp0 + tmp10*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp0 - tmp11*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -38207,23 +38207,23 @@ func Xjpeg_fdct_6x3(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		}
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp11 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp11 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
 		tmp10 = tmp0 + tmp2
 		tmp12 = tmp0 - tmp2
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp11 - libc.Int32FromInt32(6)*libc.Int32FromInt32(CENTERJSAMPLE)) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp12*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = ((tmp10-tmp11-tmp11)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp11 - int32(libc.Int32FromInt32(6)*libc.Int32FromInt32(CENTERJSAMPLE))) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp12*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32(((tmp10-tmp11-tmp11)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
 		/* Odd part */
 		tmp10 = ((tmp0+tmp2)*int32(libc.Float64FromFloat64(0.366025404)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = tmp10 + (tmp0+tmp1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp0 - tmp1 - tmp2) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = tmp10 + (tmp2-tmp1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32(tmp10 + (tmp0+tmp1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp0 - tmp1 - tmp2) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32(tmp10 + (tmp2-tmp1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -38247,10 +38247,10 @@ func Xjpeg_fdct_6x3(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp0 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) + *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4))
 		tmp1 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4))
 		tmp2 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp0+tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = ((tmp0-tmp1-tmp1)*int32(libc.Float64FromFloat64(1.257078722)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp0+tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32(((tmp0-tmp1-tmp1)*int32(libc.Float64FromFloat64(1.257078722)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp2*int32(libc.Float64FromFloat64(2.177324216)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp2*int32(libc.Float64FromFloat64(2.177324216)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -38284,8 +38284,8 @@ func Xjpeg_fdct_4x2(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 	tmp0 = tmp4 + tmp5
 	tmp2 = tmp4 - tmp5
 	/* Odd part */
-	z2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
-	z3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2)))
+	z2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
+	z3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))))
 	z1 = (z2 + z3) * libc.Int32FromInt32(4433) /* c6 */
 	/* Add fudge factor here for final descale. */
 	z1 += libc.Int32FromInt32(1) << (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3) - libc.Int32FromInt32(1))
@@ -38299,8 +38299,8 @@ func Xjpeg_fdct_4x2(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 	tmp10 = tmp4 + tmp5
 	tmp12 = tmp4 - tmp5
 	/* Odd part */
-	z2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
-	z3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2)))
+	z2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
+	z3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))))
 	z1 = (z2 + z3) * libc.Int32FromInt32(4433) /* c6 */
 	tmp11 = z1 + z2*libc.Int32FromInt32(6270)  /* c2-c6 */
 	tmp13 = z1 - z3*libc.Int32FromInt32(15137) /* c2+c6 */
@@ -38313,14 +38313,14 @@ func Xjpeg_fdct_4x2(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 	*(*TDCTELEM)(unsafe.Pointer(data + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = (tmp0 + tmp10 - libc.Int32FromInt32(8)*libc.Int32FromInt32(CENTERJSAMPLE)) << int32(3)
 	*(*TDCTELEM)(unsafe.Pointer(data + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp0 - tmp10) << int32(3)
 	/* Column 1 */
-	*(*TDCTELEM)(unsafe.Pointer(data + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0)+libc.Int32FromInt32(1))*4)) = (tmp1 + tmp11) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3))
-	*(*TDCTELEM)(unsafe.Pointer(data + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1)+libc.Int32FromInt32(1))*4)) = (tmp1 - tmp11) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3))
+	*(*TDCTELEM)(unsafe.Pointer(data + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0)+libc.Int32FromInt32(1))*4)) = int32((tmp1 + tmp11) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3)))
+	*(*TDCTELEM)(unsafe.Pointer(data + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1)+libc.Int32FromInt32(1))*4)) = int32((tmp1 - tmp11) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3)))
 	/* Column 2 */
 	*(*TDCTELEM)(unsafe.Pointer(data + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0)+libc.Int32FromInt32(2))*4)) = (tmp2 + tmp12) << int32(3)
 	*(*TDCTELEM)(unsafe.Pointer(data + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1)+libc.Int32FromInt32(2))*4)) = (tmp2 - tmp12) << int32(3)
 	/* Column 3 */
-	*(*TDCTELEM)(unsafe.Pointer(data + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0)+libc.Int32FromInt32(3))*4)) = (tmp3 + tmp13) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3))
-	*(*TDCTELEM)(unsafe.Pointer(data + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1)+libc.Int32FromInt32(3))*4)) = (tmp3 - tmp13) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3))
+	*(*TDCTELEM)(unsafe.Pointer(data + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0)+libc.Int32FromInt32(3))*4)) = int32((tmp3 + tmp13) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3)))
+	*(*TDCTELEM)(unsafe.Pointer(data + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1)+libc.Int32FromInt32(3))*4)) = int32((tmp3 - tmp13) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3)))
 }
 
 /*
@@ -38373,24 +38373,24 @@ func Xjpeg_fdct_8x16(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		/* Even part per LL&M figure 1 --- note that published figure is faulty;
 		 * rotator "c1" should be "c6".
 		 */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
 		tmp10 = tmp0 + tmp3
 		tmp12 = tmp0 - tmp3
 		tmp11 = tmp1 + tmp2
 		tmp13 = tmp1 - tmp2
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 7))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp11 - libc.Int32FromInt32(8)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = (tmp10 - tmp11) << libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp11 - int32(libc.Int32FromInt32(8)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32((tmp10 - tmp11) << libc.Int32FromInt32(PASS1_BITS))
 		z1 = (tmp12 + tmp13) * libc.Int32FromInt32(4433) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (z1 + tmp12*libc.Int32FromInt32(6270) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (z1 - tmp13*libc.Int32FromInt32(15137) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((z1 + tmp12*libc.Int32FromInt32(6270) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((z1 - tmp13*libc.Int32FromInt32(15137) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part per figure 8 --- note paper omits factor of sqrt(2).
 		 * i0..i3 in the paper are tmp0..tmp3 here.
 		 */
@@ -38411,10 +38411,10 @@ func Xjpeg_fdct_8x16(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp2 = tmp2 * libc.Int32FromInt32(16819)         /*  c1+c3-c5+c7 */
 		tmp1 += z1 + tmp13
 		tmp2 += z1 + tmp12
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = (tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 7*4)) = int32((tmp3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		ctr++
 		if ctr != int32(DCTSIZE) {
 			if ctr == libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2) {
@@ -38465,11 +38465,11 @@ func Xjpeg_fdct_8x16(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp5 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4))
 		tmp6 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4))
 		tmp7 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp11 + tmp12 + tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = ((tmp10-tmp13)*int32(libc.Float64FromFloat64(1.306562965)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp12)*libc.Int32FromInt32(4433) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp11 + tmp12 + tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32(((tmp10-tmp13)*int32(libc.Float64FromFloat64(1.306562965)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp12)*libc.Int32FromInt32(4433) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		tmp10 = (tmp17-tmp15)*int32(libc.Float64FromFloat64(0.275899379)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp14-tmp16)*int32(libc.Float64FromFloat64(1.387039845)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c2[16] = c1[8] */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp10 + tmp15*int32(libc.Float64FromFloat64(1.451774982)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(2.172734804)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (tmp10 - tmp14*int32(libc.Float64FromFloat64(0.211164243)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp17*int32(libc.Float64FromFloat64(1.061594338)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp10 + tmp15*int32(libc.Float64FromFloat64(1.451774982)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(2.172734804)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((tmp10 - tmp14*int32(libc.Float64FromFloat64(0.211164243)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp17*int32(libc.Float64FromFloat64(1.061594338)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		/* Odd part */
 		tmp11 = (tmp0+tmp1)*int32(libc.Float64FromFloat64(1.353318001)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp6-tmp7)*int32(libc.Float64FromFloat64(0.410524528)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))           /* c13 */
 		tmp12 = (tmp0+tmp2)*int32(libc.Float64FromFloat64(1.247225013)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp5+tmp7)*int32(libc.Float64FromFloat64(0.666655658)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))           /* c11 */
@@ -38481,10 +38481,10 @@ func Xjpeg_fdct_8x16(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp11 += tmp14 + tmp15 + tmp1*int32(libc.Float64FromFloat64(0.071888074)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp6*int32(libc.Float64FromFloat64(1.663905119)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c7+c13+c1-c5 */
 		tmp12 += tmp14 + tmp16 - tmp2*int32(libc.Float64FromFloat64(1.125726048)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp5*int32(libc.Float64FromFloat64(1.227391138)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c9-c11+c1-c13 */
 		tmp13 += tmp15 + tmp16 + tmp3*int32(libc.Float64FromFloat64(1.065388962)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(2.167985692)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c1+c13+c5-c9 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = (tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32((tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		dataptr += 4 /* advance pointer to next column */
 		wsptr += 4   /* advance pointer to next column */
 		goto _2
@@ -38520,27 +38520,27 @@ func Xjpeg_fdct_7x14(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 	for {
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
-		tmp3 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
-		tmp10 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6)))
-		tmp11 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp12 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
+		tmp3 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
+		tmp10 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 6))))
+		tmp11 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp12 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
 		z1 = tmp0 + tmp2
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (z1 + tmp1 + tmp3 - libc.Int32FromInt32(7)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((z1 + tmp1 + tmp3 - int32(libc.Int32FromInt32(7)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(PASS1_BITS))
 		tmp3 += tmp3
 		z1 -= tmp3
 		z1 -= tmp3
 		z1 = z1 * int32(libc.Float64FromFloat64(0.353553391)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))            /* (c2+c6-c4)/2 */
 		z2 = (tmp0 - tmp2) * int32(libc.Float64FromFloat64(0.920609002)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c2+c4-c6)/2 */
 		z3 = (tmp1 - tmp2) * int32(libc.Float64FromFloat64(0.314692123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (z1 + z2 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((z1 + z2 + z3 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		z1 -= z2
 		z2 = (tmp0 - tmp1) * int32(libc.Float64FromFloat64(0.881747734)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c4 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = (z2 + z3 - (tmp1-tmp3)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = (z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32((z2 + z3 - (tmp1-tmp3)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 6*4)) = int32((z1 + z2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp1 = (tmp10 + tmp11) * int32(libc.Float64FromFloat64(0.935414347)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c3+c1-c5)/2 */
 		tmp2 = (tmp10 - tmp11) * int32(libc.Float64FromFloat64(0.170262339)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c3+c5-c1)/2 */
@@ -38551,9 +38551,9 @@ func Xjpeg_fdct_7x14(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp3 = (tmp10 + tmp12) * int32(libc.Float64FromFloat64(0.613604268)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c5 */
 		tmp0 += tmp3
 		tmp2 += tmp3 + tmp12*int32(libc.Float64FromFloat64(1.870828693)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c3+c1-c5 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = (tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp0 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp1 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32((tmp2 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		ctr++
 		if ctr != int32(DCTSIZE) {
 			if ctr == int32(14) {
@@ -38601,25 +38601,25 @@ func Xjpeg_fdct_7x14(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp4 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4))
 		tmp5 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4))
 		tmp6 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp10+tmp11+tmp12+tmp13)*int32(libc.Float64FromFloat64(0.653061224)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp10+tmp11+tmp12+tmp13)*int32(libc.Float64FromFloat64(0.653061224)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		tmp13 += tmp13
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = ((tmp10-tmp13)*int32(libc.Float64FromFloat64(0.832106052)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp13)*int32(libc.Float64FromFloat64(0.205513223)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp12-tmp13)*int32(libc.Float64FromFloat64(0.575835255)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32(((tmp10-tmp13)*int32(libc.Float64FromFloat64(0.832106052)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp11-tmp13)*int32(libc.Float64FromFloat64(0.205513223)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp12-tmp13)*int32(libc.Float64FromFloat64(0.575835255)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		tmp10 = (tmp14 + tmp15) * int32(libc.Float64FromFloat64(0.72207457)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp10 + tmp14*int32(libc.Float64FromFloat64(0.178337691)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(0.400721155)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (tmp10 - tmp15*int32(libc.Float64FromFloat64(1.122795725)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp16*int32(libc.Float64FromFloat64(0.900412262)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp10 + tmp14*int32(libc.Float64FromFloat64(0.178337691)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp16*int32(libc.Float64FromFloat64(0.400721155)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((tmp10 - tmp15*int32(libc.Float64FromFloat64(1.122795725)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp16*int32(libc.Float64FromFloat64(0.900412262)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp10 = tmp1 + tmp2
 		tmp11 = tmp5 - tmp4
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = ((tmp0-tmp10+tmp3-tmp11-tmp6)*int32(libc.Float64FromFloat64(0.653061224)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32(((tmp0-tmp10+tmp3-tmp11-tmp6)*int32(libc.Float64FromFloat64(0.653061224)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		tmp3 = tmp3 * int32(libc.Float64FromFloat64(0.653061224)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))    /* 32/49 */
 		tmp10 = tmp10 * -int32(libc.Float64FromFloat64(0.103406812)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* -c13 */
 		tmp11 = tmp11 * int32(libc.Float64FromFloat64(0.917760839)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))  /* c1 */
 		tmp10 += tmp11 - tmp3
 		tmp11 = (tmp0+tmp2)*int32(libc.Float64FromFloat64(0.78200741)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp4+tmp6)*int32(libc.Float64FromFloat64(0.491367823)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c9 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp10 + tmp11 - tmp2*int32(libc.Float64FromFloat64(1.550341076)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.731428202)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp10 + tmp11 - tmp2*int32(libc.Float64FromFloat64(1.550341076)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.731428202)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		tmp12 = (tmp0+tmp1)*int32(libc.Float64FromFloat64(0.871740478)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp5-tmp6)*int32(libc.Float64FromFloat64(0.305035186)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c11 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp10 + tmp12 - tmp1*int32(libc.Float64FromFloat64(0.276965844)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(2.004803435)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp11 + tmp12 + tmp3 - tmp0*int32(libc.Float64FromFloat64(0.735987049)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp6*int32(libc.Float64FromFloat64(0.082925825)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp10 + tmp12 - tmp1*int32(libc.Float64FromFloat64(0.276965844)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(2.004803435)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp11 + tmp12 + tmp3 - tmp0*int32(libc.Float64FromFloat64(0.735987049)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp6*int32(libc.Float64FromFloat64(0.082925825)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		wsptr += 4   /* advance pointer to next column */
 		goto _2
@@ -38655,23 +38655,23 @@ func Xjpeg_fdct_6x12(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 	for {
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp11 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp11 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
 		tmp10 = tmp0 + tmp2
 		tmp12 = tmp0 - tmp2
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 5))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp11 - libc.Int32FromInt32(6)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp12*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = ((tmp10-tmp11-tmp11)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp11 - int32(libc.Int32FromInt32(6)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp12*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32(((tmp10-tmp11-tmp11)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp10 = ((tmp0+tmp2)*int32(libc.Float64FromFloat64(0.366025404)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = tmp10 + (tmp0+tmp1)<<libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp0 - tmp1 - tmp2) << libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = tmp10 + (tmp2-tmp1)<<libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32(tmp10 + (tmp0+tmp1)<<libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp0 - tmp1 - tmp2) << libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 5*4)) = int32(tmp10 + (tmp2-tmp1)<<libc.Int32FromInt32(PASS1_BITS))
 		ctr++
 		if ctr != int32(DCTSIZE) {
 			if ctr == int32(12) {
@@ -38717,10 +38717,10 @@ func Xjpeg_fdct_6x12(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp3 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) - *(*TDCTELEM)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4))
 		tmp4 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4))
 		tmp5 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp10+tmp11+tmp12)*int32(libc.Float64FromFloat64(0.888888889)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = ((tmp13-tmp14-tmp15)*int32(libc.Float64FromFloat64(0.888888889)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = ((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.088662108)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = ((tmp14-tmp15)*int32(libc.Float64FromFloat64(0.888888889)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp13+tmp15)*int32(libc.Float64FromFloat64(1.214244803)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp10+tmp11+tmp12)*int32(libc.Float64FromFloat64(0.888888889)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32(((tmp13-tmp14-tmp15)*int32(libc.Float64FromFloat64(0.888888889)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32(((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.088662108)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32(((tmp14-tmp15)*int32(libc.Float64FromFloat64(0.888888889)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + (tmp13+tmp15)*int32(libc.Float64FromFloat64(1.214244803)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp10 = (tmp1 + tmp4) * int32(libc.Float64FromFloat64(0.4810632)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                                  /* c9 */
 		tmp14 = tmp10 + tmp1*int32(libc.Float64FromFloat64(0.680326102)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))                                                                                                                                                                   /* c3-c9 */
@@ -38732,10 +38732,10 @@ func Xjpeg_fdct_6x12(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp12 += tmp11 - tmp15 - tmp2*int32(libc.Float64FromFloat64(2.079550144)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp5*int32(libc.Float64FromFloat64(0.765261039)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c7 */
 		tmp13 += tmp11 - tmp14 + tmp3*int32(libc.Float64FromFloat64(0.645144899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp5*int32(libc.Float64FromFloat64(0.997307603)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))        /* c5 */
 		tmp11 = tmp15 + (tmp0-tmp3)*int32(libc.Float64FromFloat64(1.161389302)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp2+tmp5)*int32(libc.Float64FromFloat64(0.4810632)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5))     /* c9 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = (tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp11 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp12 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32((tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		wsptr += 4   /* advance pointer to next column */
 		goto _2
@@ -38771,24 +38771,24 @@ func Xjpeg_fdct_5x10(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 	for {
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))))
 		tmp10 = tmp0 + tmp1
 		tmp11 = tmp0 - tmp1
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 4))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp10 + tmp2 - libc.Int32FromInt32(5)*libc.Int32FromInt32(CENTERJSAMPLE)) << libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp10 + tmp2 - int32(libc.Int32FromInt32(5)*libc.Int32FromInt32(CENTERJSAMPLE))) << libc.Int32FromInt32(PASS1_BITS))
 		tmp11 = tmp11 * int32(libc.Float64FromFloat64(0.790569415)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c2+c4)/2 */
 		tmp10 -= tmp2 << int32(2)
 		tmp10 = tmp10 * int32(libc.Float64FromFloat64(0.353553391)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c2-c4)/2 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp11 + tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = (tmp11 - tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp11 + tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 4*4)) = int32((tmp11 - tmp10 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp10 = (tmp0 + tmp1) * int32(libc.Float64FromFloat64(0.831253876)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c3 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp10 + tmp0*int32(libc.Float64FromFloat64(0.513743148)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp10 - tmp1*int32(libc.Float64FromFloat64(2.176250899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp10 + tmp0*int32(libc.Float64FromFloat64(0.513743148)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp10 - tmp1*int32(libc.Float64FromFloat64(2.176250899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS)))
 		ctr++
 		if ctr != int32(DCTSIZE) {
 			if ctr == int32(10) {
@@ -38830,22 +38830,22 @@ func Xjpeg_fdct_5x10(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start
 		tmp2 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4))
 		tmp3 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4))
 		tmp4 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp10+tmp11+tmp12)*int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp10+tmp11+tmp12)*int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		tmp12 += tmp12
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = ((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.464477191)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp11-tmp12)*int32(libc.Float64FromFloat64(0.559380511)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32(((tmp10-tmp12)*int32(libc.Float64FromFloat64(1.464477191)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp11-tmp12)*int32(libc.Float64FromFloat64(0.559380511)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		tmp10 = (tmp13 + tmp14) * int32(libc.Float64FromFloat64(1.064004961)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c6 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp10 + tmp13*int32(libc.Float64FromFloat64(0.65759123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (tmp10 - tmp14*int32(libc.Float64FromFloat64(2.785601151)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp10 + tmp13*int32(libc.Float64FromFloat64(0.65759123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((tmp10 - tmp14*int32(libc.Float64FromFloat64(2.785601151)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp10 = tmp0 + tmp4
 		tmp11 = tmp1 - tmp3
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = ((tmp10-tmp11-tmp2)*int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32(((tmp10-tmp11-tmp2)*int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		tmp2 = tmp2 * int32(libc.Float64FromFloat64(1.28)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* 32/25 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp0*int32(libc.Float64FromFloat64(1.787906876)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp1*int32(libc.Float64FromFloat64(1.612894094)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp2 + tmp3*int32(libc.Float64FromFloat64(0.821810588)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.28317663)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp0*int32(libc.Float64FromFloat64(1.787906876)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp1*int32(libc.Float64FromFloat64(1.612894094)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp2 + tmp3*int32(libc.Float64FromFloat64(0.821810588)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp4*int32(libc.Float64FromFloat64(0.28317663)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		tmp12 = (tmp0-tmp4)*int32(libc.Float64FromFloat64(1.217352341)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - (tmp1+tmp3)*int32(libc.Float64FromFloat64(0.752365123)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* (c1-c9)/2 */
 		tmp13 = (tmp10+tmp11)*int32(libc.Float64FromFloat64(0.395541753)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + tmp11*int32(libc.Float64FromFloat64(0.64)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) - tmp2     /* 16/25 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp12 + tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = (tmp12 - tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp12 + tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32((tmp12 - tmp13 + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		wsptr += 4   /* advance pointer to next column */
 		goto _2
@@ -38883,19 +38883,19 @@ func Xjpeg_fdct_4x8(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		}
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2)))
-		tmp10 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3)))
-		tmp11 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))))
+		tmp10 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 3))))
+		tmp11 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp0 + tmp1 - libc.Int32FromInt32(4)*libc.Int32FromInt32(CENTERJSAMPLE)) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = (tmp0 - tmp1) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp0 + tmp1 - int32(libc.Int32FromInt32(4)*libc.Int32FromInt32(CENTERJSAMPLE))) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32((tmp0 - tmp1) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
 		/* Odd part */
 		tmp0 = (tmp10 + tmp11) * libc.Int32FromInt32(4433) /* c6 */
 		/* Add fudge factor here for final descale. */
 		tmp0 += libc.Int32FromInt32(1) << (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(2))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp0 + tmp10*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = (tmp0 - tmp11*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp0 + tmp10*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 3*4)) = int32((tmp0 - tmp11*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -38929,13 +38929,13 @@ func Xjpeg_fdct_4x8(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp1 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4))
 		tmp2 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4))
 		tmp3 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp11) >> libc.Int32FromInt32(PASS1_BITS)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = (tmp10 - tmp11) >> libc.Int32FromInt32(PASS1_BITS)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp11) >> libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32((tmp10 - tmp11) >> libc.Int32FromInt32(PASS1_BITS))
 		z1 = (tmp12 + tmp13) * libc.Int32FromInt32(4433) /* c6 */
 		/* Add fudge factor here for final descale. */
 		z1 += libc.Int32FromInt32(1) << (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (z1 + tmp12*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (z1 - tmp13*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((z1 + tmp12*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((z1 - tmp13*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part per figure 8 --- note paper omits factor of sqrt(2).
 		 * i0..i3 in the paper are tmp0..tmp3 here.
 		 */
@@ -38958,10 +38958,10 @@ func Xjpeg_fdct_4x8(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp2 = tmp2 * libc.Int32FromInt32(16819)         /*  c1+c3-c5+c7 */
 		tmp1 += z1 + tmp13
 		tmp2 += z1 + tmp12
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = tmp0 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = tmp1 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = tmp2 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = tmp3 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32(tmp0 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32(tmp1 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32(tmp2 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32(tmp3 >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -38998,14 +38998,14 @@ func Xjpeg_fdct_3x6(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		}
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1)))
-		tmp2 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) + libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))))
+		tmp2 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))) - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 2))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = (tmp0 + tmp1 - libc.Int32FromInt32(3)*libc.Int32FromInt32(CENTERJSAMPLE)) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = ((tmp0-tmp1-tmp1)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = int32((tmp0 + tmp1 - int32(libc.Int32FromInt32(3)*libc.Int32FromInt32(CENTERJSAMPLE))) << (libc.Int32FromInt32(PASS1_BITS) + libc.Int32FromInt32(1)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 2*4)) = int32(((tmp0-tmp1-tmp1)*int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
 		/* Odd part */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = (tmp2*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = int32((tmp2*int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)-libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(PASS1_BITS) - libc.Int32FromInt32(1)))
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _1
 	_1:
@@ -39034,14 +39034,14 @@ func Xjpeg_fdct_3x6(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp0 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4))
 		tmp1 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4))
 		tmp2 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = ((tmp10+tmp11)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp12*int32(libc.Float64FromFloat64(2.177324216)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = ((tmp10-tmp11-tmp11)*int32(libc.Float64FromFloat64(1.257078722)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32(((tmp10+tmp11)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp12*int32(libc.Float64FromFloat64(2.177324216)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32(((tmp10-tmp11-tmp11)*int32(libc.Float64FromFloat64(1.257078722)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		/* Odd part */
 		tmp10 = (tmp0 + tmp2) * int32(libc.Float64FromFloat64(0.650711829)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) /* c5 */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp10 + (tmp0+tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = ((tmp0-tmp1-tmp2)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp10 + (tmp2-tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp10 + (tmp0+tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32(((tmp0-tmp1-tmp2)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp10 + (tmp2-tmp1)*int32(libc.Float64FromFloat64(1.777777778)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS2))+libc.Float64FromFloat64(0.5)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS2)+libc.Int32FromInt32(PASS1_BITS)-libc.Int32FromInt32(1))) >> (libc.Int32FromInt32(CONST_BITS2) + libc.Int32FromInt32(PASS1_BITS)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -39074,10 +39074,10 @@ func Xjpeg_fdct_2x4(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		}
 		elemptr = *(*TJSAMPROW)(unsafe.Pointer(sample_data + uintptr(ctr)*4)) + uintptr(start_col)
 		/* Even part */
-		tmp0 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr)))
-		tmp1 = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1)))
+		tmp0 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr))))
+		tmp1 = int32(libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(elemptr + 1))))
 		/* Apply unsigned->signed conversion. */
-		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = tmp0 + tmp1 - libc.Int32FromInt32(2)*libc.Int32FromInt32(CENTERJSAMPLE)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr)) = tmp0 + tmp1 - int32(libc.Int32FromInt32(2)*libc.Int32FromInt32(CENTERJSAMPLE))
 		/* Odd part */
 		*(*TDCTELEM)(unsafe.Pointer(dataptr + 1*4)) = tmp0 - tmp1
 		dataptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
@@ -39103,14 +39103,14 @@ func Xjpeg_fdct_2x4(tls *libc.TLS, data uintptr, sample_data TJSAMPARRAY, start_
 		tmp1 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) + *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4))
 		tmp10 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4))
 		tmp11 = *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) - *(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = (tmp0 + tmp1) << libc.Int32FromInt32(3)
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp0 - tmp1) << libc.Int32FromInt32(3)
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32((tmp0 + tmp1) << libc.Int32FromInt32(3))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp0 - tmp1) << libc.Int32FromInt32(3))
 		/* Odd part */
 		tmp0 = (tmp10 + tmp11) * libc.Int32FromInt32(4433) /* c6 */
 		/* Add fudge factor here for final descale. */
 		tmp0 += libc.Int32FromInt32(1) << (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3) - libc.Int32FromInt32(1))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp0 + tmp10*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3))
-		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp0 - tmp11*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp0 + tmp10*libc.Int32FromInt32(6270)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3)))
+		*(*TDCTELEM)(unsafe.Pointer(dataptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp0 - tmp11*libc.Int32FromInt32(15137)) >> (libc.Int32FromInt32(CONST_BITS2) - libc.Int32FromInt32(3)))
 		dataptr += 4 /* advance pointer to next column */
 		goto _2
 	_2:
@@ -39410,7 +39410,7 @@ func _emit_bits_s(tls *libc.TLS, state uintptr, code uint32, size int32) (r Tboo
 	/* and merge with old buffer contents */
 	put_buffer |= (*Tworking_state)(unsafe.Pointer(state)).Fcur.Fput_buffer
 	for put_bits >= int32(8) {
-		c = put_buffer >> libc.Int32FromInt32(16) & libc.Int32FromInt32(0xFF)
+		c = int32(put_buffer >> libc.Int32FromInt32(16) & libc.Int32FromInt32(0xFF))
 		v2 = state
 		v1 = *(*uintptr)(unsafe.Pointer(v2))
 		*(*uintptr)(unsafe.Pointer(v2))++
@@ -39468,7 +39468,7 @@ func _emit_bits_e(tls *libc.TLS, entropy Thuff_entropy_ptr, code uint32, size in
 	/* and merge with old buffer contents */
 	put_buffer |= (*Thuff_entropy_encoder)(unsafe.Pointer(entropy)).Fsaved.Fput_buffer
 	for put_bits >= int32(8) {
-		c = put_buffer >> libc.Int32FromInt32(16) & libc.Int32FromInt32(0xFF)
+		c = int32(put_buffer >> libc.Int32FromInt32(16) & libc.Int32FromInt32(0xFF))
 		v2 = entropy + 112
 		v1 = *(*uintptr)(unsafe.Pointer(v2))
 		*(*uintptr)(unsafe.Pointer(v2))++
@@ -41242,9 +41242,9 @@ func Xjpeg_idct_ifast(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp3 = int32(*(*TJCOEF)(unsafe.Pointer(inptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*2))) * *(*TIFAST_MULT_TYPE)(unsafe.Pointer(quantptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4))
 		tmp10 = tmp0 + tmp2 /* phase 3 */
 		tmp11 = tmp0 - tmp2
-		tmp13 = tmp1 + tmp3                                                                    /* phases 5-3 */
-		tmp12 = (tmp1-tmp3)*libc.Int32FromInt32(362)>>libc.Int32FromInt32(CONST_BITS3) - tmp13 /* 2*c4 */
-		tmp0 = tmp10 + tmp13                                                                   /* phase 2 */
+		tmp13 = tmp1 + tmp3                                                                           /* phases 5-3 */
+		tmp12 = int32((tmp1-tmp3)*libc.Int32FromInt32(362)>>libc.Int32FromInt32(CONST_BITS3)) - tmp13 /* 2*c4 */
+		tmp0 = tmp10 + tmp13                                                                          /* phase 2 */
 		tmp3 = tmp10 - tmp13
 		tmp1 = tmp11 + tmp12
 		tmp2 = tmp11 - tmp12
@@ -41257,12 +41257,12 @@ func Xjpeg_idct_ifast(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		z10 = tmp6 - tmp5
 		z11 = tmp4 + tmp7
 		z12 = tmp4 - tmp7
-		tmp7 = z11 + z13                                                                   /* phase 5 */
-		tmp11 = (z11 - z13) * libc.Int32FromInt32(362) >> libc.Int32FromInt32(CONST_BITS3) /* 2*c4 */
-		z5 = (z10 + z12) * libc.Int32FromInt32(473) >> libc.Int32FromInt32(CONST_BITS3)    /* 2*c2 */
-		tmp10 = z5 - z12*libc.Int32FromInt32(277)>>libc.Int32FromInt32(CONST_BITS3)        /* 2*(c2-c6) */
-		tmp12 = z5 - z10*libc.Int32FromInt32(669)>>libc.Int32FromInt32(CONST_BITS3)        /* 2*(c2+c6) */
-		tmp6 = tmp12 - tmp7                                                                /* phase 2 */
+		tmp7 = z11 + z13                                                                          /* phase 5 */
+		tmp11 = int32((z11 - z13) * libc.Int32FromInt32(362) >> libc.Int32FromInt32(CONST_BITS3)) /* 2*c4 */
+		z5 = int32((z10 + z12) * libc.Int32FromInt32(473) >> libc.Int32FromInt32(CONST_BITS3))    /* 2*c2 */
+		tmp10 = z5 - int32(z12*libc.Int32FromInt32(277)>>libc.Int32FromInt32(CONST_BITS3))        /* 2*(c2-c6) */
+		tmp12 = z5 - int32(z10*libc.Int32FromInt32(669)>>libc.Int32FromInt32(CONST_BITS3))        /* 2*(c2+c6) */
+		tmp6 = tmp12 - tmp7                                                                       /* phase 2 */
 		tmp5 = tmp11 - tmp6
 		tmp4 = tmp10 - tmp5
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = tmp0 + tmp7
@@ -41319,7 +41319,7 @@ func Xjpeg_idct_ifast(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp10 = z5 + *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		tmp11 = z5 - *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		tmp13 = *(*int32)(unsafe.Pointer(wsptr + 2*4)) + *(*int32)(unsafe.Pointer(wsptr + 6*4))
-		tmp12 = (*(*int32)(unsafe.Pointer(wsptr + 2*4))-*(*int32)(unsafe.Pointer(wsptr + 6*4)))*libc.Int32FromInt32(362)>>libc.Int32FromInt32(CONST_BITS3) - tmp13 /* 2*c4 */
+		tmp12 = int32((*(*int32)(unsafe.Pointer(wsptr + 2*4))-*(*int32)(unsafe.Pointer(wsptr + 6*4)))*libc.Int32FromInt32(362)>>libc.Int32FromInt32(CONST_BITS3)) - tmp13 /* 2*c4 */
 		tmp0 = tmp10 + tmp13
 		tmp3 = tmp10 - tmp13
 		tmp1 = tmp11 + tmp12
@@ -41329,12 +41329,12 @@ func Xjpeg_idct_ifast(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		z10 = *(*int32)(unsafe.Pointer(wsptr + 5*4)) - *(*int32)(unsafe.Pointer(wsptr + 3*4))
 		z11 = *(*int32)(unsafe.Pointer(wsptr + 1*4)) + *(*int32)(unsafe.Pointer(wsptr + 7*4))
 		z12 = *(*int32)(unsafe.Pointer(wsptr + 1*4)) - *(*int32)(unsafe.Pointer(wsptr + 7*4))
-		tmp7 = z11 + z13                                                                   /* phase 5 */
-		tmp11 = (z11 - z13) * libc.Int32FromInt32(362) >> libc.Int32FromInt32(CONST_BITS3) /* 2*c4 */
-		z5 = (z10 + z12) * libc.Int32FromInt32(473) >> libc.Int32FromInt32(CONST_BITS3)    /* 2*c2 */
-		tmp10 = z5 - z12*libc.Int32FromInt32(277)>>libc.Int32FromInt32(CONST_BITS3)        /* 2*(c2-c6) */
-		tmp12 = z5 - z10*libc.Int32FromInt32(669)>>libc.Int32FromInt32(CONST_BITS3)        /* 2*(c2+c6) */
-		tmp6 = tmp12 - tmp7                                                                /* phase 2 */
+		tmp7 = z11 + z13                                                                          /* phase 5 */
+		tmp11 = int32((z11 - z13) * libc.Int32FromInt32(362) >> libc.Int32FromInt32(CONST_BITS3)) /* 2*c4 */
+		z5 = int32((z10 + z12) * libc.Int32FromInt32(473) >> libc.Int32FromInt32(CONST_BITS3))    /* 2*c2 */
+		tmp10 = z5 - int32(z12*libc.Int32FromInt32(277)>>libc.Int32FromInt32(CONST_BITS3))        /* 2*(c2-c6) */
+		tmp12 = z5 - int32(z10*libc.Int32FromInt32(669)>>libc.Int32FromInt32(CONST_BITS3))        /* 2*(c2+c6) */
+		tmp6 = tmp12 - tmp7                                                                       /* phase 2 */
 		tmp5 = tmp11 - tmp6
 		tmp4 = tmp10 - tmp5
 		/* Final output stage: scale down by a factor of 8 and range-limit */
@@ -41540,14 +41540,14 @@ func Xjpeg_idct_islow(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp1 += z1 + z3
 		tmp2 += z1 + z2
 		/* Final output stage: inputs are tmp10..tmp13, tmp0..tmp3 */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = (tmp10 - tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp11 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (tmp11 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp12 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp12 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp13 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = (tmp13 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32((tmp10 - tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp11 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((tmp11 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp12 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp12 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp13 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32((tmp13 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		inptr += 2 /* advance pointers to next column */
 		quantptr += 4
 		wsptr += 4
@@ -41568,7 +41568,7 @@ func Xjpeg_idct_islow(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		}
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Add range center and fudge factor for final descale and range-limit. */
-		z2 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		z2 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		/* Rows of zeroes can be exploited in the same way as we did with columns.
 		 * However, the column calculation has created many nonzero AC terms, so
 		 * the simplification applies less often (typically 5% to 10% of the time).
@@ -41578,7 +41578,7 @@ func Xjpeg_idct_islow(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		 */
 		if *(*int32)(unsafe.Pointer(wsptr + 1*4)) == 0 && *(*int32)(unsafe.Pointer(wsptr + 2*4)) == 0 && *(*int32)(unsafe.Pointer(wsptr + 3*4)) == 0 && *(*int32)(unsafe.Pointer(wsptr + 4*4)) == 0 && *(*int32)(unsafe.Pointer(wsptr + 5*4)) == 0 && *(*int32)(unsafe.Pointer(wsptr + 6*4)) == 0 && *(*int32)(unsafe.Pointer(wsptr + 7*4)) == 0 {
 			/* AC terms all zero */
-			dcval1 = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(z2>>(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+			dcval1 = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(z2>>(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 			*(*TJSAMPLE)(unsafe.Pointer(outptr)) = dcval1
 			*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = dcval1
 			*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = dcval1
@@ -41630,14 +41630,14 @@ func Xjpeg_idct_islow(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp1 += z1 + z3
 		tmp2 += z1 + z2
 		/* Final output stage: inputs are tmp10..tmp13, tmp0..tmp3 */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp13+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp13-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp13+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp13-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -41704,13 +41704,13 @@ func Xjpeg_idct_7x7(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp0 += z2
 		tmp2 += z2 + z3*int32(libc.Float64FromFloat64(1.870828693)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c3+c1-c5 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(6))*4)) = (tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(1))*4)) = (tmp11 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(5))*4)) = (tmp11 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(2))*4)) = (tmp12 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(4))*4)) = (tmp12 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(3))*4)) = tmp13 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(6))*4)) = int32((tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(1))*4)) = int32((tmp11 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(5))*4)) = int32((tmp11 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(2))*4)) = int32((tmp12 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(4))*4)) = int32((tmp12 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(3))*4)) = int32(tmp13 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -41729,7 +41729,7 @@ func Xjpeg_idct_7x7(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp13 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp13 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp13 <<= int32(CONST_BITS4)
 		z1 = *(*int32)(unsafe.Pointer(wsptr + 2*4))
 		z2 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
@@ -41757,13 +41757,13 @@ func Xjpeg_idct_7x7(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp0 += z2
 		tmp2 += z2 + z3*int32(libc.Float64FromFloat64(1.870828693)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c3+c1-c5 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(tmp13>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(tmp13>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(7) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -41821,12 +41821,12 @@ func Xjpeg_idct_6x6(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp2 = tmp1 + (z3-z2)<<int32(CONST_BITS4)
 		tmp1 = (z1 - z2 - z3) << int32(PASS1_BITS)
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(5))*4)) = (tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(5))*4)) = int32((tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(1))*4)) = tmp11 + tmp1
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(4))*4)) = tmp11 - tmp1
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(2))*4)) = (tmp12 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(3))*4)) = (tmp12 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(2))*4)) = int32((tmp12 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(3))*4)) = int32((tmp12 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -41845,7 +41845,7 @@ func Xjpeg_idct_6x6(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp0 <<= int32(CONST_BITS4)
 		tmp2 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		tmp10 = tmp2 * int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c4 */
@@ -41864,12 +41864,12 @@ func Xjpeg_idct_6x6(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp2 = tmp1 + (z3-z2)<<int32(CONST_BITS4)
 		tmp1 = (z1 - z2 - z3) << int32(CONST_BITS4)
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(6) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -41925,11 +41925,11 @@ func Xjpeg_idct_5x5(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp0 = z1 + z2*int32(libc.Float64FromFloat64(0.513743148)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))   /* c1-c3 */
 		tmp1 = z1 - z3*int32(libc.Float64FromFloat64(2.176250899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))   /* c1+c3 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(4))*4)) = (tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(1))*4)) = (tmp11 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(3))*4)) = (tmp11 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(2))*4)) = tmp12 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(4))*4)) = int32((tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(1))*4)) = int32((tmp11 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(3))*4)) = int32((tmp11 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(2))*4)) = int32(tmp12 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -41948,7 +41948,7 @@ func Xjpeg_idct_5x5(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp12 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp12 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp12 <<= int32(CONST_BITS4)
 		tmp0 = *(*int32)(unsafe.Pointer(wsptr + 2*4))
 		tmp1 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
@@ -41965,11 +41965,11 @@ func Xjpeg_idct_5x5(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp0 = z1 + z2*int32(libc.Float64FromFloat64(0.513743148)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))   /* c1-c3 */
 		tmp1 = z1 - z3*int32(libc.Float64FromFloat64(2.176250899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))   /* c1+c3 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(tmp12>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(tmp12>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(5) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -42042,7 +42042,7 @@ func Xjpeg_idct_4x4(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp2 = *(*int32)(unsafe.Pointer(wsptr + 2*4))
 		tmp10 = (tmp0 + tmp2) << int32(CONST_BITS4)
 		tmp12 = (tmp0 - tmp2) << int32(CONST_BITS4)
@@ -42054,10 +42054,10 @@ func Xjpeg_idct_4x4(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp0 = z1 + z2*libc.Int32FromInt32(6270)   /* c2-c6 */
 		tmp2 = z1 - z3*libc.Int32FromInt32(15137)  /* c2+c6 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(4) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -42106,9 +42106,9 @@ func Xjpeg_idct_3x3(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp12 = int32(*(*TJCOEF)(unsafe.Pointer(inptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*2))) * *(*TISLOW_MULT_TYPE)(unsafe.Pointer(quantptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4))
 		tmp0 = tmp12 * int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c1 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(2))*4)) = (tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(1))*4)) = tmp2 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(2))*4)) = int32((tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(1))*4)) = int32(tmp2 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -42127,7 +42127,7 @@ func Xjpeg_idct_3x3(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp0 <<= int32(CONST_BITS4)
 		tmp2 = *(*int32)(unsafe.Pointer(wsptr + 2*4))
 		tmp12 = tmp2 * int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c2 */
@@ -42137,9 +42137,9 @@ func Xjpeg_idct_3x3(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp12 = *(*int32)(unsafe.Pointer(wsptr + 1*4))
 		tmp0 = tmp12 * int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c1 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(tmp2>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(tmp2>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(3) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -42266,15 +42266,15 @@ func Xjpeg_idct_9x9(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp3 += z2 + tmp1
 		tmp1 = (z1 - z3 - z4) * int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c3 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = (tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = (tmp11 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = (tmp11 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = (tmp12 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = (tmp12 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = (tmp13 + tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = (tmp13 - tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = tmp14 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = int32((tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = int32((tmp11 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = int32((tmp11 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = int32((tmp12 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = int32((tmp12 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = int32((tmp13 + tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = int32((tmp13 - tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = int32(tmp14 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -42293,7 +42293,7 @@ func Xjpeg_idct_9x9(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp0 <<= int32(CONST_BITS4)
 		z1 = *(*int32)(unsafe.Pointer(wsptr + 2*4))
 		z2 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
@@ -42324,15 +42324,15 @@ func Xjpeg_idct_9x9(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp3 += z2 + tmp1
 		tmp1 = (z1 - z3 - z4) * int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c3 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp13+tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp13-tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(tmp14>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp13+tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp13-tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(tmp14>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(8) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -42407,16 +42407,16 @@ func Xjpeg_idct_10x10(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp11 = z1*int32(libc.Float64FromFloat64(1.260073511)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z2 - z4 /* c3 */
 		tmp13 = z1*int32(libc.Float64FromFloat64(0.642039522)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z2 + z4 /* c7 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = (tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = (tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = (tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = (tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = int32((tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = int32((tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = int32((tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = int32((tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = tmp22 + tmp12
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = tmp22 - tmp12
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = (tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = (tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = (tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = (tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = int32((tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = int32((tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = int32((tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = int32((tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -42435,7 +42435,7 @@ func Xjpeg_idct_10x10(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		z3 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		z3 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		z3 <<= int32(CONST_BITS4)
 		z4 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		z1 = z4 * int32(libc.Float64FromFloat64(1.144122806)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c4 */
@@ -42471,16 +42471,16 @@ func Xjpeg_idct_10x10(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp11 = z1*int32(libc.Float64FromFloat64(1.260073511)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z2 - z4 /* c3 */
 		tmp13 = z1*int32(libc.Float64FromFloat64(0.642039522)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z2 + z4 /* c7 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(8) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -42556,17 +42556,17 @@ func Xjpeg_idct_11x11(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp13 += z1 + z4*int32(libc.Float64FromFloat64(2.102458632)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))                                                                                                                                                                                                                                                                                             /* c1+c5+c9-c7 */
 		tmp14 += z2*-int32(libc.Float64FromFloat64(1.467221301)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) + z3*int32(libc.Float64FromFloat64(1.001388905)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z4*int32(libc.Float64FromFloat64(1.684843907)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c3+c9 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = (tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(10))*4)) = (tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = (tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = (tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = (tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = (tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = (tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = (tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = (tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = (tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = tmp25 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = int32((tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(10))*4)) = int32((tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = int32((tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = int32((tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = int32((tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = int32((tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = int32((tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = int32((tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = int32((tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = int32((tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = int32(tmp25 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -42585,7 +42585,7 @@ func Xjpeg_idct_11x11(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp10 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp10 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp10 <<= int32(CONST_BITS4)
 		z1 = *(*int32)(unsafe.Pointer(wsptr + 2*4))
 		z2 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
@@ -42622,17 +42622,17 @@ func Xjpeg_idct_11x11(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp13 += z1 + z4*int32(libc.Float64FromFloat64(2.102458632)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))                                                                                                                                                                                                                                                                                             /* c1+c5+c9-c7 */
 		tmp14 += z2*-int32(libc.Float64FromFloat64(1.467221301)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) + z3*int32(libc.Float64FromFloat64(1.001388905)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z4*int32(libc.Float64FromFloat64(1.684843907)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c3+c9 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(tmp25>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(tmp25>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(8) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -42712,18 +42712,18 @@ func Xjpeg_idct_12x12(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp11 = z3 + z1*libc.Int32FromInt32(6270)  /* c3-c9 */
 		tmp14 = z3 - z2*libc.Int32FromInt32(15137) /* c3+c9 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = (tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(11))*4)) = (tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = (tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(10))*4)) = (tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = (tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = (tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = (tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = (tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = (tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = (tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = (tmp25 + tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = (tmp25 - tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = int32((tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(11))*4)) = int32((tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = int32((tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(10))*4)) = int32((tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = int32((tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = int32((tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = int32((tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = int32((tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = int32((tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = int32((tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = int32((tmp25 + tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = int32((tmp25 - tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -42742,7 +42742,7 @@ func Xjpeg_idct_12x12(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		z3 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		z3 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		z3 <<= int32(CONST_BITS4)
 		z4 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		z4 = z4 * int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c4 */
@@ -42783,18 +42783,18 @@ func Xjpeg_idct_12x12(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp11 = z3 + z1*libc.Int32FromInt32(6270)  /* c3-c9 */
 		tmp14 = z3 - z2*libc.Int32FromInt32(15137) /* c3+c9 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25+tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25-tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25+tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25-tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(8) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -42878,19 +42878,19 @@ func Xjpeg_idct_13x13(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp14 += z1
 		tmp15 += z1 + z3*int32(libc.Float64FromFloat64(0.384515595)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z4*int32(libc.Float64FromFloat64(1.742345811)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c1+c11 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = (tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(12))*4)) = (tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = (tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(11))*4)) = (tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = (tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(10))*4)) = (tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = (tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = (tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = (tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = (tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = (tmp25 + tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = (tmp25 - tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = tmp26 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = int32((tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(12))*4)) = int32((tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = int32((tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(11))*4)) = int32((tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = int32((tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(10))*4)) = int32((tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = int32((tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = int32((tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = int32((tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = int32((tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = int32((tmp25 + tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = int32((tmp25 - tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = int32(tmp26 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -42909,7 +42909,7 @@ func Xjpeg_idct_13x13(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		z1 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		z1 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		z1 <<= int32(CONST_BITS4)
 		z2 = *(*int32)(unsafe.Pointer(wsptr + 2*4))
 		z3 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
@@ -42954,19 +42954,19 @@ func Xjpeg_idct_13x13(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp14 += z1
 		tmp15 += z1 + z3*int32(libc.Float64FromFloat64(0.384515595)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z4*int32(libc.Float64FromFloat64(1.742345811)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c1+c11 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 12)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25+tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25-tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(tmp26>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 12)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25+tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25-tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(tmp26>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(8) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -43051,20 +43051,20 @@ func Xjpeg_idct_14x14(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp15 += z4 + z2*int32(libc.Float64FromFloat64(0.674957567)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))          /* c1+c11-c5 */
 		tmp13 = (z1 - z3) << int32(PASS1_BITS)
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = (tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(13))*4)) = (tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = (tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(12))*4)) = (tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = (tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(11))*4)) = (tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = int32((tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(13))*4)) = int32((tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = int32((tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(12))*4)) = int32((tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = int32((tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(11))*4)) = int32((tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = tmp23 + tmp13
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(10))*4)) = tmp23 - tmp13
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = (tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = (tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = (tmp25 + tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = (tmp25 - tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = (tmp26 + tmp16) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = (tmp26 - tmp16) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = int32((tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = int32((tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = int32((tmp25 + tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = int32((tmp25 - tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = int32((tmp26 + tmp16) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = int32((tmp26 - tmp16) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -43083,7 +43083,7 @@ func Xjpeg_idct_14x14(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		z1 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		z1 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		z1 <<= int32(CONST_BITS4)
 		z4 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		z2 = z4 * int32(libc.Float64FromFloat64(1.274162392)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c4 */
@@ -43128,20 +43128,20 @@ func Xjpeg_idct_14x14(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp15 += tmp13 + z2*int32(libc.Float64FromFloat64(0.674957567)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))       /* c1+c11-c5 */
 		tmp13 = (z1-z3)<<int32(CONST_BITS4) + z4
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 13)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 12)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25+tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25-tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp26+tmp16)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp26-tmp16)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 13)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 12)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25+tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25-tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp26+tmp16)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp26-tmp16)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(8) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -43229,21 +43229,21 @@ func Xjpeg_idct_15x15(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp13 += z2 + z1*int32(libc.Float64FromFloat64(0.475753014)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z3      /* c7-c11 */
 		tmp15 += z2 - z4*int32(libc.Float64FromFloat64(0.86924401)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) + z3       /* c11+c13 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = (tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(14))*4)) = (tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = (tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(13))*4)) = (tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = (tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(12))*4)) = (tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = (tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(11))*4)) = (tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = (tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(10))*4)) = (tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = (tmp25 + tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = (tmp25 - tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = (tmp26 + tmp16) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = (tmp26 - tmp16) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = tmp27 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = int32((tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(14))*4)) = int32((tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = int32((tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(13))*4)) = int32((tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = int32((tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(12))*4)) = int32((tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = int32((tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(11))*4)) = int32((tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = int32((tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(10))*4)) = int32((tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = int32((tmp25 + tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = int32((tmp25 - tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = int32((tmp26 + tmp16) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = int32((tmp26 - tmp16) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = int32(tmp27 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -43262,7 +43262,7 @@ func Xjpeg_idct_15x15(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		z1 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		z1 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		z1 <<= int32(CONST_BITS4)
 		z2 = *(*int32)(unsafe.Pointer(wsptr + 2*4))
 		z3 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
@@ -43311,21 +43311,21 @@ func Xjpeg_idct_15x15(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp13 += z2 + z1*int32(libc.Float64FromFloat64(0.475753014)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z3      /* c7-c11 */
 		tmp15 += z2 - z4*int32(libc.Float64FromFloat64(0.86924401)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) + z3       /* c11+c13 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 14)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 13)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 12)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25+tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25-tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp26+tmp16)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp26-tmp16)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(tmp27>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 14)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 13)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 12)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25+tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25-tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp26+tmp16)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp26-tmp16)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(tmp27>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(8) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -43424,22 +43424,22 @@ func Xjpeg_idct_16x16(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp10 += z2
 		tmp11 += z2
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = (tmp20 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(15))*4)) = (tmp20 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = (tmp21 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(14))*4)) = (tmp21 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = (tmp22 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(13))*4)) = (tmp22 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = (tmp23 + tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(12))*4)) = (tmp23 - tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = (tmp24 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(11))*4)) = (tmp24 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = (tmp25 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(10))*4)) = (tmp25 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = (tmp26 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = (tmp26 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = (tmp27 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = (tmp27 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = int32((tmp20 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(15))*4)) = int32((tmp20 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = int32((tmp21 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(14))*4)) = int32((tmp21 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = int32((tmp22 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(13))*4)) = int32((tmp22 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = int32((tmp23 + tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(12))*4)) = int32((tmp23 - tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = int32((tmp24 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(11))*4)) = int32((tmp24 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = int32((tmp25 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(10))*4)) = int32((tmp25 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = int32((tmp26 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = int32((tmp26 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = int32((tmp27 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = int32((tmp27 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -43458,7 +43458,7 @@ func Xjpeg_idct_16x16(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp0 <<= int32(CONST_BITS4)
 		z1 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		tmp1 = z1 * int32(libc.Float64FromFloat64(1.306562965)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c4[16] = c2[8] */
@@ -43518,22 +43518,22 @@ func Xjpeg_idct_16x16(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, c
 		tmp10 += z2
 		tmp11 += z2
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 15)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 14)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 13)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23+tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 12)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23-tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp26+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp26-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp27+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp27-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 15)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 14)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 13)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23+tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 12)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23-tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp26+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp26-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp27+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp27-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(8) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -43641,14 +43641,14 @@ func Xjpeg_idct_16x8(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp1 += z1 + z3
 		tmp2 += z1 + z2
 		/* Final output stage: inputs are tmp10..tmp13, tmp0..tmp3 */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = (tmp10 - tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = (tmp11 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = (tmp11 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = (tmp12 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = (tmp12 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = (tmp13 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = (tmp13 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(7))*4)) = int32((tmp10 - tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4)) = int32((tmp11 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(6))*4)) = int32((tmp11 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(2))*4)) = int32((tmp12 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(5))*4)) = int32((tmp12 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(3))*4)) = int32((tmp13 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(4))*4)) = int32((tmp13 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		inptr += 2 /* advance pointers to next column */
 		quantptr += 4
 		wsptr += 4
@@ -43669,7 +43669,7 @@ func Xjpeg_idct_16x8(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp0 <<= int32(CONST_BITS4)
 		z1 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		tmp1 = z1 * int32(libc.Float64FromFloat64(1.306562965)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c4[16] = c2[8] */
@@ -43729,22 +43729,22 @@ func Xjpeg_idct_16x8(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp10 += z2
 		tmp11 += z2
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 15)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 14)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 13)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23+tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 12)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23-tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp26+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp26-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp27+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp27-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 15)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 14)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 13)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23+tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 12)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23-tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp26+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp26-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp27+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp27-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(8) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -43812,13 +43812,13 @@ func Xjpeg_idct_14x7(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp10 += z2
 		tmp12 += z2 + z3*int32(libc.Float64FromFloat64(1.870828693)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c3+c1-c5 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = (tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = (tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = (tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = (tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = (tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = (tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = tmp23 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = int32((tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = int32((tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = int32((tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = int32((tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = int32((tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = int32((tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = int32(tmp23 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -43839,7 +43839,7 @@ func Xjpeg_idct_14x7(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		z1 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		z1 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		z1 <<= int32(CONST_BITS4)
 		z4 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		z2 = z4 * int32(libc.Float64FromFloat64(1.274162392)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c4 */
@@ -43884,20 +43884,20 @@ func Xjpeg_idct_14x7(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp15 += tmp13 + z2*int32(libc.Float64FromFloat64(0.674957567)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))       /* c1+c11-c5 */
 		tmp13 = (z1-z3)<<int32(CONST_BITS4) + z4
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 13)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 12)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25+tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25-tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp26+tmp16)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp26-tmp16)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 13)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 12)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25+tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25-tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp26+tmp16)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp26-tmp16)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(8) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -43956,12 +43956,12 @@ func Xjpeg_idct_12x6(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp12 = tmp11 + (z3-z2)<<int32(CONST_BITS4)
 		tmp11 = (z1 - z2 - z3) << int32(PASS1_BITS)
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = (tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = (tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = int32((tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = int32((tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = tmp21 + tmp11
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = tmp21 - tmp11
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = (tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = (tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = int32((tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = int32((tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -43982,7 +43982,7 @@ func Xjpeg_idct_12x6(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		z3 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		z3 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		z3 <<= int32(CONST_BITS4)
 		z4 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		z4 = z4 * int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c4 */
@@ -44023,18 +44023,18 @@ func Xjpeg_idct_12x6(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp11 = z3 + z1*libc.Int32FromInt32(6270)  /* c3-c9 */
 		tmp14 = z3 - z2*libc.Int32FromInt32(15137) /* c3+c9 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25+tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp25-tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 11)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 10)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25+tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp25-tmp15)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(8) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -44091,11 +44091,11 @@ func Xjpeg_idct_10x5(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp13 = z1 + z2*int32(libc.Float64FromFloat64(0.513743148)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))  /* c1-c3 */
 		tmp14 = z1 - z3*int32(libc.Float64FromFloat64(2.176250899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))  /* c1+c3 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = (tmp10 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = (tmp11 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = (tmp11 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = tmp12 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = int32((tmp10 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = int32((tmp11 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = int32((tmp11 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = int32(tmp12 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -44116,7 +44116,7 @@ func Xjpeg_idct_10x5(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		z3 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		z3 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		z3 <<= int32(CONST_BITS4)
 		z4 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		z1 = z4 * int32(libc.Float64FromFloat64(1.144122806)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c4 */
@@ -44152,16 +44152,16 @@ func Xjpeg_idct_10x5(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp11 = z1*int32(libc.Float64FromFloat64(1.260073511)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z2 - z4 /* c3 */
 		tmp13 = z1*int32(libc.Float64FromFloat64(0.642039522)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z2 + z4 /* c7 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 9)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 8)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp23-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp24-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(8) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -44242,7 +44242,7 @@ func Xjpeg_idct_8x4(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		 * The rotator is c(-6).
 		 */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		z2 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		z2 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		z3 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		tmp0 = (z2 + z3) << int32(CONST_BITS4)
 		tmp1 = (z2 - z3) << int32(CONST_BITS4)
@@ -44280,14 +44280,14 @@ func Xjpeg_idct_8x4(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp1 += z1 + z3
 		tmp2 += z1 + z2
 		/* Final output stage: inputs are tmp10..tmp13, tmp0..tmp3 */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp13+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp13-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp13+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp13-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -44337,9 +44337,9 @@ func Xjpeg_idct_6x3(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp12 = int32(*(*TJCOEF)(unsafe.Pointer(inptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*2))) * *(*TISLOW_MULT_TYPE)(unsafe.Pointer(quantptr + uintptr(libc.Int32FromInt32(DCTSIZE)*libc.Int32FromInt32(1))*4))
 		tmp0 = tmp12 * int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c1 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(2))*4)) = (tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(1))*4)) = tmp2 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(2))*4)) = int32((tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(1))*4)) = int32(tmp2 >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -44360,7 +44360,7 @@ func Xjpeg_idct_6x3(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp0 <<= int32(CONST_BITS4)
 		tmp2 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		tmp10 = tmp2 * int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c4 */
@@ -44379,12 +44379,12 @@ func Xjpeg_idct_6x3(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp2 = tmp1 + (z3-z2)<<int32(CONST_BITS4)
 		tmp1 = (z1 - z2 - z3) << int32(CONST_BITS4)
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(6) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -44447,7 +44447,7 @@ func Xjpeg_idct_4x2(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp0 = *(*TINT32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<libc.Int32FromInt32(3) + libc.Int32FromInt32(1)<<libc.Int32FromInt32(2))
+		tmp0 = *(*TINT32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<libc.Int32FromInt32(3) + libc.Int32FromInt32(1)<<libc.Int32FromInt32(2))
 		tmp2 = *(*TINT32)(unsafe.Pointer(wsptr + 2*4))
 		tmp10 = (tmp0 + tmp2) << int32(CONST_BITS4)
 		tmp12 = (tmp0 - tmp2) << int32(CONST_BITS4)
@@ -44459,10 +44459,10 @@ func Xjpeg_idct_4x2(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp0 = z1 + z2*libc.Int32FromInt32(6270)   /* c2-c6 */
 		tmp2 = z1 - z3*libc.Int32FromInt32(15137)  /* c2+c6 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(4) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -44589,22 +44589,22 @@ func Xjpeg_idct_8x16(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp10 += z2
 		tmp11 += z2
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = (tmp20 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(15))*4)) = (tmp20 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = (tmp21 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(14))*4)) = (tmp21 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = (tmp22 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(13))*4)) = (tmp22 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = (tmp23 + tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(12))*4)) = (tmp23 - tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = (tmp24 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(11))*4)) = (tmp24 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = (tmp25 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(10))*4)) = (tmp25 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = (tmp26 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = (tmp26 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = (tmp27 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = (tmp27 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(0))*4)) = int32((tmp20 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(15))*4)) = int32((tmp20 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(1))*4)) = int32((tmp21 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(14))*4)) = int32((tmp21 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(2))*4)) = int32((tmp22 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(13))*4)) = int32((tmp22 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(3))*4)) = int32((tmp23 + tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(12))*4)) = int32((tmp23 - tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(4))*4)) = int32((tmp24 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(11))*4)) = int32((tmp24 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(5))*4)) = int32((tmp25 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(10))*4)) = int32((tmp25 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(6))*4)) = int32((tmp26 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(9))*4)) = int32((tmp26 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(7))*4)) = int32((tmp27 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(8)*libc.Int32FromInt32(8))*4)) = int32((tmp27 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -44629,7 +44629,7 @@ func Xjpeg_idct_8x16(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		 * The rotator is c(-6).
 		 */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		z2 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		z2 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		z3 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		tmp0 = (z2 + z3) << int32(CONST_BITS4)
 		tmp1 = (z2 - z3) << int32(CONST_BITS4)
@@ -44667,14 +44667,14 @@ func Xjpeg_idct_8x16(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp1 += z1 + z3
 		tmp2 += z1 + z2
 		/* Final output stage: inputs are tmp10..tmp13, tmp0..tmp3 */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp13+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp13-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 7)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp3)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12+tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12-tmp1)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp13+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp13-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(DCTSIZE) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -44760,20 +44760,20 @@ func Xjpeg_idct_7x14(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp15 += z4 + z2*int32(libc.Float64FromFloat64(0.674957567)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))          /* c1+c11-c5 */
 		tmp13 = (z1 - z3) << int32(PASS1_BITS)
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(0))*4)) = (tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(13))*4)) = (tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(1))*4)) = (tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(12))*4)) = (tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(2))*4)) = (tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(11))*4)) = (tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(0))*4)) = int32((tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(13))*4)) = int32((tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(1))*4)) = int32((tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(12))*4)) = int32((tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(2))*4)) = int32((tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(11))*4)) = int32((tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(3))*4)) = tmp23 + tmp13
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(10))*4)) = tmp23 - tmp13
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(4))*4)) = (tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(9))*4)) = (tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(5))*4)) = (tmp25 + tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(8))*4)) = (tmp25 - tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(6))*4)) = (tmp26 + tmp16) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(7))*4)) = (tmp26 - tmp16) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(4))*4)) = int32((tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(9))*4)) = int32((tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(5))*4)) = int32((tmp25 + tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(8))*4)) = int32((tmp25 - tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(6))*4)) = int32((tmp26 + tmp16) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(7)*libc.Int32FromInt32(7))*4)) = int32((tmp26 - tmp16) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -44794,7 +44794,7 @@ func Xjpeg_idct_7x14(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp23 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp23 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp23 <<= int32(CONST_BITS4)
 		z1 = *(*int32)(unsafe.Pointer(wsptr + 2*4))
 		z2 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
@@ -44822,13 +44822,13 @@ func Xjpeg_idct_7x14(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp10 += z2
 		tmp12 += z2 + z3*int32(libc.Float64FromFloat64(1.870828693)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c3+c1-c5 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(tmp23>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 6)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(tmp23>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(7) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -44909,18 +44909,18 @@ func Xjpeg_idct_6x12(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp11 = z3 + z1*libc.Int32FromInt32(6270)  /* c3-c9 */
 		tmp14 = z3 - z2*libc.Int32FromInt32(15137) /* c3+c9 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(0))*4)) = (tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(11))*4)) = (tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(1))*4)) = (tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(10))*4)) = (tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(2))*4)) = (tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(9))*4)) = (tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(3))*4)) = (tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(8))*4)) = (tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(4))*4)) = (tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(7))*4)) = (tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(5))*4)) = (tmp25 + tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(6))*4)) = (tmp25 - tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(0))*4)) = int32((tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(11))*4)) = int32((tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(1))*4)) = int32((tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(10))*4)) = int32((tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(2))*4)) = int32((tmp22 + tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(9))*4)) = int32((tmp22 - tmp12) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(3))*4)) = int32((tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(8))*4)) = int32((tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(4))*4)) = int32((tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(7))*4)) = int32((tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(5))*4)) = int32((tmp25 + tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(6)*libc.Int32FromInt32(6))*4)) = int32((tmp25 - tmp15) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -44941,7 +44941,7 @@ func Xjpeg_idct_6x12(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp10 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp10 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp10 <<= int32(CONST_BITS4)
 		tmp12 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
 		tmp20 = tmp12 * int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c4 */
@@ -44960,12 +44960,12 @@ func Xjpeg_idct_6x12(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp12 = tmp11 + (z3-z2)<<int32(CONST_BITS4)
 		tmp11 = (z1 - z2 - z3) << int32(CONST_BITS4)
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20+tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 5)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp20-tmp10)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21+tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp21-tmp11)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22+tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp22-tmp12)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(6) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -45041,16 +45041,16 @@ func Xjpeg_idct_5x10(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp11 = z1*int32(libc.Float64FromFloat64(1.260073511)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z2 - z4 /* c3 */
 		tmp13 = z1*int32(libc.Float64FromFloat64(0.642039522)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) - z2 + z4 /* c7 */
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(0))*4)) = (tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(9))*4)) = (tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(1))*4)) = (tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(8))*4)) = (tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(0))*4)) = int32((tmp20 + tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(9))*4)) = int32((tmp20 - tmp10) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(1))*4)) = int32((tmp21 + tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(8))*4)) = int32((tmp21 - tmp11) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(2))*4)) = tmp22 + tmp12
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(7))*4)) = tmp22 - tmp12
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(3))*4)) = (tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(6))*4)) = (tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(4))*4)) = (tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(5))*4)) = (tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(3))*4)) = int32((tmp23 + tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(6))*4)) = int32((tmp23 - tmp13) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(4))*4)) = int32((tmp24 + tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(5)*libc.Int32FromInt32(5))*4)) = int32((tmp24 - tmp14) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -45071,7 +45071,7 @@ func Xjpeg_idct_5x10(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp12 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp12 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp12 <<= int32(CONST_BITS4)
 		tmp13 = *(*int32)(unsafe.Pointer(wsptr + 2*4))
 		tmp14 = *(*int32)(unsafe.Pointer(wsptr + 4*4))
@@ -45088,11 +45088,11 @@ func Xjpeg_idct_5x10(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, co
 		tmp13 = z1 + z2*int32(libc.Float64FromFloat64(0.513743148)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))  /* c1-c3 */
 		tmp14 = z1 - z3*int32(libc.Float64FromFloat64(2.176250899)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5))  /* c1+c3 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp11-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(tmp12>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 4)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp13)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11+tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp11-tmp14)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(tmp12>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(5) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -45200,14 +45200,14 @@ func Xjpeg_idct_4x8(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp1 += z1 + z3
 		tmp2 += z1 + z2
 		/* Final output stage: inputs are tmp10..tmp13, tmp0..tmp3 */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(7))*4)) = (tmp10 - tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(1))*4)) = (tmp11 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(6))*4)) = (tmp11 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(2))*4)) = (tmp12 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(5))*4)) = (tmp12 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(3))*4)) = (tmp13 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(4))*4)) = (tmp13 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(7))*4)) = int32((tmp10 - tmp3) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(1))*4)) = int32((tmp11 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(6))*4)) = int32((tmp11 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(2))*4)) = int32((tmp12 + tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(5))*4)) = int32((tmp12 - tmp1) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(3))*4)) = int32((tmp13 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(4)*libc.Int32FromInt32(4))*4)) = int32((tmp13 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		inptr += 2 /* advance pointers to next column */
 		quantptr += 4
 		wsptr += 4
@@ -45229,7 +45229,7 @@ func Xjpeg_idct_4x8(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp2 = *(*int32)(unsafe.Pointer(wsptr + 2*4))
 		tmp10 = (tmp0 + tmp2) << int32(CONST_BITS4)
 		tmp12 = (tmp0 - tmp2) << int32(CONST_BITS4)
@@ -45241,10 +45241,10 @@ func Xjpeg_idct_4x8(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp0 = z1 + z2*libc.Int32FromInt32(6270)   /* c2-c6 */
 		tmp2 = z1 - z3*libc.Int32FromInt32(15137)  /* c2+c6 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 3)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12+tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp12-tmp2)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(4) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -45303,12 +45303,12 @@ func Xjpeg_idct_3x6(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp2 = tmp1 + (z3-z2)<<int32(CONST_BITS4)
 		tmp1 = (z1 - z2 - z3) << int32(PASS1_BITS)
 		/* Final output stage */
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(0))*4)) = (tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(5))*4)) = (tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(0))*4)) = int32((tmp10 + tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(5))*4)) = int32((tmp10 - tmp0) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(1))*4)) = tmp11 + tmp1
 		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(4))*4)) = tmp11 - tmp1
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(2))*4)) = (tmp12 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
-		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(3))*4)) = (tmp12 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(2))*4)) = int32((tmp12 + tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
+		*(*int32)(unsafe.Pointer(wsptr + uintptr(libc.Int32FromInt32(3)*libc.Int32FromInt32(3))*4)) = int32((tmp12 - tmp2) >> (libc.Int32FromInt32(CONST_BITS4) - libc.Int32FromInt32(PASS1_BITS)))
 		goto _1
 	_1:
 		;
@@ -45329,7 +45329,7 @@ func Xjpeg_idct_3x6(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
+		tmp0 = *(*int32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(2)))
 		tmp0 <<= int32(CONST_BITS4)
 		tmp2 = *(*int32)(unsafe.Pointer(wsptr + 2*4))
 		tmp12 = tmp2 * int32(libc.Float64FromFloat64(0.707106781)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c2 */
@@ -45339,9 +45339,9 @@ func Xjpeg_idct_3x6(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		tmp12 = *(*int32)(unsafe.Pointer(wsptr + 1*4))
 		tmp0 = tmp12 * int32(libc.Float64FromFloat64(1.224744871)*float64(libc.Int32FromInt32(1)<<libc.Int32FromInt32(CONST_BITS4))+libc.Float64FromFloat64(0.5)) /* c1 */
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(tmp2>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 2)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32(tmp2>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(PASS1_BITS)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(3) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -45414,12 +45414,12 @@ func Xjpeg_idct_2x4(tls *libc.TLS, cinfo Tj_decompress_ptr, compptr uintptr, coe
 		outptr = *(*TJSAMPROW)(unsafe.Pointer(output_buf + uintptr(ctr)*4)) + uintptr(output_col)
 		/* Even part */
 		/* Add range center and fudge factor for final descale and range-limit. */
-		tmp10 = *(*TINT32)(unsafe.Pointer(wsptr)) + (libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)<<(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(2)))
+		tmp10 = *(*TINT32)(unsafe.Pointer(wsptr)) + (int32(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS))<<(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(2)))
 		/* Odd part */
 		tmp0 = *(*TINT32)(unsafe.Pointer(wsptr + 1*4))
 		/* Final output stage */
-		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
-		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10+tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
+		*(*TJSAMPLE)(unsafe.Pointer(outptr + 1)) = *(*TJSAMPLE)(unsafe.Pointer(range_limit + uintptr(int32((tmp10-tmp0)>>(libc.Int32FromInt32(CONST_BITS4)+libc.Int32FromInt32(3)))&(libc.Int32FromInt32(CENTERJSAMPLE)<<libc.Int32FromInt32(RANGE_BITS)*libc.Int32FromInt32(2)-libc.Int32FromInt32(1)))))
 		wsptr += uintptr(2) * 4 /* advance pointer to next row */
 		goto _2
 	_2:
@@ -45941,7 +45941,7 @@ func _alloc_sarray(tls *libc.TLS, cinfo Tj_common_ptr, pool_id int32, samplesper
 	_, _, _, _, _, _, _, _, _ = currow, i, ltemp, mem, result, rowsperchunk, workspace, v1, v3
 	mem = (*Tjpeg_common_struct)(unsafe.Pointer(cinfo)).Fmem
 	/* Calculate max # of rows allowed in one allocation chunk */
-	ltemp = libc.Int32FromUint32((libc.Uint32FromInt32(1000000000) - libc.Uint32FromInt64(16)) / (libc.Uint32FromInt32(libc.Int32FromUint32(samplesperrow)) * libc.Uint32FromInt64(1)))
+	ltemp = libc.Int32FromUint32((libc.Uint32FromInt32(1000000000) - uint32(libc.Uint32FromInt64(16))) / (libc.Uint32FromInt32(libc.Int32FromUint32(samplesperrow)) * uint32(libc.Uint32FromInt64(1))))
 	if ltemp <= 0 {
 		(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_common_struct)(unsafe.Pointer(cinfo)).Ferr)).Fmsg_code = int32(JERR_WIDTH_OVERFLOW)
 		(*(*func(*libc.TLS, Tj_common_ptr))(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_common_struct)(unsafe.Pointer(cinfo)).Ferr)).Ferror_exit})))(tls, cinfo)
@@ -45997,7 +45997,7 @@ func _alloc_barray(tls *libc.TLS, cinfo Tj_common_ptr, pool_id int32, blocksperr
 	_, _, _, _, _, _, _, _, _ = currow, i, ltemp, mem, result, rowsperchunk, workspace, v1, v3
 	mem = (*Tjpeg_common_struct)(unsafe.Pointer(cinfo)).Fmem
 	/* Calculate max # of rows allowed in one allocation chunk */
-	ltemp = libc.Int32FromUint32((libc.Uint32FromInt32(1000000000) - libc.Uint32FromInt64(16)) / (libc.Uint32FromInt32(libc.Int32FromUint32(blocksperrow)) * libc.Uint32FromInt64(128)))
+	ltemp = libc.Int32FromUint32((libc.Uint32FromInt32(1000000000) - uint32(libc.Uint32FromInt64(16))) / (libc.Uint32FromInt32(libc.Int32FromUint32(blocksperrow)) * uint32(libc.Uint32FromInt64(128))))
 	if ltemp <= 0 {
 		(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_common_struct)(unsafe.Pointer(cinfo)).Ferr)).Fmsg_code = int32(JERR_WIDTH_OVERFLOW)
 		(*(*func(*libc.TLS, Tj_common_ptr))(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_common_struct)(unsafe.Pointer(cinfo)).Ferr)).Ferror_exit})))(tls, cinfo)
@@ -46143,7 +46143,7 @@ func _realize_virt_arrays(tls *libc.TLS, cinfo Tj_common_ptr) {
 			break
 		}
 		if (*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Fmem_buffer == libc.UintptrFromInt32(0) { /* if not realized yet */
-			bytesperrow = libc.Int32FromUint32(libc.Uint32FromInt32(libc.Int32FromUint32((*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Fsamplesperrow)) * libc.Uint32FromInt64(1))
+			bytesperrow = libc.Int32FromUint32(libc.Uint32FromInt32(libc.Int32FromUint32((*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Fsamplesperrow)) * uint32(libc.Uint32FromInt64(1)))
 			space_per_minheight += libc.Int32FromUint32((*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Fmaxaccess) * bytesperrow
 			maximum_space += libc.Int32FromUint32((*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Frows_in_array) * bytesperrow
 		}
@@ -46158,7 +46158,7 @@ func _realize_virt_arrays(tls *libc.TLS, cinfo Tj_common_ptr) {
 			break
 		}
 		if (*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Fmem_buffer == libc.UintptrFromInt32(0) { /* if not realized yet */
-			bytesperrow = libc.Int32FromUint32(libc.Uint32FromInt32(libc.Int32FromUint32((*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Fblocksperrow)) * libc.Uint32FromInt64(128))
+			bytesperrow = libc.Int32FromUint32(libc.Uint32FromInt32(libc.Int32FromUint32((*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Fblocksperrow)) * uint32(libc.Uint32FromInt64(128)))
 			space_per_minheight += libc.Int32FromUint32((*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Fmaxaccess) * bytesperrow
 			maximum_space += libc.Int32FromUint32((*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Frows_in_array) * bytesperrow
 		}
@@ -46200,7 +46200,7 @@ func _realize_virt_arrays(tls *libc.TLS, cinfo Tj_common_ptr) {
 				(*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Frows_in_mem = (*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Frows_in_array
 			} else {
 				/* It doesn't fit in memory, create backing store. */
-				(*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Frows_in_mem = libc.Uint32FromInt32(max_minheights) * (*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Fmaxaccess
+				(*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Frows_in_mem = uint32(libc.Uint32FromInt32(max_minheights) * (*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Fmaxaccess)
 				Xjpeg_open_backing_store(tls, cinfo, sptr+48, libc.Int32FromUint32((*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Frows_in_array)*libc.Int32FromUint32((*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Fsamplesperrow)*libc.Int32FromUint32(libc.Uint32FromInt64(1)))
 				(*Tjvirt_sarray_control)(unsafe.Pointer(sptr)).Fb_s_open = int32(TRUE1)
 			}
@@ -46227,7 +46227,7 @@ func _realize_virt_arrays(tls *libc.TLS, cinfo Tj_common_ptr) {
 				(*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Frows_in_mem = (*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Frows_in_array
 			} else {
 				/* It doesn't fit in memory, create backing store. */
-				(*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Frows_in_mem = libc.Uint32FromInt32(max_minheights) * (*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Fmaxaccess
+				(*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Frows_in_mem = uint32(libc.Uint32FromInt32(max_minheights) * (*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Fmaxaccess)
 				Xjpeg_open_backing_store(tls, cinfo, bptr+48, libc.Int32FromUint32((*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Frows_in_array)*libc.Int32FromUint32((*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Fblocksperrow)*libc.Int32FromUint32(libc.Uint32FromInt64(128)))
 				(*Tjvirt_barray_control)(unsafe.Pointer(bptr)).Fb_s_open = int32(TRUE1)
 			}
@@ -46248,7 +46248,7 @@ func _do_sarray_io(tls *libc.TLS, cinfo Tj_common_ptr, ptr Tjvirt_sarray_ptr, wr
 	/* Do backing store read or write of a virtual sample array */
 	var byte_count, bytesperrow, file_offset, i, rows, thisrow, v2, v3, v4 int32
 	_, _, _, _, _, _, _, _, _ = byte_count, bytesperrow, file_offset, i, rows, thisrow, v2, v3, v4
-	bytesperrow = libc.Int32FromUint32(libc.Uint32FromInt32(libc.Int32FromUint32((*Tjvirt_sarray_control)(unsafe.Pointer(ptr)).Fsamplesperrow)) * libc.Uint32FromInt64(1))
+	bytesperrow = libc.Int32FromUint32(libc.Uint32FromInt32(libc.Int32FromUint32((*Tjvirt_sarray_control)(unsafe.Pointer(ptr)).Fsamplesperrow)) * uint32(libc.Uint32FromInt64(1)))
 	file_offset = libc.Int32FromUint32((*Tjvirt_sarray_control)(unsafe.Pointer(ptr)).Fcur_start_row) * bytesperrow
 	/* Loop to read or write each allocation chunk in mem_buffer */
 	i = 0
@@ -46299,7 +46299,7 @@ func _do_barray_io(tls *libc.TLS, cinfo Tj_common_ptr, ptr Tjvirt_barray_ptr, wr
 	/* Do backing store read or write of a virtual coefficient-block array */
 	var byte_count, bytesperrow, file_offset, i, rows, thisrow, v2, v3, v4 int32
 	_, _, _, _, _, _, _, _, _ = byte_count, bytesperrow, file_offset, i, rows, thisrow, v2, v3, v4
-	bytesperrow = libc.Int32FromUint32(libc.Uint32FromInt32(libc.Int32FromUint32((*Tjvirt_barray_control)(unsafe.Pointer(ptr)).Fblocksperrow)) * libc.Uint32FromInt64(128))
+	bytesperrow = libc.Int32FromUint32(libc.Uint32FromInt32(libc.Int32FromUint32((*Tjvirt_barray_control)(unsafe.Pointer(ptr)).Fblocksperrow)) * uint32(libc.Uint32FromInt64(128)))
 	file_offset = libc.Int32FromUint32((*Tjvirt_barray_control)(unsafe.Pointer(ptr)).Fcur_start_row) * bytesperrow
 	/* Loop to read or write each allocation chunk in mem_buffer */
 	i = 0
@@ -46652,7 +46652,7 @@ func Xjinit_memory_mgr(tls *libc.TLS, cinfo Tj_common_ptr) {
 	 * But a "constant too large" warning means you need to fix MAX_ALLOC_CHUNK.
 	 */
 	test_mac = libc.Uint32FromInt32(1000000000)
-	if libc.Int32FromUint32(test_mac) != int32(1000000000) || libc.Bool(libc.Uint32FromInt32(1000000000)%libc.Uint32FromInt64(8) != uint32(0)) {
+	if libc.Int32FromUint32(test_mac) != int32(1000000000) || libc.Bool(libc.Uint32FromInt32(1000000000)%uint32(libc.Uint32FromInt64(8)) != uint32(0)) {
 		(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_common_struct)(unsafe.Pointer(cinfo)).Ferr)).Fmsg_code = int32(JERR_BAD_ALLOC_CHUNK)
 		(*(*func(*libc.TLS, Tj_common_ptr))(unsafe.Pointer(&struct{ uintptr }{(*Tjpeg_error_mgr)(unsafe.Pointer((*Tjpeg_common_struct)(unsafe.Pointer(cinfo)).Ferr)).Ferror_exit})))(tls, cinfo)
 	}
@@ -47369,14 +47369,14 @@ func _output_value(tls *libc.TLS, cinfo Tj_decompress_ptr, ci int32, j int32, ma
 	 * (Forcing the upper and lower values to the limits ensures that
 	 * dithering can't produce a color outside the selected gamut.)
 	 */
-	return (j*libc.Int32FromInt32(MAXJSAMPLE) + maxj/libc.Int32FromInt32(2)) / maxj
+	return int32((j*libc.Int32FromInt32(MAXJSAMPLE) + int32(maxj/libc.Int32FromInt32(2))) / maxj)
 }
 
 func _largest_input_value(tls *libc.TLS, cinfo Tj_decompress_ptr, ci int32, j int32, maxj int32) (r int32) {
 	/* Return largest input value that should map to j'th output value */
 	/* Must have largest(j=0) >= 0, and largest(j=maxj) >= MAXJSAMPLE */
 	/* Breakpoints are halfway between values returned by output_value */
-	return ((libc.Int32FromInt32(2)*j+libc.Int32FromInt32(1))*libc.Int32FromInt32(MAXJSAMPLE) + maxj) / (libc.Int32FromInt32(2) * maxj)
+	return int32((int32(libc.Int32FromInt32(2)*j+libc.Int32FromInt32(1))*libc.Int32FromInt32(MAXJSAMPLE) + maxj) / int32(libc.Int32FromInt32(2)*maxj))
 }
 
 /*
@@ -47563,7 +47563,7 @@ func _make_odither_array(tls *libc.TLS, cinfo Tj_decompress_ptr, ncolors int32) 
 	 * (f=0..N-1) should be (N-1-2*f)/(2*N) * MAXJSAMPLE/(ncolors-1).
 	 * On 16-bit-int machine, be careful to avoid overflow.
 	 */
-	den = libc.Int32FromInt32(2) * (libc.Int32FromInt32(ODITHER_SIZE) * libc.Int32FromInt32(ODITHER_SIZE)) * (ncolors - libc.Int32FromInt32(1))
+	den = int32(libc.Int32FromInt32(2)*(libc.Int32FromInt32(ODITHER_SIZE)*libc.Int32FromInt32(ODITHER_SIZE))) * int32(ncolors-libc.Int32FromInt32(1))
 	j = 0
 	for {
 		if !(j < int32(ODITHER_SIZE)) {
@@ -47574,7 +47574,7 @@ func _make_odither_array(tls *libc.TLS, cinfo Tj_decompress_ptr, ncolors int32) 
 			if !(k < int32(ODITHER_SIZE)) {
 				break
 			}
-			num = (libc.Int32FromInt32(ODITHER_SIZE)*libc.Int32FromInt32(ODITHER_SIZE) - libc.Int32FromInt32(1) - libc.Int32FromInt32(2)*libc.Int32FromUint8(*(*TUINT8)(unsafe.Pointer(uintptr(unsafe.Pointer(&_base_dither_matrix)) + uintptr(j)*16 + uintptr(k))))) * int32(MAXJSAMPLE)
+			num = int32(libc.Int32FromInt32(ODITHER_SIZE)*libc.Int32FromInt32(ODITHER_SIZE)-libc.Int32FromInt32(1)-libc.Int32FromInt32(2)*libc.Int32FromUint8(*(*TUINT8)(unsafe.Pointer(uintptr(unsafe.Pointer(&_base_dither_matrix)) + uintptr(j)*16 + uintptr(k))))) * int32(MAXJSAMPLE)
 			/* Ensure round towards zero despite C's lack of consistency
 			 * about rounding negative values in integer division...
 			 */
@@ -48683,9 +48683,9 @@ have_c2max:
 	 * we have to shift back to JSAMPLE units to get consistent distances;
 	 * after which, we scale according to the selected distance scale factors.
 	 */
-	dist0 = (c0max - c0min) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C0_BITS)) * int32(R_SCALE)
-	dist1 = (c1max - c1min) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C1_BITS)) * int32(G_SCALE)
-	dist2 = (c2max - c2min) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C2_BITS)) * int32(B_SCALE)
+	dist0 = int32((c0max - c0min) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C0_BITS)) * int32(R_SCALE))
+	dist1 = int32((c1max - c1min) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C1_BITS)) * int32(G_SCALE))
+	dist2 = int32((c2max - c2min) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C2_BITS)) * int32(B_SCALE))
 	(*Tbox)(unsafe.Pointer(boxp)).Fvolume = dist0*dist0 + dist1*dist1 + dist2*dist2
 	/* Now scan remaining volume of box and compute population */
 	ccount = 0
@@ -48843,9 +48843,9 @@ func _compute_color(tls *libc.TLS, cinfo Tj_decompress_ptr, boxp Tboxptr, icolor
 				count = v4
 				if v4 != 0 {
 					total += count
-					c0total += (c0<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C0_BITS)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C0_BITS))>>libc.Int32FromInt32(1)) * count
-					c1total += (c1<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C1_BITS)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C1_BITS))>>libc.Int32FromInt32(1)) * count
-					c2total += (c2<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C2_BITS)) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C2_BITS))>>libc.Int32FromInt32(1)) * count
+					c0total += int32(c0<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C0_BITS))+libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C0_BITS))>>libc.Int32FromInt32(1)) * count
+					c1total += int32(c1<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C1_BITS))+libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C1_BITS))>>libc.Int32FromInt32(1)) * count
+					c2total += int32(c2<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C2_BITS))+libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C2_BITS))>>libc.Int32FromInt32(1)) * count
 				}
 				goto _3
 			_3:
@@ -49150,16 +49150,16 @@ func _find_best_colors(tls *libc.TLS, cinfo Tj_decompress_ptr, minc0 int32, minc
 		}
 		icolor = libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(colorlist + uintptr(i))))
 		/* Compute (square of) distance from minc0/c1/c2 to this color */
-		inc0 = (minc0 - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(*(*TJSAMPROW)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fcolormap)) + uintptr(icolor))))) * int32(R_SCALE)
+		inc0 = int32((minc0 - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(*(*TJSAMPROW)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fcolormap)) + uintptr(icolor))))) * int32(R_SCALE))
 		dist0 = inc0 * inc0
-		inc1 = (minc1 - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(*(*TJSAMPROW)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fcolormap + 1*4)) + uintptr(icolor))))) * int32(G_SCALE)
+		inc1 = int32((minc1 - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(*(*TJSAMPROW)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fcolormap + 1*4)) + uintptr(icolor))))) * int32(G_SCALE))
 		dist0 += inc1 * inc1
-		inc2 = (minc2 - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(*(*TJSAMPROW)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fcolormap + 2*4)) + uintptr(icolor))))) * int32(B_SCALE)
+		inc2 = int32((minc2 - libc.Int32FromUint8(*(*TJSAMPLE)(unsafe.Pointer(*(*TJSAMPROW)(unsafe.Pointer((*Tjpeg_decompress_struct)(unsafe.Pointer(cinfo)).Fcolormap + 2*4)) + uintptr(icolor))))) * int32(B_SCALE))
 		dist0 += inc2 * inc2
 		/* Form the initial difference increments */
-		inc0 = inc0*(libc.Int32FromInt32(2)*(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C0_BITS))*libc.Int32FromInt32(R_SCALE))) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C0_BITS))*libc.Int32FromInt32(R_SCALE)*(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C0_BITS))*libc.Int32FromInt32(R_SCALE))
-		inc1 = inc1*(libc.Int32FromInt32(2)*(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C1_BITS))*libc.Int32FromInt32(G_SCALE))) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C1_BITS))*libc.Int32FromInt32(G_SCALE)*(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C1_BITS))*libc.Int32FromInt32(G_SCALE))
-		inc2 = inc2*(libc.Int32FromInt32(2)*(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C2_BITS))*libc.Int32FromInt32(B_SCALE))) + libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C2_BITS))*libc.Int32FromInt32(B_SCALE)*(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C2_BITS))*libc.Int32FromInt32(B_SCALE))
+		inc0 = inc0*int32(libc.Int32FromInt32(2)*(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C0_BITS))*libc.Int32FromInt32(R_SCALE))) + int32(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C0_BITS))*libc.Int32FromInt32(R_SCALE)*(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C0_BITS))*libc.Int32FromInt32(R_SCALE)))
+		inc1 = inc1*int32(libc.Int32FromInt32(2)*(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C1_BITS))*libc.Int32FromInt32(G_SCALE))) + int32(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C1_BITS))*libc.Int32FromInt32(G_SCALE)*(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C1_BITS))*libc.Int32FromInt32(G_SCALE)))
+		inc2 = inc2*int32(libc.Int32FromInt32(2)*(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C2_BITS))*libc.Int32FromInt32(B_SCALE))) + int32(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C2_BITS))*libc.Int32FromInt32(B_SCALE)*(libc.Int32FromInt32(1)<<(libc.Int32FromInt32(BITS_IN_JSAMPLE)-libc.Int32FromInt32(HIST_C2_BITS))*libc.Int32FromInt32(B_SCALE)))
 		/* Now loop over all cells in box, updating distance per Thomas method */
 		bptr = bp
 		cptr = bestcolor
@@ -49188,7 +49188,7 @@ func _find_best_colors(tls *libc.TLS, cinfo Tj_decompress_ptr, minc0 int32, minc
 						*(*TJSAMPLE)(unsafe.Pointer(cptr)) = libc.Uint8FromInt32(icolor)
 					}
 					dist2 += xx2
-					xx2 += libc.Int32FromInt32(2) * (libc.Int32FromInt32(1) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C2_BITS)) * libc.Int32FromInt32(B_SCALE)) * (libc.Int32FromInt32(1) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C2_BITS)) * libc.Int32FromInt32(B_SCALE))
+					xx2 += int32(libc.Int32FromInt32(2) * (libc.Int32FromInt32(1) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C2_BITS)) * libc.Int32FromInt32(B_SCALE)) * (libc.Int32FromInt32(1) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C2_BITS)) * libc.Int32FromInt32(B_SCALE)))
 					bptr += 4
 					cptr++
 					goto _6
@@ -49197,14 +49197,14 @@ func _find_best_colors(tls *libc.TLS, cinfo Tj_decompress_ptr, minc0 int32, minc
 					ic2--
 				}
 				dist1 += xx1
-				xx1 += libc.Int32FromInt32(2) * (libc.Int32FromInt32(1) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C1_BITS)) * libc.Int32FromInt32(G_SCALE)) * (libc.Int32FromInt32(1) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C1_BITS)) * libc.Int32FromInt32(G_SCALE))
+				xx1 += int32(libc.Int32FromInt32(2) * (libc.Int32FromInt32(1) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C1_BITS)) * libc.Int32FromInt32(G_SCALE)) * (libc.Int32FromInt32(1) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C1_BITS)) * libc.Int32FromInt32(G_SCALE)))
 				goto _5
 			_5:
 				;
 				ic1--
 			}
 			dist0 += xx0
-			xx0 += libc.Int32FromInt32(2) * (libc.Int32FromInt32(1) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C0_BITS)) * libc.Int32FromInt32(R_SCALE)) * (libc.Int32FromInt32(1) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C0_BITS)) * libc.Int32FromInt32(R_SCALE))
+			xx0 += int32(libc.Int32FromInt32(2) * (libc.Int32FromInt32(1) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C0_BITS)) * libc.Int32FromInt32(R_SCALE)) * (libc.Int32FromInt32(1) << (libc.Int32FromInt32(BITS_IN_JSAMPLE) - libc.Int32FromInt32(HIST_C0_BITS)) * libc.Int32FromInt32(R_SCALE)))
 			goto _4
 		_4:
 			;
@@ -76067,8 +76067,8 @@ func _png_do_write_intrapixel(tls *libc.TLS, row_info Tpng_row_infop, row Tpng_b
 					s0 = libc.Uint32FromInt32(libc.Int32FromUint8(*(*Tpng_byte)(unsafe.Pointer(rp1)))<<libc.Int32FromInt32(8)) | uint32(*(*Tpng_byte)(unsafe.Pointer(rp1 + libc.UintptrFromInt32(1))))
 					s1 = libc.Uint32FromInt32(libc.Int32FromUint8(*(*Tpng_byte)(unsafe.Pointer(rp1 + libc.UintptrFromInt32(2))))<<libc.Int32FromInt32(8)) | uint32(*(*Tpng_byte)(unsafe.Pointer(rp1 + libc.UintptrFromInt32(3))))
 					s2 = libc.Uint32FromInt32(libc.Int32FromUint8(*(*Tpng_byte)(unsafe.Pointer(rp1 + libc.UintptrFromInt32(4))))<<libc.Int32FromInt32(8)) | uint32(*(*Tpng_byte)(unsafe.Pointer(rp1 + libc.UintptrFromInt32(5))))
-					red = (s0 - s1) & libc.Uint32FromInt32(0xffff)
-					blue = (s2 - s1) & libc.Uint32FromInt32(0xffff)
+					red = uint32((s0 - s1) & libc.Uint32FromInt32(0xffff))
+					blue = uint32((s2 - s1) & libc.Uint32FromInt32(0xffff))
 					*(*Tpng_byte)(unsafe.Pointer(rp1)) = uint8(red >> libc.Int32FromInt32(8))
 					*(*Tpng_byte)(unsafe.Pointer(rp1 + libc.UintptrFromInt32(1))) = uint8(red)
 					*(*Tpng_byte)(unsafe.Pointer(rp1 + libc.UintptrFromInt32(4))) = uint8(blue >> libc.Int32FromInt32(8))
@@ -100459,10 +100459,10 @@ func _DoubleToSrational(tls *libc.TLS, value float64, num uintptr, denom uintptr
 	dblDiff = libc.Xfabs(tls, value-float64(*(*Tuint64_t)(unsafe.Pointer(bp)))/float64(*(*Tuint64_t)(unsafe.Pointer(bp + 8))))
 	dblDiff2 = libc.Xfabs(tls, value-float64(*(*Tuint64_t)(unsafe.Pointer(bp + 16)))/float64(*(*Tuint64_t)(unsafe.Pointer(bp + 24))))
 	if dblDiff < dblDiff2 {
-		*(*Tint32_t)(unsafe.Pointer(num)) = neg * libc.Int32FromUint64(*(*Tuint64_t)(unsafe.Pointer(bp)))
+		*(*Tint32_t)(unsafe.Pointer(num)) = int32(neg * libc.Int32FromUint64(*(*Tuint64_t)(unsafe.Pointer(bp))))
 		*(*Tint32_t)(unsafe.Pointer(denom)) = libc.Int32FromUint64(*(*Tuint64_t)(unsafe.Pointer(bp + 8)))
 	} else {
-		*(*Tint32_t)(unsafe.Pointer(num)) = neg * libc.Int32FromUint64(*(*Tuint64_t)(unsafe.Pointer(bp + 16)))
+		*(*Tint32_t)(unsafe.Pointer(num)) = int32(neg * libc.Int32FromUint64(*(*Tuint64_t)(unsafe.Pointer(bp + 16))))
 		*(*Tint32_t)(unsafe.Pointer(denom)) = libc.Int32FromUint64(*(*Tuint64_t)(unsafe.Pointer(bp + 24)))
 	}
 }
@@ -112660,7 +112660,7 @@ func _makebwmap(tls *libc.TLS, img uintptr) (r int32) {
 func _setupMap(tls *libc.TLS, img uintptr) (r int32) {
 	var range1, x Tint32_t
 	_, _ = range1, x
-	range1 = libc.Int32FromInt32(1)<<(*TTIFFRGBAImage)(unsafe.Pointer(img)).Fbitspersample - libc.Int32FromInt32(1)
+	range1 = int32(libc.Int32FromInt32(1)<<(*TTIFFRGBAImage)(unsafe.Pointer(img)).Fbitspersample - libc.Int32FromInt32(1))
 	/* treat 16 bit the same as eight bit */
 	if libc.Int32FromUint16((*TTIFFRGBAImage)(unsafe.Pointer(img)).Fbitspersample) == int32(16) {
 		range1 = libc.Int32FromInt32(255)
@@ -116999,9 +116999,9 @@ begin:
 			libc.Xmemcpy(tls, bp1, bp, uint32(4))
 			*(*TWordType)(unsafe.Pointer(bp1)) = libc.X__builtin_bswap32(tls, *(*TWordType)(unsafe.Pointer(bp1)))
 			bp += uintptr(SIZEOF_SIZE_T)
-			nextbits += libc.Int32FromInt32(8) * libc.Int32FromInt32(SIZEOF_SIZE_T)
+			nextbits += int32(libc.Int32FromInt32(8) * libc.Int32FromInt32(SIZEOF_SIZE_T))
 			dec_bitsleft -= libc.Uint64FromInt32(libc.Int32FromInt32(8) * libc.Int32FromInt32(SIZEOF_SIZE_T))
-			code = (codetmp | *(*TWordType)(unsafe.Pointer(bp1))>>nextbits) & libc.Uint32FromInt32(nbitsmask)
+			code = uint32(uint32(codetmp|*(*TWordType)(unsafe.Pointer(bp1))>>nextbits) & libc.Uint32FromInt32(nbitsmask))
 			goto _9
 		} else {
 			if dec_bitsleft < uint64(8) {
@@ -117024,7 +117024,7 @@ begin:
 			}
 		}
 	}
-	code = *(*TWordType)(unsafe.Pointer(bp1)) >> nextbits & libc.Uint32FromInt32(nbitsmask)
+	code = uint32(uint32(*(*TWordType)(unsafe.Pointer(bp1))>>nextbits) & libc.Uint32FromInt32(nbitsmask))
 	goto _10
 _10:
 	;
@@ -117214,9 +117214,9 @@ code_clear:
 				libc.Xmemcpy(tls, bp1, bp, uint32(4))
 				*(*TWordType)(unsafe.Pointer(bp1)) = libc.X__builtin_bswap32(tls, *(*TWordType)(unsafe.Pointer(bp1)))
 				bp += uintptr(SIZEOF_SIZE_T)
-				nextbits += libc.Int32FromInt32(8) * libc.Int32FromInt32(SIZEOF_SIZE_T)
+				nextbits += int32(libc.Int32FromInt32(8) * libc.Int32FromInt32(SIZEOF_SIZE_T))
 				dec_bitsleft -= libc.Uint64FromInt32(libc.Int32FromInt32(8) * libc.Int32FromInt32(SIZEOF_SIZE_T))
-				code = (codetmp1 | *(*TWordType)(unsafe.Pointer(bp1))>>nextbits) & libc.Uint32FromInt32(nbitsmask)
+				code = uint32(uint32(codetmp1|*(*TWordType)(unsafe.Pointer(bp1))>>nextbits) & libc.Uint32FromInt32(nbitsmask))
 				goto _23
 			} else {
 				if dec_bitsleft < uint64(8) {
@@ -117239,7 +117239,7 @@ code_clear:
 				}
 			}
 		}
-		code = *(*TWordType)(unsafe.Pointer(bp1)) >> nextbits & libc.Uint32FromInt32(nbitsmask)
+		code = uint32(uint32(*(*TWordType)(unsafe.Pointer(bp1))>>nextbits) & libc.Uint32FromInt32(nbitsmask))
 		goto _24
 	_24:
 		;
@@ -117432,12 +117432,12 @@ func _LZWDecodeCompat(tls *libc.TLS, tif uintptr, op0 uintptr, occ0 Ttmsize_t, s
 		} else {
 			v9 = bp
 			bp++
-			nextdata = nextdata | uint32(*(*Tuint8_t)(unsafe.Pointer(v9)))<<nextbits
+			nextdata = TWordType(nextdata | uint32(*(*Tuint8_t)(unsafe.Pointer(v9)))<<nextbits)
 			nextbits += int32(8)
 			if nextbits < nbits {
 				v10 = bp
 				bp++
-				nextdata = nextdata | uint32(*(*Tuint8_t)(unsafe.Pointer(v10)))<<nextbits
+				nextdata = TWordType(nextdata | uint32(*(*Tuint8_t)(unsafe.Pointer(v10)))<<nextbits)
 				nextbits += int32(8)
 			}
 			code = libc.Int32FromUint16(uint16(nextdata & libc.Uint32FromInt32(nbitsmask)))
@@ -117461,12 +117461,12 @@ func _LZWDecodeCompat(tls *libc.TLS, tif uintptr, op0 uintptr, occ0 Ttmsize_t, s
 				} else {
 					v11 = bp
 					bp++
-					nextdata = nextdata | uint32(*(*Tuint8_t)(unsafe.Pointer(v11)))<<nextbits
+					nextdata = TWordType(nextdata | uint32(*(*Tuint8_t)(unsafe.Pointer(v11)))<<nextbits)
 					nextbits += int32(8)
 					if nextbits < nbits {
 						v12 = bp
 						bp++
-						nextdata = nextdata | uint32(*(*Tuint8_t)(unsafe.Pointer(v12)))<<nextbits
+						nextdata = TWordType(nextdata | uint32(*(*Tuint8_t)(unsafe.Pointer(v12)))<<nextbits)
 						nextbits += int32(8)
 					}
 					code = libc.Int32FromUint16(uint16(nextdata & libc.Uint32FromInt32(nbitsmask)))
@@ -117744,7 +117744,7 @@ func _LZWEncode(tls *libc.TLS, tif uintptr, bp uintptr, cc Ttmsize_t, s Tuint16_
 				 */
 				h = h - disp
 				if h < 0 {
-					h = h + libc.Int32FromInt32(9001)
+					h = int32(h + libc.Int32FromInt32(9001))
 				}
 				hp = (*TLZWCodecState)(unsafe.Pointer(sp)).Fenc_hashtab + uintptr(h)*8
 				if (*Thash_t)(unsafe.Pointer(hp)).Fhash == fcode {
@@ -117808,7 +117808,7 @@ func _LZWEncode(tls *libc.TLS, tif uintptr, bp uintptr, cc Ttmsize_t, s Tuint16_
 			}
 			outcount += nbits
 			nbits = int32(BITS_MIN)
-			maxcode = libc.Int32FromInt32(1)<<libc.Int32FromInt32(BITS_MIN) - libc.Int32FromInt32(1)
+			maxcode = int32(libc.Int32FromInt32(1)<<libc.Int32FromInt32(BITS_MIN) - libc.Int32FromInt32(1))
 		} else {
 			/*
 			 * If the next entry is going to be too big for
@@ -117816,7 +117816,7 @@ func _LZWEncode(tls *libc.TLS, tif uintptr, bp uintptr, cc Ttmsize_t, s Tuint16_
 			 */
 			if free_ent > maxcode {
 				nbits++
-				maxcode = libc.Int32FromInt32(1)<<nbits - libc.Int32FromInt32(1)
+				maxcode = int32(libc.Int32FromInt32(1)<<nbits - libc.Int32FromInt32(1))
 			} else {
 				if incount >= checkpoint {
 					/*
@@ -117857,7 +117857,7 @@ func _LZWEncode(tls *libc.TLS, tif uintptr, bp uintptr, cc Ttmsize_t, s Tuint16_
 						}
 						outcount += nbits
 						nbits = int32(BITS_MIN)
-						maxcode = libc.Int32FromInt32(1)<<libc.Int32FromInt32(BITS_MIN) - libc.Int32FromInt32(1)
+						maxcode = int32(libc.Int32FromInt32(1)<<libc.Int32FromInt32(BITS_MIN) - libc.Int32FromInt32(1))
 					} else {
 						(*TLZWCodecState)(unsafe.Pointer(sp)).Fenc_ratio = rat
 					}
@@ -119459,11 +119459,11 @@ func _PackBitsDecode(tls *libc.TLS, tif uintptr, op uintptr, occ Ttmsize_t, s Tu
 			}
 		} else {
 			/* copy next n+1 bytes literally */
-			if occ < n+libc.Int32FromInt32(1) {
+			if occ < int32(n+libc.Int32FromInt32(1)) {
 				XTIFFWarningExtR(tls, tif, uintptr(unsafe.Pointer(&_module72)), __ccgo_ts+42201, libc.VaList(bp1+8, n-occ+int32(1)))
 				n = occ - int32(1)
 			}
-			if cc < n+libc.Int32FromInt32(1) {
+			if cc < int32(n+libc.Int32FromInt32(1)) {
 				XTIFFWarningExtR(tls, tif, uintptr(unsafe.Pointer(&_module72)), __ccgo_ts+42245, 0)
 				break
 			}
@@ -124333,15 +124333,15 @@ func XTIFFCheckTile(tls *libc.TLS, tif uintptr, x Tuint32_t, y Tuint32_t, z Tuin
 	_ = td
 	td = tif + 56
 	if x >= (*TTIFFDirectory)(unsafe.Pointer(td)).Ftd_imagewidth {
-		XTIFFErrorExtR(tls, tif, (*TTIFF)(unsafe.Pointer(tif)).Ftif_name, __ccgo_ts+46891, libc.VaList(bp+8, x, (*TTIFFDirectory)(unsafe.Pointer(td)).Ftd_imagewidth-libc.Uint32FromInt32(1)))
+		XTIFFErrorExtR(tls, tif, (*TTIFF)(unsafe.Pointer(tif)).Ftif_name, __ccgo_ts+46891, libc.VaList(bp+8, x, uint32((*TTIFFDirectory)(unsafe.Pointer(td)).Ftd_imagewidth-libc.Uint32FromInt32(1))))
 		return 0
 	}
 	if y >= (*TTIFFDirectory)(unsafe.Pointer(td)).Ftd_imagelength {
-		XTIFFErrorExtR(tls, tif, (*TTIFF)(unsafe.Pointer(tif)).Ftif_name, __ccgo_ts+46922, libc.VaList(bp+8, y, (*TTIFFDirectory)(unsafe.Pointer(td)).Ftd_imagelength-libc.Uint32FromInt32(1)))
+		XTIFFErrorExtR(tls, tif, (*TTIFF)(unsafe.Pointer(tif)).Ftif_name, __ccgo_ts+46922, libc.VaList(bp+8, y, uint32((*TTIFFDirectory)(unsafe.Pointer(td)).Ftd_imagelength-libc.Uint32FromInt32(1))))
 		return 0
 	}
 	if z >= (*TTIFFDirectory)(unsafe.Pointer(td)).Ftd_imagedepth {
-		XTIFFErrorExtR(tls, tif, (*TTIFF)(unsafe.Pointer(tif)).Ftif_name, __ccgo_ts+46953, libc.VaList(bp+8, z, (*TTIFFDirectory)(unsafe.Pointer(td)).Ftd_imagedepth-libc.Uint32FromInt32(1)))
+		XTIFFErrorExtR(tls, tif, (*TTIFF)(unsafe.Pointer(tif)).Ftif_name, __ccgo_ts+46953, libc.VaList(bp+8, z, uint32((*TTIFFDirectory)(unsafe.Pointer(td)).Ftd_imagedepth-libc.Uint32FromInt32(1))))
 		return 0
 	}
 	if libc.Int32FromUint16((*TTIFFDirectory)(unsafe.Pointer(td)).Ftd_planarconfig) == int32(PLANARCONFIG_SEPARATE) && libc.Int32FromUint16(s) >= libc.Int32FromUint16((*TTIFFDirectory)(unsafe.Pointer(td)).Ftd_samplesperpixel) {
@@ -135220,9 +135220,9 @@ func _img_seek(tls *libc.TLS, interp uintptr, image uintptr, y uint32, z uint32)
 		case int32(1):
 			return _img_optseek(tls, image, uint32(512))
 		case int32(2):
-			return _img_optseek(tls, image, uint32(512)+y*uint32((*TIMAGE)(unsafe.Pointer(image)).Fxsize)*libc.Uint32FromInt32(libc.Int32FromUint16((*TIMAGE)(unsafe.Pointer(image)).Ftype1)&libc.Int32FromInt32(BPPMASK)))
+			return _img_optseek(tls, image, uint32(512)+uint32(y*uint32((*TIMAGE)(unsafe.Pointer(image)).Fxsize)*libc.Uint32FromInt32(libc.Int32FromUint16((*TIMAGE)(unsafe.Pointer(image)).Ftype1)&libc.Int32FromInt32(BPPMASK))))
 		case int32(3):
-			return _img_optseek(tls, image, uint32(512)+(y*uint32((*TIMAGE)(unsafe.Pointer(image)).Fxsize)+z*uint32((*TIMAGE)(unsafe.Pointer(image)).Fxsize)*uint32((*TIMAGE)(unsafe.Pointer(image)).Fysize))*libc.Uint32FromInt32(libc.Int32FromUint16((*TIMAGE)(unsafe.Pointer(image)).Ftype1)&libc.Int32FromInt32(BPPMASK)))
+			return _img_optseek(tls, image, uint32(512)+uint32((y*uint32((*TIMAGE)(unsafe.Pointer(image)).Fxsize)+z*uint32((*TIMAGE)(unsafe.Pointer(image)).Fxsize)*uint32((*TIMAGE)(unsafe.Pointer(image)).Fysize))*libc.Uint32FromInt32(libc.Int32FromUint16((*TIMAGE)(unsafe.Pointer(image)).Ftype1)&libc.Int32FromInt32(BPPMASK))))
 		default:
 			(*(*func(*libc.TLS, uintptr, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*TTclStubs)(unsafe.Pointer(XtclStubsPtr)).Ftcl_AppendResult})))(tls, interp, libc.VaList(bp+8, __ccgo_ts+52144, libc.UintptrFromInt32(0)))
 			break
@@ -141702,8 +141702,8 @@ func _JPEGInitializeLibJPEG(tls *libc.TLS, tif uintptr, decompress int32) (r int
 				/* with "big" tile, without using libjpeg temporary files. */
 				/* For example a 512x512 tile with 3 bands */
 				/* requires 1.5 MB which is above libjpeg 1MB default */
-				if (*Tjpeg_memory_mgr)(unsafe.Pointer((*TJPEGState)(unsafe.Pointer(sp)).Fcinfo.Fc.Fmem)).Fmax_memory_to_use < libc.Int32FromInt32(10)*libc.Int32FromInt32(1024)*libc.Int32FromInt32(1024) {
-					(*Tjpeg_memory_mgr)(unsafe.Pointer((*TJPEGState)(unsafe.Pointer(sp)).Fcinfo.Fc.Fmem)).Fmax_memory_to_use = libc.Int32FromInt32(10) * libc.Int32FromInt32(1024) * libc.Int32FromInt32(1024)
+				if (*Tjpeg_memory_mgr)(unsafe.Pointer((*TJPEGState)(unsafe.Pointer(sp)).Fcinfo.Fc.Fmem)).Fmax_memory_to_use < int32(libc.Int32FromInt32(10)*libc.Int32FromInt32(1024)*libc.Int32FromInt32(1024)) {
+					(*Tjpeg_memory_mgr)(unsafe.Pointer((*TJPEGState)(unsafe.Pointer(sp)).Fcinfo.Fc.Fmem)).Fmax_memory_to_use = int32(libc.Int32FromInt32(10) * libc.Int32FromInt32(1024) * libc.Int32FromInt32(1024))
 				}
 			}
 		}
@@ -148398,7 +148398,7 @@ func _CommonRead15(tls *libc.TLS, interp uintptr, parseInfo uintptr, fileName ui
 				(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*TTclStubs)(unsafe.Pointer(XtclStubsPtr)).Ftcl_Free})))(tls, data)
 				return int32(TCL_ERROR)
 			}
-			value = libc.Xstrtol(tls, parseInfo+40, bp+72, 0)
+			value = int32(libc.Xstrtol(tls, parseInfo+40, bp+72, 0))
 			if *(*uintptr)(unsafe.Pointer(bp + 72)) == parseInfo+40 {
 				(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*TTclStubs)(unsafe.Pointer(XtclStubsPtr)).Ftcl_Free})))(tls, data)
 				return int32(TCL_ERROR)
@@ -148655,7 +148655,7 @@ func _ReadXBMFileHeader(tls *libc.TLS, interp uintptr, pi uintptr, widthPtr uint
 			if _NextBitmapWord(tls, interp, pi) != TCL_OK {
 				return 0
 			}
-			width = libc.Xstrtol(tls, pi+40, bp, 0)
+			width = int32(libc.Xstrtol(tls, pi+40, bp, 0))
 			if *(*uintptr)(unsafe.Pointer(bp)) == pi+40 || libc.Int32FromUint8(*(*uint8)(unsafe.Pointer(*(*uintptr)(unsafe.Pointer(bp))))) != 0 {
 				return 0
 			}
@@ -148664,7 +148664,7 @@ func _ReadXBMFileHeader(tls *libc.TLS, interp uintptr, pi uintptr, widthPtr uint
 				if _NextBitmapWord(tls, interp, pi) != TCL_OK {
 					return 0
 				}
-				height = libc.Xstrtol(tls, pi+40, bp, 0)
+				height = int32(libc.Xstrtol(tls, pi+40, bp, 0))
 				if *(*uintptr)(unsafe.Pointer(bp)) == pi+40 || libc.Int32FromUint8(*(*uint8)(unsafe.Pointer(*(*uintptr)(unsafe.Pointer(bp))))) != 0 {
 					return 0
 				}
@@ -154848,8 +154848,8 @@ func Xdeflate(tls *libc.TLS, strm Tz_streamp, flush int32) (r int32) {
 		_putShortMSB(tls, s, header)
 		/* Save the adler32 of the preset dictionary: */
 		if (*Tdeflate_state)(unsafe.Pointer(s)).Fstrstart != uint32(0) {
-			_putShortMSB(tls, s, (*Tz_stream)(unsafe.Pointer(strm)).Fadler>>libc.Int32FromInt32(16))
-			_putShortMSB(tls, s, (*Tz_stream)(unsafe.Pointer(strm)).Fadler&libc.Uint32FromInt32(0xffff))
+			_putShortMSB(tls, s, uint32((*Tz_stream)(unsafe.Pointer(strm)).Fadler>>libc.Int32FromInt32(16)))
+			_putShortMSB(tls, s, uint32((*Tz_stream)(unsafe.Pointer(strm)).Fadler&libc.Uint32FromInt32(0xffff)))
 		}
 		(*Tz_stream)(unsafe.Pointer(strm)).Fadler = Xadler32(tls, uint32(0), uintptr(Z_NULL), uint32(0))
 		(*Tdeflate_state)(unsafe.Pointer(s)).Fstatus = int32(BUSY_STATE)
@@ -155005,7 +155005,7 @@ func Xdeflate(tls *libc.TLS, strm Tz_streamp, flush int32) (r int32) {
 	if (*Tdeflate_state)(unsafe.Pointer(s)).Fstatus == int32(EXTRA_STATE) {
 		if (*Tgz_header)(unsafe.Pointer((*Tdeflate_state)(unsafe.Pointer(s)).Fgzhead)).Fextra != uintptr(Z_NULL) {
 			beg = (*Tdeflate_state)(unsafe.Pointer(s)).Fpending /* start of bytes to update crc */
-			left = (*Tgz_header)(unsafe.Pointer((*Tdeflate_state)(unsafe.Pointer(s)).Fgzhead)).Fextra_len&libc.Uint32FromInt32(0xffff) - (*Tdeflate_state)(unsafe.Pointer(s)).Fgzindex
+			left = uint32((*Tgz_header)(unsafe.Pointer((*Tdeflate_state)(unsafe.Pointer(s)).Fgzhead)).Fextra_len&libc.Uint32FromInt32(0xffff)) - (*Tdeflate_state)(unsafe.Pointer(s)).Fgzindex
 			for (*Tdeflate_state)(unsafe.Pointer(s)).Fpending+left > (*Tdeflate_state)(unsafe.Pointer(s)).Fpending_buf_size {
 				copy1 = (*Tdeflate_state)(unsafe.Pointer(s)).Fpending_buf_size - (*Tdeflate_state)(unsafe.Pointer(s)).Fpending
 				libc.Xmemcpy(tls, (*Tdeflate_state)(unsafe.Pointer(s)).Fpending_buf+uintptr((*Tdeflate_state)(unsafe.Pointer(s)).Fpending), (*Tgz_header)(unsafe.Pointer((*Tdeflate_state)(unsafe.Pointer(s)).Fgzhead)).Fextra+uintptr((*Tdeflate_state)(unsafe.Pointer(s)).Fgzindex), copy1)
@@ -155222,8 +155222,8 @@ func Xdeflate(tls *libc.TLS, strm Tz_streamp, flush int32) (r int32) {
 		*(*Tulg)(unsafe.Pointer(v81))++
 		*(*TBytef)(unsafe.Pointer((*Tdeflate_state)(unsafe.Pointer(s)).Fpending_buf + uintptr(v80))) = uint8((*Tz_stream)(unsafe.Pointer(strm)).Ftotal_in >> libc.Int32FromInt32(24) & libc.Uint32FromInt32(0xff))
 	} else {
-		_putShortMSB(tls, s, (*Tz_stream)(unsafe.Pointer(strm)).Fadler>>libc.Int32FromInt32(16))
-		_putShortMSB(tls, s, (*Tz_stream)(unsafe.Pointer(strm)).Fadler&libc.Uint32FromInt32(0xffff))
+		_putShortMSB(tls, s, uint32((*Tz_stream)(unsafe.Pointer(strm)).Fadler>>libc.Int32FromInt32(16)))
+		_putShortMSB(tls, s, uint32((*Tz_stream)(unsafe.Pointer(strm)).Fadler&libc.Uint32FromInt32(0xffff)))
 	}
 	_flush_pending(tls, strm)
 	/* If avail_out is zero, the application will call deflate again
@@ -155542,7 +155542,7 @@ func _deflate_stored(tls *libc.TLS, s uintptr, flush int32) (r Tblock_state) {
 		}
 		/* maximum stored block length that will fit in avail_out: */
 		have = (*Tz_stream)(unsafe.Pointer((*Tdeflate_state)(unsafe.Pointer(s)).Fstrm)).Favail_out - have
-		left = (*Tdeflate_state)(unsafe.Pointer(s)).Fstrstart - libc.Uint32FromInt32((*Tdeflate_state)(unsafe.Pointer(s)).Fblock_start) /* bytes left in window */
+		left = uint32((*Tdeflate_state)(unsafe.Pointer(s)).Fstrstart - libc.Uint32FromInt32((*Tdeflate_state)(unsafe.Pointer(s)).Fblock_start)) /* bytes left in window */
 		if len1 > left+(*Tz_stream)(unsafe.Pointer((*Tdeflate_state)(unsafe.Pointer(s)).Fstrm)).Favail_in {
 			len1 = left + (*Tz_stream)(unsafe.Pointer((*Tdeflate_state)(unsafe.Pointer(s)).Fstrm)).Favail_in
 		} /* limit len to the input */
@@ -155698,7 +155698,7 @@ func _deflate_stored(tls *libc.TLS, s uintptr, flush int32) (r Tblock_state) {
 		v8 = have
 	}
 	min_block = v8
-	left = (*Tdeflate_state)(unsafe.Pointer(s)).Fstrstart - libc.Uint32FromInt32((*Tdeflate_state)(unsafe.Pointer(s)).Fblock_start)
+	left = uint32((*Tdeflate_state)(unsafe.Pointer(s)).Fstrstart - libc.Uint32FromInt32((*Tdeflate_state)(unsafe.Pointer(s)).Fblock_start))
 	if left >= min_block || (left != 0 || flush == int32(Z_FINISH)) && flush != Z_NO_FLUSH && (*Tz_stream)(unsafe.Pointer((*Tdeflate_state)(unsafe.Pointer(s)).Fstrm)).Favail_in == uint32(0) && left <= have {
 		if left > have {
 			v9 = have
@@ -161839,7 +161839,7 @@ func Xinflate_fast(tls *libc.TLS, strm Tz_streamp, start uint32) {
 					}
 				} else {
 					if op&uint32(64) == uint32(0) { /* 2nd level distance code */
-						here = dcode + uintptr((*Tcode)(unsafe.Pointer(here)).Fval)*4 + uintptr(hold&(libc.Uint32FromUint32(1)<<op-libc.Uint32FromInt32(1)))*4
+						here = dcode + uintptr((*Tcode)(unsafe.Pointer(here)).Fval)*4 + uintptr(hold&uint32(libc.Uint32FromUint32(1)<<op-libc.Uint32FromInt32(1)))*4
 						goto dodist
 					} else {
 						(*Tz_stream)(unsafe.Pointer(strm)).Fmsg = __ccgo_ts + 57956
@@ -161849,7 +161849,7 @@ func Xinflate_fast(tls *libc.TLS, strm Tz_streamp, start uint32) {
 				}
 			} else {
 				if op&uint32(64) == uint32(0) { /* 2nd level length code */
-					here = lcode + uintptr((*Tcode)(unsafe.Pointer(here)).Fval)*4 + uintptr(hold&(libc.Uint32FromUint32(1)<<op-libc.Uint32FromInt32(1)))*4
+					here = lcode + uintptr((*Tcode)(unsafe.Pointer(here)).Fval)*4 + uintptr(hold&uint32(libc.Uint32FromUint32(1)<<op-libc.Uint32FromInt32(1)))*4
 					goto dolen
 				} else {
 					if op&uint32(32) != 0 { /* end-of-block */
@@ -161868,7 +161868,7 @@ func Xinflate_fast(tls *libc.TLS, strm Tz_streamp, start uint32) {
 	len1 = bits >> int32(3)
 	in -= uintptr(len1)
 	bits -= len1 << int32(3)
-	hold &= uint32(1)<<bits - uint32(1)
+	hold &= uint32(uint32(1)<<bits - uint32(1))
 	/* update state and return */
 	(*Tz_stream)(unsafe.Pointer(strm)).Fnext_in = in
 	(*Tz_stream)(unsafe.Pointer(strm)).Fnext_out = out
@@ -162043,8 +162043,8 @@ func XinflatePrime(tls *libc.TLS, strm Tz_streamp, bits int32, value int32) (r i
 	if bits > int32(16) || (*Tinflate_state)(unsafe.Pointer(state)).Fbits+libc.Uint32FromInt32(bits) > uint32(32) {
 		return -int32(2)
 	}
-	value = value & (libc.Int32FromInt32(1)<<bits - libc.Int32FromInt32(1))
-	*(*uint32)(unsafe.Pointer(state + 60)) += libc.Uint32FromInt32(value) << (*Tinflate_state)(unsafe.Pointer(state)).Fbits
+	value = int32(value & (libc.Int32FromInt32(1)<<bits - libc.Int32FromInt32(1)))
+	*(*uint32)(unsafe.Pointer(state + 60)) += uint32(libc.Uint32FromInt32(value) << (*Tinflate_state)(unsafe.Pointer(state)).Fbits)
 	*(*uint32)(unsafe.Pointer(state + 64)) += libc.Uint32FromInt32(bits)
 	return Z_OK
 }
@@ -164678,7 +164678,7 @@ func Xinflate(tls *libc.TLS, strm Tz_streamp, flush int32) (r int32) {
 		if (*Tinflate_state)(unsafe.Pointer(state)).Fhead != uintptr(Z_NULL) {
 			(*Tgz_header)(unsafe.Pointer((*Tinflate_state)(unsafe.Pointer(state)).Fhead)).Fdone = -int32(1)
 		}
-		if !((*Tinflate_state)(unsafe.Pointer(state)).Fwrap&libc.Int32FromInt32(1) != 0) || (hold&(libc.Uint32FromUint32(1)<<libc.Int32FromInt32(8)-libc.Uint32FromInt32(1))<<libc.Int32FromInt32(8)+hold>>int32(8))%uint32(31) != 0 {
+		if !((*Tinflate_state)(unsafe.Pointer(state)).Fwrap&libc.Int32FromInt32(1) != 0) || (uint32(hold&(libc.Uint32FromUint32(1)<<libc.Int32FromInt32(8)-libc.Uint32FromInt32(1))<<libc.Int32FromInt32(8))+hold>>int32(8))%uint32(31) != 0 {
 			(*Tz_stream)(unsafe.Pointer(strm)).Fmsg = __ccgo_ts + 58008
 			(*Tinflate_state)(unsafe.Pointer(state)).Fmode = int32(BAD)
 			goto _35
@@ -170210,9 +170210,9 @@ func _gen_bitlen(tls *libc.TLS, s uintptr, desc uintptr) {
 			xbits = *(*Tintf)(unsafe.Pointer(extra + uintptr(n-base)*4))
 		}
 		f = *(*Tush)(unsafe.Pointer(tree + uintptr(n)*4))
-		*(*Tulg)(unsafe.Pointer(s + 5800)) += uint32(f) * libc.Uint32FromInt32(bits+xbits)
+		*(*Tulg)(unsafe.Pointer(s + 5800)) += uint32(f) * uint32(libc.Uint32FromInt32(bits+xbits))
 		if stree != 0 {
-			*(*Tulg)(unsafe.Pointer(s + 5804)) += uint32(f) * libc.Uint32FromInt32(libc.Int32FromUint16(*(*Tush)(unsafe.Pointer(stree + uintptr(n)*4 + 2)))+xbits)
+			*(*Tulg)(unsafe.Pointer(s + 5804)) += uint32(f) * uint32(libc.Uint32FromInt32(libc.Int32FromUint16(*(*Tush)(unsafe.Pointer(stree + uintptr(n)*4 + 2)))+xbits))
 		}
 		goto _2
 	_2:
@@ -171878,7 +171878,6 @@ const HAVE_BLKCNT_T = 1
 const HAVE_CFMAKERAW = 1
 const HAVE_DECL_GETHOSTBYADDR_R = 1
 const HAVE_DECL_GETHOSTBYNAME_R = 1
-const HAVE_DECL_PTHREAD_MUTEX_RECURSIVE = 1
 const HAVE_FREEADDRINFO = 1
 const HAVE_GAI_STRERROR = 1
 const HAVE_GETADDRINFO = 1
@@ -172700,6 +172699,7 @@ const TCL_GLOB_TYPE_LINK = 32
 const TCL_GLOB_TYPE_MOUNT = 128
 const TCL_GLOB_TYPE_PIPE = 8
 const TCL_GLOB_TYPE_SOCK = 64
+const TCL_HASH_FIND = -1
 const TCL_HASH_KEY_DIRECT_COMPARE1 = 4
 const TCL_HASH_KEY_RANDOMIZE_HASH1 = 1
 const TCL_HASH_KEY_SYSTEM_HASH1 = 2
@@ -172758,8 +172758,6 @@ const TCL_SHLIB_EXT = ""
 const TCL_STDERR = 8
 const TCL_STDIN = 2
 const TCL_STDOUT = 4
-const TCL_STRING_IN_PLACE = 2
-const TCL_STRING_MATCH_NOCASE = 1
 const TCL_SUBST_ALL1 = 7
 const TCL_SUBST_BACKSLASHES1 = 4
 const TCL_SUBST_COMMANDS1 = 1
@@ -172854,6 +172852,7 @@ const VAR_TRACED_READ = 16
 const VAR_TRACED_UNSET = 64
 const VAR_TRACED_WRITE = 32
 const VAR_TRACE_ACTIVE = 8192
+const VAR_TYPE = 65539
 const WAIT_STATUS_TYPE = 0
 const WCHAR_MAX = 2147483647
 const WCHAR_MIN = -2147483648
@@ -173060,6 +173059,7 @@ const alphasort64 = 0
 const attemptckalloc1 = 0
 const attemptckrealloc1 = 0
 const blkcnt64_t = 0
+const bool2 = 0
 const ckalloc1 = 0
 const ckfree1 = 0
 const ckrealloc1 = 0
@@ -173108,6 +173108,7 @@ const rlimit64 = 0
 const scandir64 = 0
 const setrlimit64 = 0
 const stat64 = 0
+const static_assert1 = 0
 const tmpfile64 = 0
 const truncate64 = 0
 const versionsort64 = 0
@@ -174138,6 +174139,11 @@ type TForIterData = struct {
 
 type TmemCmpFn_t = uintptr
 
+type StringOpFlags = int32
+
+const TCL_STRING_MATCH_NOCASE = 1
+const TCL_STRING_IN_PLACE = 2
+
 type TTclProcessWaitStatus = int32
 
 type TclProcessWaitStatus = int32
@@ -174416,7 +174422,7 @@ type TTclIntStubs = struct {
 	FtclPtrObjMakeUpvar           uintptr
 	FtclPtrUnsetVar               uintptr
 	FtclStaticLibrary             uintptr
-	Freserved258                  uintptr
+	FtclMSB                       uintptr
 	Freserved259                  uintptr
 	Freserved260                  uintptr
 	FtclUnusedStubEntry           uintptr
@@ -174482,58 +174488,69 @@ type TTclIntPlatStubs = struct {
 //	 *----------------------------------------------------------------------
 //	 */
 func XTcl_InitStubs(tls *libc.TLS, interp uintptr, version uintptr, exact int32, magic int32) (r uintptr) {
-	bp := tls.Alloc(16)
-	defer tls.Free(16)
-	var actualVersion, iPtr, p, q, stubsPtr, tclName, v1, v4 uintptr
-	var count, v2 int32
-	var v3 bool
+	bp := tls.Alloc(64)
+	defer tls.Free(64)
+	var actualVersion, iPtr, p, q, stubsPtr, tclName, v1 uintptr
+	var count int32
+	var _ /* major at bp+4 */ [4]uint8
+	var _ /* minor at bp+8 */ [4]uint8
 	var _ /* pkgData at bp+0 */ uintptr
-	_, _, _, _, _, _, _, _, _, _, _ = actualVersion, count, iPtr, p, q, stubsPtr, tclName, v1, v2, v3, v4
+	_, _, _, _, _, _, _, _ = actualVersion, count, iPtr, p, q, stubsPtr, tclName, v1
 	iPtr = interp
 	actualVersion = libc.UintptrFromInt32(0)
 	*(*uintptr)(unsafe.Pointer(bp)) = libc.UintptrFromInt32(0)
 	stubsPtr = (*TInterp)(unsafe.Pointer(iPtr)).FstubTable
-	if exact&int32(0xFF00) >= int32(0x900) {
-		v1 = __ccgo_ts + 58271
-	} else {
-		v1 = __ccgo_ts + 58275
+	tclName = __ccgo_ts + 58271
+	if exact&int32(0xFF00) < int32(0x900) {
+		magic = libc.Int32FromUint32(0xFCA3BACF) /* TCL_STUB_MAGIC from Tcl 8.x */
+		tclName = __ccgo_ts + 58275
 	}
-	tclName = v1
 	/*
 	 * We can't optimize this check by caching tclStubsPtr because that
 	 * prevents apps from being able to load/unload Tcl dynamically multiple
 	 * times. [Bug 615304]
 	 */
-	if v3 = !(stubsPtr != 0); !v3 {
-		if exact&int32(0xFF00) >= int32(0x900) {
-			v2 = magic
-		} else {
-			v2 = libc.Int32FromUint32(0xFCA3BACF)
+	if !(stubsPtr != 0) || (*TTclStubs)(unsafe.Pointer(stubsPtr)).Fmagic != magic {
+		exact = exact & int32(0xFFFF00) /* Filter out minor/major Tcl version */
+		if !(exact != 0) {
+			exact = int32(0x060800)
 		}
-	}
-	if v3 || (*TTclStubs)(unsafe.Pointer(stubsPtr)).Fmagic != v2 {
-		(*TInterp)(unsafe.Pointer(iPtr)).FlegacyResult = __ccgo_ts + 58279
-		(*TInterp)(unsafe.Pointer(iPtr)).FlegacyFreeProc = uintptr(0) /* TCL_STATIC */
+		if stubsPtr != 0 && (*TTclStubs)(unsafe.Pointer(stubsPtr)).Fmagic == libc.Int32FromUint32(0xFCA3BACB)+libc.Int32FromInt64(4) && exact|int32(0x010000) == int32(0x070800) {
+			/* We are running in Tcl 9.x, but extension is compiled with 8.6 */
+			(*(*func(*libc.TLS, uintptr, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*TTclStubs)(unsafe.Pointer(stubsPtr)).Ftcl_SetObjResult})))(tls, interp, (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*TTclStubs)(unsafe.Pointer(stubsPtr)).Ftcl_ObjPrintf})))(tls, __ccgo_ts+58279, libc.VaList(bp+24, exact&int32(0x0FF00)>>int32(8), exact&int32(0x0FF0000)>>int32(16))))
+		} else {
+			if stubsPtr != 0 && (*TTclStubs)(unsafe.Pointer(stubsPtr)).Fmagic == libc.Int32FromUint32(0xFCA3BACF) && exact&int32(0x0FF00) >= int32(0x0900) {
+				libc.X__builtin_snprintf(tls, bp+4, uint32(4), __ccgo_ts+999, libc.VaList(bp+24, exact&int32(0xFF00)>>int32(8)))
+				libc.X__builtin_snprintf(tls, bp+8, uint32(4), __ccgo_ts+999, libc.VaList(bp+24, exact&int32(0xFF0000)>>int32(16)))
+				(*(*func(*libc.TLS, uintptr, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*TTclStubs)(unsafe.Pointer(stubsPtr)).Ftcl_AppendResult})))(tls, interp, libc.VaList(bp+24, __ccgo_ts+58320, bp+4, __ccgo_ts+58356, bp+8, libc.UintptrFromInt32(0)))
+			} else {
+				(*TInterp)(unsafe.Pointer(iPtr)).FlegacyResult = __ccgo_ts + 58358
+				(*TInterp)(unsafe.Pointer(iPtr)).FlegacyFreeProc = uintptr(0) /* TCL_STATIC */
+			}
+		}
 		return libc.UintptrFromInt32(0)
 	}
 	actualVersion = (*(*func(*libc.TLS, uintptr, uintptr, uintptr, int32, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*TTclStubs)(unsafe.Pointer(stubsPtr)).Ftcl_PkgRequireEx})))(tls, interp, tclName, version, 0, bp)
 	if actualVersion == libc.UintptrFromInt32(0) {
+		/* Even when the Tcl version does not match, the caller should at least be
+		 * able to use Tcl_GetObjResult/Tcl_GetString/Tcl_Panic for error-handling */
+		XtclStubsPtr = stubsPtr /* See: [fd8341e496] */
 		return libc.UintptrFromInt32(0)
 	}
 	if exact&int32(1) != 0 {
 		p = version
 		count = 0
 		for *(*uint8)(unsafe.Pointer(p)) != 0 {
-			v4 = p
-			p++
-			count += libc.BoolInt32(!(libc.Uint32FromInt32(libc.Int32FromUint8(*(*uint8)(unsafe.Pointer(v4)))-libc.Int32FromUint8('0')) <= libc.Uint32FromInt32(9)))
+			v1 = p
+			p = p + 1
+			count = count + libc.BoolInt32(!(libc.Uint32FromInt32(libc.Int32FromUint8(*(*uint8)(unsafe.Pointer(v1)))-libc.Int32FromUint8('0')) <= libc.Uint32FromInt32(9)))
 		}
 		if count == int32(1) {
 			q = actualVersion
 			p = version
 			for *(*uint8)(unsafe.Pointer(p)) != 0 && libc.Int32FromUint8(*(*uint8)(unsafe.Pointer(p))) == libc.Int32FromUint8(*(*uint8)(unsafe.Pointer(q))) {
-				p++
-				q++
+				p = p + 1
+				q = q + 1
 			}
 			if *(*uint8)(unsafe.Pointer(p)) != 0 || libc.Uint32FromInt32(libc.Int32FromUint8(*(*uint8)(unsafe.Pointer(q)))-libc.Int32FromUint8('0')) <= uint32(9) {
 				/* Construct error message */
@@ -176865,7 +176882,6 @@ const _X_RESTRICT_KYWD1 = 0
 const _Xconst1 = 0
 const __UNIX__ = 1
 const c_class = 0
-const static_assert1 = 0
 
 type TXrmQuark = int32
 
@@ -177477,12 +177493,12 @@ func XTk_InitStubs(tls *libc.TLS, interp uintptr, version uintptr, exact int32) 
 	var count int32
 	var _ /* clientData at bp+0 */ uintptr
 	_, _, _, _, _, _, _ = actualVersion, count, errMsg, p, packageName, q, v1
-	packageName = __ccgo_ts + 58328
+	packageName = __ccgo_ts + 58407
 	errMsg = libc.UintptrFromInt32(0)
 	*(*uintptr)(unsafe.Pointer(bp)) = libc.UintptrFromInt32(0)
 	actualVersion = (*(*func(*libc.TLS, uintptr, uintptr, uintptr, int32, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*TTclStubs)(unsafe.Pointer(XtclStubsPtr)).Ftcl_PkgRequireEx})))(tls, interp, packageName, version, 0, bp)
 	if actualVersion == libc.UintptrFromInt32(0) {
-		packageName = __ccgo_ts + 58331
+		packageName = __ccgo_ts + 58410
 		actualVersion = (*(*func(*libc.TLS, uintptr, uintptr, uintptr, int32, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*TTclStubs)(unsafe.Pointer(XtclStubsPtr)).Ftcl_PkgRequireEx})))(tls, interp, packageName, version, 0, bp)
 		if actualVersion == libc.UintptrFromInt32(0) {
 			return libc.UintptrFromInt32(0)
@@ -177493,15 +177509,15 @@ func XTk_InitStubs(tls *libc.TLS, interp uintptr, version uintptr, exact int32) 
 		count = 0
 		for *(*uint8)(unsafe.Pointer(p)) != 0 {
 			v1 = p
-			p++
-			count += libc.BoolInt32(!(_isDigit(tls, libc.Int32FromUint8(*(*uint8)(unsafe.Pointer(v1)))) != 0))
+			p = p + 1
+			count = count + libc.BoolInt32(!(_isDigit(tls, libc.Int32FromUint8(*(*uint8)(unsafe.Pointer(v1)))) != 0))
 		}
 		if count == int32(1) {
 			q = actualVersion
 			p = version
 			for *(*uint8)(unsafe.Pointer(p)) != 0 && libc.Int32FromUint8(*(*uint8)(unsafe.Pointer(p))) == libc.Int32FromUint8(*(*uint8)(unsafe.Pointer(q))) {
-				p++
-				q++
+				p = p + 1
+				q = q + 1
 			}
 			if *(*uint8)(unsafe.Pointer(p)) != 0 || _isDigit(tls, libc.Int32FromUint8(*(*uint8)(unsafe.Pointer(q)))) != 0 {
 				/* Construct error message */
@@ -177516,7 +177532,7 @@ func XTk_InitStubs(tls *libc.TLS, interp uintptr, version uintptr, exact int32) 
 		}
 	}
 	if *(*uintptr)(unsafe.Pointer(bp)) == libc.UintptrFromInt32(0) {
-		errMsg = __ccgo_ts + 58334
+		errMsg = __ccgo_ts + 58413
 	} else {
 		XtkStubsPtr = *(*uintptr)(unsafe.Pointer(bp))
 		if (*TTkStubs)(unsafe.Pointer(XtkStubsPtr)).Fhooks != 0 {
@@ -177533,7 +177549,7 @@ func XTk_InitStubs(tls *libc.TLS, interp uintptr, version uintptr, exact int32) 
 		return actualVersion
 	}
 	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*TTclStubs)(unsafe.Pointer(XtclStubsPtr)).Ftcl_ResetResult})))(tls, interp)
-	(*(*func(*libc.TLS, uintptr, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*TTclStubs)(unsafe.Pointer(XtclStubsPtr)).Ftcl_AppendResult})))(tls, interp, libc.VaList(bp+16, __ccgo_ts+58361, packageName, __ccgo_ts+58376, version, __ccgo_ts+58397, actualVersion, __ccgo_ts+58415, errMsg, libc.UintptrFromInt32(0)))
+	(*(*func(*libc.TLS, uintptr, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*TTclStubs)(unsafe.Pointer(XtclStubsPtr)).Ftcl_AppendResult})))(tls, interp, libc.VaList(bp+16, __ccgo_ts+58440, packageName, __ccgo_ts+58455, version, __ccgo_ts+58476, actualVersion, __ccgo_ts+58494, errMsg, libc.UintptrFromInt32(0)))
 	return libc.UintptrFromInt32(0)
 }
 
@@ -243454,4 +243470,4 @@ var XzlibtclStubsPtr uintptr
 
 var __ccgo_ts = (*reflect.StringHeader)(unsafe.Pointer(&__ccgo_ts1)).Data
 
-var __ccgo_ts1 = "tkimg_Read: Invalid stream state %d\x00tkimg_Write: Invalid stream state %d\x00-buffersize\x00131072\x00-translation\x00binary\x00TMPDIR\x00/tmp\x00%06d\x00/Img\x00\x01\x02\x00\tMinimum pixel values :\x00 %u\x00\n\x00\tMaximum pixel values :\x00 %f\x00 %lf\x00agc globalMin %lf\n\x00agc globalMax %lf\n\x00agc histogram %3d %5d\n\x00agc histostat %d %d\n\x00agc lut %3d %.3f\n\x00agc cutOff %lf\n\x00agc lutMinInd %d\n\x00agc lutMaxInd %d\n\x00agc lutMin %lf\n\x00agc lutMax %lf\n\x008.6-\x00img::base\x002.0.1\x00::tcl::build-info\x00::tkimg::build-info\x002.0.1+941.gcc-1202\x00Invalid resolution value \"%s\"\x00TK\x00VALUE\x00SCREEN_DISTANCE\x00DPI\x00aspect\x00numpages\x00bmp\x008.7-\x00img::bmp\x00%s %s\n\x00\tSize in pixel   : %d x %d\n\x00\tDots per inch   : %d x %d\n\x00\tBits per pixel  : %d\n\x00-verbose\x00-resolution\x00-xresolution\x00-yresolution\x00format option\x00No value specified for option \"%s\".\x00Invalid verbose mode \"%s\": must be 1 or 0, on or off, true or false.\x00 specified for x resolution.\x00 specified for y resolution.\x00InlineData\x00w\x00BM\x00Reading image:\x00Unable to allocate memory for image data.\x00Unable to read pixel row.\x00Color index exceeds color map size\x00%d\x00-bits BMP file not (yet) supported\x00RLE compression not supported for \x00-bit pixel values\x00Unexpected EOF\x00Decoding inconsistency\x00\x00\x00\x00\x00Saving image:\x00dted\x00img::dted\x00%s\n\x00\tLongitude of origin  : %.8s\n\x00\tLatitude of origin   : %.8s\n\x00\tEast-West interval   : %.4s\n\x00\tNorth-South interval : %.4s\n\x00\tVertical accuracy    : %.4s\n\x00\tSecurity Code        : %.3s\n\x00\tDTED level           : %.5s\n\x00\tNumber of rows       : %.4s\n\x00\tNumber of columns    : %.4s\n\x00\tCell coverage        : %.2s\n\x00\tGamma correction     : %f\n\x00\tMinimum map value    : %d\n\x00\tMaximum map value    : %d\n\x00Intel\x00Motorola\x00\tHost byte order      : %s\n\x00UHL\x00Error reading column header.\x00Invalid column recognition sentinel %d.\x00Error reading elevation data.\x00Error reading checksum.\x00DTED Checksum Error (0x%08x vs. 0x%08x).\x00 %d\x00-min\x00-max\x00-gamma\x00No write functionality available.\x00Invalid minimum map value \"%s\": must be a short value.\x00Invalid maximum map value \"%s\": must be a short value.\x00Invalid gamma value \"%s\": must be a double value greater or equal to zero.\x00%04d\x00Width or height are negative\x00Writing not supported for format %s\x00flir\x00img::flir\x00\tSize in pixel    : %d x %d\n\x00double\x00float\x00int\x00short\x00Unknown\x00\tPixel type       : %s\n\x00none\x00minmax\x00agc\x00\tMapping mode     : %s\n\x00\tGamma correction : %f\n\x00\tMinimum map value: %f\n\x00\tMaximum map value: %f\n\x00\tSaturation       : %f\n\x00\tCutOff           : %f%%\n\x00FPF Public Image Format\x00Invalid value for header field FPF_ID:\x00Must be \"FPF Public Image Format\"\n\x00Invalid value for header field Width:\x00Must be greater than zero\n\x00Invalid value for header field Height:\x00Invalid value for header field PixelType:\x00Must be 0, 1, 2 or 3\x00-map\x00-saturation\x00-cutoff\x00-printagc\x00Invalid minimum map value \"%s\": must be a double value.\x00Invalid maximum map value \"%s\": must be a double value.\x00Invalid mapping mode \"%s\": must be none, minmax or agc.\x00Invalid saturation value \"%s\": must be a double value.\x00Invalid cutoff value \"%s\": must be a double value greater or equal to zero.\x00Invalid printagc mode \"%s\": must be 1 or 0, on or off, true or false.\x00Invalid min and max values: Maximum must be grater than minimum.\x00Invalid value for pixel type.\x00Only short, int, float and double values supported.\n\x00gif\x00img::gif\x00\tSize in pixel: %d x %d\n\x00\tPage index   : %d\n\x00-index\x00Invalid index value \"%s\": must be an integer value greater or equal to zero.\x00Could not read GIF header from file \"\x00\"\x00GIF image file \"\x00\" has dimension(s) <= 0\x00Inconsistent decoding\x00Error reading color map\x00Premature end of image data\x00No image data for this index\x00Error reading extension function code in GIF image\x00Error reading extension in GIF image\x00Could not read left/top/width/height in GIF image\x00inline data\x00GIF87a\x00GIF89a\x00Error reading GIF image: \x00Error reading GIF image: malformed image\x00Image contains more than 256 colors.\x00\xf9\x04\x01\x00\x00\x00\x00ico\x00img::ico\x00  Number of icons: %d\n\x00  Icon %d:\n\x00    Width and Height: %dx%d\n\x00    Number of colors: %d\n\x00    Number of planes: %d\n\x00    Bits per pixel:   %d\n\x00    Size in bytes:    %d\n\x00    File offset:      %d\n\x00Error reading header\x00Invalid icon index: %d\x00Unable to read image data.\x00Error reading info header\x00Unsupported compression type (%d)\x00ICO sizes don't match (%dx%d) vs. (%dx%d)\x00%d-bits ICO file not supported\x00ICO images must be less than 256 pixels.\x00jpeg\x00img::jpeg\x00\tDots per inch: %d x %d\n\x00-fast\x00-grayscale\x00-optimize\x00-progressive\x00-quality\x00-smooth\x00Invalid quality value \"%s\": must be an integer value greater or equal to zero.\x00Invalid smooth value \"%s\": must be an integer value greater or equal to zero.\x009.6.0\x00Could not use \"\x00jpegtcl\x00\": please upgrade to at least version 6a\x00Could not read JPEG file: \x00Could not read JPEG string: \x00Unsupported JPEG precision\x00Unsupported JPEG color space\x00Could not write JPEG file \"\x00\": \x00Could not write JPEG string: \x00SOS\x00LSE\x00Bogus message code %d\x00ALIGN_TYPE is wrong, please fix\x00MAX_ALLOC_CHUNK is wrong, please fix\x00Bogus buffer control mode\x00Invalid component ID %d in SOS\x00Invalid crop request\x00DCT coefficient out of range\x00DCT scaled block size %dx%d not supported\x00Component index %d: mismatching sampling ratio %d:%d, %d:%d, %c\x00Bogus Huffman table definition\x00Bogus input colorspace\x00Bogus JPEG colorspace\x00Bogus marker length\x00Wrong JPEG library version: library is %d, caller expects %d\x00Sampling factors too large for interleaved scan\x00Invalid memory pool code %d\x00Unsupported JPEG data precision %d\x00Invalid progressive parameters Ss=%d Se=%d Ah=%d Al=%d\x00Invalid progressive parameters at scan script entry %d\x00Bogus sampling factors\x00Invalid scan script at entry %d\x00Improper call to JPEG library in state %d\x00JPEG parameter struct mismatch: library thinks size is %u, caller expects %u\x00Bogus virtual array access\x00Buffer passed to JPEG library is too small\x00Suspension not allowed here\x00CCIR601 sampling not implemented yet\x00Too many color components: %d, max %d\x00Unsupported color conversion request\x00Bogus DAC index %d\x00Bogus DAC value 0x%x\x00Bogus DHT index %d\x00Bogus DQT index %d\x00Empty JPEG image (DNL not supported)\x00Read from EMS failed\x00Write to EMS failed\x00Didn't expect more than one scan\x00Input file read error\x00Output file write error --- out of disk space?\x00Fractional sampling not implemented yet\x00Huffman code size table out of bounds\x00Missing Huffman code table entry\x00Maximum supported image dimension is %u pixels\x00Empty input file\x00Premature end of input file\x00Cannot transcode due to multiple use of quantization table %d\x00Scan script does not transmit all data\x00Invalid color quantization mode change\x00Not implemented yet\x00Requested feature was omitted at compile time\x00Arithmetic table 0x%02x was not defined\x00Backing store not supported\x00Huffman table 0x%02x was not defined\x00JPEG datastream contains no image\x00Quantization table 0x%02x was not defined\x00Not a JPEG file: starts with 0x%02x 0x%02x\x00Insufficient memory (case %d)\x00Cannot quantize more than %d color components\x00Cannot quantize to fewer than %d colors\x00Cannot quantize to more than %d colors\x00Invalid JPEG file structure: %s before SOF\x00Invalid JPEG file structure: two SOF markers\x00Invalid JPEG file structure: missing SOS marker\x00Unsupported JPEG process: SOF type 0x%02x\x00Invalid JPEG file structure: two SOI markers\x00Failed to create temporary file %s\x00Read failed on temporary file\x00Seek failed on temporary file\x00Write failed on temporary file --- out of disk space?\x00Application transferred too few scanlines\x00Unsupported marker type 0x%02x\x00Virtual array controller messed up\x00Image too wide for this implementation\x00Read from XMS failed\x00Write to XMS failed\x00Copyright (C) 2024, Thomas G. Lane, Guido Vollbeding\x009f  14-Jan-2024\x00Caution: quantization tables are too coarse for baseline JPEG\x00Adobe APP14 marker: version %d, flags 0x%04x 0x%04x, transform %d\x00Unknown APP0 marker (not JFIF), length %u\x00Unknown APP14 marker (not Adobe), length %u\x00Define Arithmetic Table 0x%02x: 0x%02x\x00Define Huffman Table 0x%02x\x00Define Quantization Table %d  precision %d\x00Define Restart Interval %u\x00Freed EMS handle %u\x00Obtained EMS handle %u\x00End Of Image\x00        %3d %3d %3d %3d %3d %3d %3d %3d\x00JFIF APP0 marker: version %d.%02d, density %dx%d  %d\x00Warning: thumbnail image size does not match data length %u\x00JFIF extension marker: type 0x%02x, length %u\x00    with %d x %d thumbnail image\x00Miscellaneous marker 0x%02x, length %u\x00Unexpected marker 0x%02x\x00        %4u %4u %4u %4u %4u %4u %4u %4u\x00Quantizing to %d = %d*%d*%d colors\x00Quantizing to %d colors\x00Selected %d colors for quantization\x00At marker 0x%02x, recovery action %d\x00RST%d\x00Smoothing not supported with nonstandard sampling ratios\x00Start Of Frame 0x%02x: width=%u, height=%u, components=%d\x00    Component %d: %dhx%dv q=%d\x00Start of Image\x00Start Of Scan: %d components\x00    Component %d: dc=%d ac=%d\x00  Ss=%d, Se=%d, Ah=%d, Al=%d\x00Closed temporary file %s\x00Opened temporary file %s\x00JFIF extension marker: JPEG-compressed thumbnail image, length %u\x00JFIF extension marker: palette thumbnail image, length %u\x00JFIF extension marker: RGB thumbnail image, length %u\x00Unrecognized component IDs %d %d %d, assuming YCbCr\x00Freed XMS handle %u\x00Obtained XMS handle %u\x00Unknown Adobe color transform code %d\x00Corrupt JPEG data: bad arithmetic code\x00Inconsistent progression sequence for component %d coefficient %d\x00Corrupt JPEG data: %u extraneous bytes before marker 0x%02x\x00Corrupt JPEG data: premature end of data segment\x00Corrupt JPEG data: bad Huffman code\x00Warning: unknown JFIF revision number %d.%02d\x00Premature end of JPEG file\x00Corrupt JPEG data: found marker 0x%02x instead of RST%d\x00Invalid SOS parameters for sequential JPEG\x00Application transferred too many scanlines\x00\x00JPEGMEM\x00%ld%c\x00fixed point overflow in \x00Libpng jmp_buf still allocated\x00Application jmp_buf size changed\x00undefined\x00libpng error: %s\x00libpng warning: %s\x00bad longjmp: \x00png_get_eXIf does not work; use png_get_eXIf_1\x00sCAL width\x00sCAL height\x00internal error: array alloc\x00internal error: array realloc\x00Out of memory\x00Out of Memory\x00Too many bytes for PNG signature\x00Potential overflow in png_zalloc()\x001.6.44\x00Application built with libpng-\x00 but running with \x00Unknown freer parameter in png_data_freer\x00 +0000\x00Ignoring invalid time value\x00\nlibpng version 1.6.44\nCopyright (c) 2018-2024 Cosmin Truta\nCopyright (c) 1998-2002,2004,2006-2018 Glenn Randers-Pehrson\nCopyright (c) 1996-1997 Andreas Dilger\nCopyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.\n\x00 libpng version 1.6.44\n\n\x00unexpected zlib return code\x00unexpected end of LZ stream\x00missing LZ dictionary\x00zlib IO error\x00bad parameters to zlib\x00damaged LZ stream\x00insufficient memory\x00truncated\x00unsupported zlib version\x00unexpected zlib return\x00gamma value does not match sRGB\x00gamma value does not match libpng estimate\x00gamma value out of range\x00duplicate\x00inconsistent chromaticities\x00invalid chromaticities\x00internal error checking chromaticities\x00invalid end points\x00profile '\x00': \x00h: \x00sRGB\x00invalid sRGB rendering intent\x00inconsistent rendering intents\x00duplicate sRGB information ignored\x00cHRM chunk does not match sRGB\x00too short\x00exceeds application limits\x00length does not match profile\x00invalid length\x00tag count too large\x00invalid rendering intent\x00intent outside defined range\x00invalid signature\x00PCS illuminant is not D50\x00RGB color space not permitted on grayscale PNG\x00Gray color space not permitted on RGB PNG\x00invalid ICC profile color space\x00invalid embedded Abstract ICC profile\x00unexpected DeviceLink ICC profile class\x00unexpected NamedColor ICC profile class\x00unrecognized ICC profile class\x00unexpected ICC PCS encoding\x00ICC profile tag outside profile\x00ICC profile tag start not a multiple of 4\x00known incorrect sRGB profile\x00out-of-date sRGB profile with no signature\x00Not recognizing known sRGB profile that has been edited\x00internal error handling cHRM coefficients\x00internal error handling cHRM->XYZ\x00Image width is zero in IHDR\x00Invalid image width in IHDR\x00Image width is too large for this architecture\x00Image width exceeds user limit in IHDR\x00Image height is zero in IHDR\x00Invalid image height in IHDR\x00Image height exceeds user limit in IHDR\x00Invalid bit depth in IHDR\x00Invalid color type in IHDR\x00Invalid color type/bit depth combination in IHDR\x00Unknown interlace method in IHDR\x00Unknown compression method in IHDR\x00MNG features are not allowed in a PNG datastream\x00Unknown filter method in IHDR\x00Invalid filter method in IHDR\x00Invalid IHDR data\x00ASCII conversion buffer too small\x00fixed point overflow ignored\x00gamma table being rebuilt\x00png_process_data_skip is not implemented in any current version of libpng\x00Not a PNG file\x00PNG file corrupted by ASCII conversion\x00Missing IHDR before IDAT\x00Missing PLTE before IDAT\x00Too many IDATs found\x00Invalid IHDR length\x00Potential overflow of save_buffer\x00Insufficient memory for save_buffer\x00save_buffer error\x00Not enough compressed data\x00No IDAT data (internal error)\x00Truncated compressed data in IDAT\x00IDAT: ADLER32 checksum mismatch\x00Decompression error in IDAT\x00Extra compressed data in IDAT\x00Extra compression data in IDAT\x00bad adaptive filter value\x00progressive row overflow\x00internal progressive row size calculation error\x00png_read_update_info/png_start_read_image: duplicate call\x00png_start_read_image/png_read_update_info: duplicate call\x00Invalid attempt to read row data\x00sequential row overflow\x00internal sequential row size calculation error\x00Interlace handling should be turned on when using png_read_image\x00Read palette index exceeding num_palette\x00.Too many IDATs found\x00..Too many IDATs found\x00Image is too high to process with png_read_png()\x00png_image_read: out of memory\x00png_image_read: opaque pointer not NULL\x00png_image_begin_read_from_stdio: invalid argument\x00png_image_begin_read_from_stdio: incorrect PNG_IMAGE_VERSION\x00rb\x00png_image_begin_read_from_file: invalid argument\x00png_image_begin_read_from_file: incorrect PNG_IMAGE_VERSION\x00read beyond end of data\x00invalid memory read\x00png_image_begin_read_from_memory: invalid argument\x00png_image_begin_read_from_memory: incorrect PNG_IMAGE_VERSION\x00unexpected encoding (internal error)\x00color-map index out of range\x00bad encoding (internal error)\x00background color must be supplied to remove alpha/transparency\x00gray[8] color-map: too few entries\x00gray[16] color-map: too few entries\x00gray+alpha color-map: too few entries\x00gray-alpha color-map: too few entries\x00ga-alpha color-map: too few entries\x00rgb[ga] color-map: too few entries\x00rgb[gray] color-map: too few entries\x00rgb+alpha color-map: too few entries\x00rgb-alpha color-map: too few entries\x00rgb color-map: too few entries\x00palette color-map: too few entries\x00invalid PNG color type\x00bad data option (internal error)\x00color map overflow (BAD internal error)\x00bad processing option (internal error)\x00bad background index (internal error)\x00unknown interlace type\x00bad color-map processing (internal error)\x00lost rgb to gray\x00unexpected compose\x00lost/gained channels\x00unexpected 8-bit transformation\x00unexpected bit depth\x00png_read_image: unsupported transformation\x00png_image_read: alpha channel lost\x00unexpected alpha swap transformation\x00png_read_image: invalid transformations\x00png_image_finish_read[color-map]: no color-map\x00png_image_finish_read: image too large\x00png_image_finish_read: invalid argument\x00png_image_finish_read: row_stride too large\x00png_image_finish_read: damaged PNG_IMAGE_VERSION\x00Call to NULL read function\x00Read Error\x00Can't set both read_data_fn and write_data_fn in the same structure\x00Can't discard critical data on CRC error\x00invalid after png_start_read_image or png_read_update_info\x00invalid before the PNG header has been read\x00Application must supply a known background gamma\x00png_set_background\x00gamma value\x00output gamma out of expected range\x00invalid alpha mode\x00conflicting calls to set alpha mode and background\x00invalid file gamma in png_set_gamma\x00invalid screen gamma in png_set_gamma\x00invalid error action to rgb_to_gray\x00ignoring out of range rgb_to_gray coefficients\x00rgb to gray red coefficient\x00rgb to gray green coefficient\x00libpng does not support gamma+background+rgb_to_gray\x00invalid background gamma type\x00Palette is NULL in indexed image\x00png_do_encode_alpha: unexpected call\x00NULL row buffer\x00Uninitialized row\x00png_do_rgb_to_gray found nongray pixel\x00png_do_quantize returned rowbytes=0\x00PNG unsigned integer out of range\x00PNG fixed point integer out of range\x00CRC error\x00insufficient memory to read chunk\x00 using zstream\x001.3.1\x00invalid window size (libpng)\x00zstream unclaimed\x00extra compressed data\x00out of place\x00invalid\x00missing IHDR\x00ignored in grayscale PNG\x00tRNS must be after\x00hIST must be after\x00bKGD must be after\x00invalid values\x00too many profiles\x00out of memory\x00bad compression method\x00bad keyword\x00No space in chunk cache for sPLT\x00malformed sPLT chunk\x00sPLT chunk has bad length\x00sPLT chunk too long\x00sPLT chunk requires too much memory\x00invalid with alpha channel\x00invalid index\x00invalid gray level\x00invalid color\x00incorrect byte-order specifier\x00invalid parameter count\x00unrecognized equation type\x00invalid data\x00invalid unit\x00bad width format\x00non-positive width\x00bad height format\x00non-positive height\x00no space in chunk cache\x00Insufficient memory to process text chunk\x00unknown compression type\x00Read failure in png_handle_zTXt\x00bad compression info\x00unknown chunk exceeds memory limits\x00error in user chunk\x00Saving unknown chunk:\x00forcing save of an unhandled chunk; please call png_set_keep_unknown_chunks\x00unhandled critical chunk\x00invalid chunk type\x00chunk data is too large\x00internal row logic error\x00internal row size calculation error\x00internal row width error\x00invalid user transform pixel depth\x00Not enough image data\x00Extra compressed data\x00Too much image data\x00Row has too many bytes to allocate in memory\x00cHRM White X\x00cHRM White Y\x00cHRM Red X\x00cHRM Red Y\x00cHRM Green X\x00cHRM Green Y\x00cHRM Blue X\x00cHRM Blue Y\x00cHRM Red Z\x00cHRM Green Z\x00cHRM Blue Z\x00png_set_eXIf does not work; use png_set_eXIf_1\x00Insufficient memory for eXIf chunk data\x00png_set_gAMA\x00Invalid palette size, hIST allocation skipped\x00Insufficient memory for hIST chunk data\x00Invalid pCAL equation type\x00Invalid pCAL parameter count\x00Invalid format for pCAL parameter\x00Insufficient memory for pCAL purpose\x00Insufficient memory for pCAL units\x00Insufficient memory for pCAL params\x00Insufficient memory for pCAL parameter\x00Invalid sCAL unit\x00Invalid sCAL width\x00Invalid sCAL height\x00Memory allocation failed while processing sCAL\x00Invalid sCAL width ignored\x00Invalid sCAL height ignored\x00Invalid palette length\x00Invalid palette\x00Invalid iCCP compression method\x00Insufficient memory to process iCCP chunk\x00Insufficient memory to process iCCP profile\x00Insufficient memory to store text\x00too many text chunks\x00text compression mode is out of range\x00text chunk: out of memory\x00tRNS chunk has out-of-range samples for bit_depth\x00too many sPLT chunks\x00png_set_sPLT: invalid sPLT\x00sPLT out of memory\x00png_set_unknown_chunks now expects a valid location\x00invalid location in png_set_unknown_chunks\x00too many unknown chunks\x00unknown chunk: out of memory\x00invalid unknown chunk location\x00png_set_keep_unknown_chunks: invalid keep\x00png_set_keep_unknown_chunks: no chunk list\x00png_set_keep_unknown_chunks: too many chunks\x00invalid compression buffer size\x00Compression buffer size cannot be changed because it is in use\x00Compression buffer size limited to system maximum\x00Compression buffer size cannot be reduced below 6\x00keyword truncated\x00keyword \"@1\": bad character '0x@2'\x00pngtcl\x00png_set_filler is invalid for low bit depth gray output\x00png_set_filler: inappropriate color type\x00info change after png_start_read_image or png_read_update_info\x00Call to NULL write function\x00Write Error\x00Writing zero-length unknown chunk\x00profile matches sRGB but writing iCCP instead\x00Valid palette required for paletted images\x00No IDATs written into file\x00Wrote palette index exceeding num_palette\x00png_write_info was never called before png_write_row\x00internal write transform logic error\x00Unknown row filter for method 0\x00png_set_filter: UP/AVG/PAETH cannot be added after start\x00Unknown custom filter method\x00Only compression windows <= 32k supported by PNG\x00Only compression windows >= 256 supported by PNG\x00Only compression method 8 is supported by PNG\x00no rows for png_write_image to write\x00PNG_TRANSFORM_STRIP_FILLER: BEFORE+AFTER not supported\x00png_image_write_: out of memory\x00png_write_image: internal call error\x00memory image too large\x00supplied row stride too small\x00image row stride too large\x00no color-map for color-mapped image\x00png_write_image: unsupported transformation\x00png_image_write_to_memory: PNG too big\x00png_image_write_to_memory: invalid argument\x00png_image_write_to_memory: incorrect PNG_IMAGE_VERSION\x00png_image_write_to_stdio: invalid argument\x00png_image_write_to_stdio: incorrect PNG_IMAGE_VERSION\x00wb\x00png_image_write_to_file: invalid argument\x00png_image_write_to_file: incorrect PNG_IMAGE_VERSION\x00length exceeds PNG maximum\x00in use by IDAT\x00deflateEnd failed (ignored)\x00compressed data too long\x00error writing ancillary chunked compressed data\x00Invalid bit depth for grayscale image\x00Invalid bit depth for RGB image\x00Invalid bit depth for paletted image\x00Invalid bit depth for grayscale+alpha image\x00Invalid bit depth for RGBA image\x00Invalid image color type specified\x00Invalid compression type specified\x00Invalid filter type specified\x00Invalid interlace type specified\x00Invalid number of colors in palette\x00Ignoring request to write a PLTE chunk in grayscale PNG\x00Z_OK on Z_FINISH with output space\x00Invalid sRGB rendering intent specified\x00No profile for iCCP chunk\x00ICC profile too short\x00ICC profile length invalid (not a multiple of 4)\x00Profile length does not match profile\x00iCCP: invalid keyword\x00sPLT: invalid keyword\x00Invalid sBIT depth specified\x00Invalid number of transparent colors specified\x00Ignoring attempt to write tRNS chunk out-of-range for bit_depth\x00Ignoring attempt to write 16-bit tRNS chunk when bit_depth is 8\x00Can't write tRNS with an alpha channel\x00Invalid background palette index\x00Ignoring attempt to write 16-bit bKGD chunk when bit_depth is 8\x00Ignoring attempt to write bKGD chunk out-of-range for bit_depth\x00Invalid number of histogram entries specified\x00tEXt: invalid keyword\x00tEXt: text too long\x00zTXt: invalid compression type\x00zTXt: invalid keyword\x00iTXt: invalid keyword\x00iTXt: invalid compression\x00iTXt: uncompressed text too long\x00Unrecognized unit type for oFFs chunk\x00Unrecognized equation type for pCAL chunk\x00pCAL: invalid keyword\x00Can't write sCAL (buffer too small)\x00Unrecognized unit type for pHYs chunk\x00Invalid time specified for tIME chunk\x00Integer overflow in %s\x00Invalid argument to _TIFFMultiplySSize() in %s\x00Integer overflow\x00Failed to allocate memory for %s (%d elements of %d bytes each)\x00Cannot get \"Predictor\" tag as plugin is not configured\x00No space for \"TransferFunction\" tag\x00TIFFCleanup\x00tif_cur_cumulated_mem_alloc = %llu whereas it should be 0\x00None\x00LZW\x00PackBits\x00ThunderScan\x00NeXT\x00JPEG\x00Old-style JPEG\x00CCITT RLE\x00CCITT RLE/W\x00CCITT Group 3\x00CCITT Group 4\x00ISO JBIG\x00Deflate\x00AdobeDeflate\x00PixarLog\x00SGILog\x00SGILog24\x00LZMA\x00ZSTD\x00WEBP\x00LERC\x00%u\x00%s compression support is not configured\x00%s %s encoding is not implemented\x00Compression scheme %u %s encoding is not implemented\x00scanline\x00strip\x00tile\x00%s %s decoding is not implemented\x00Compression scheme %u %s decoding is not implemented\x00Compression algorithm does not support random access\x00TIFFRegisterCODEC\x00No space to register compression scheme %s\x00TIFFUnRegisterCODEC\x00Cannot remove compression scheme %s; not registered\x00SubfileType\x00OldSubfileType\x00ImageWidth\x00ImageLength\x00BitsPerSample\x00Compression\x00PhotometricInterpretation\x00Threshholding\x00CellWidth\x00CellLength\x00FillOrder\x00DocumentName\x00ImageDescription\x00Make\x00Model\x00StripOffsets\x00Orientation\x00SamplesPerPixel\x00RowsPerStrip\x00StripByteCounts\x00MinSampleValue\x00MaxSampleValue\x00XResolution\x00YResolution\x00PlanarConfiguration\x00PageName\x00XPosition\x00YPosition\x00FreeOffsets\x00FreeByteCounts\x00GrayResponseUnit\x00GrayResponseCurve\x00ResolutionUnit\x00PageNumber\x00ColorResponseUnit\x00TransferFunction\x00Software\x00DateTime\x00Artist\x00HostComputer\x00WhitePoint\x00PrimaryChromaticities\x00ColorMap\x00HalftoneHints\x00TileWidth\x00TileLength\x00TileOffsets\x00TileByteCounts\x00SubIFD\x00InkSet\x00InkNames\x00NumberOfInks\x00DotRange\x00TargetPrinter\x00ExtraSamples\x00SampleFormat\x00SMinSampleValue\x00SMaxSampleValue\x00ClipPath\x00XClipPathUnits\x00YClipPathUnits\x00YCbCrCoefficients\x00YCbCrSubsampling\x00YCbCrPositioning\x00ReferenceBlackWhite\x00XMLPacket\x00Matteing\x00DataType\x00ImageDepth\x00TileDepth\x00ImageFullWidth\x00ImageFullLength\x00TextureFormat\x00TextureWrapModes\x00FieldOfViewCotangent\x00MatrixWorldToScreen\x00MatrixWorldToCamera\x00Copyright\x00RichTIFFIPTC\x00Photoshop\x00EXIFIFDOffset\x00ICC Profile\x00GPSIFDOffset\x00FaxRecvParams\x00FaxSubAddress\x00FaxRecvTime\x00FaxDcs\x00StoNits\x00Adobe Photoshop Document Data Block\x00InteroperabilityIFDOffset\x00DNGVersion\x00DNGBackwardVersion\x00UniqueCameraModel\x00LocalizedCameraModel\x00CFAPlaneColor\x00CFALayout\x00LinearizationTable\x00BlackLevelRepeatDim\x00BlackLevel\x00BlackLevelDeltaH\x00BlackLevelDeltaV\x00WhiteLevel\x00DefaultScale\x00BestQualityScale\x00DefaultCropOrigin\x00DefaultCropSize\x00ColorMatrix1\x00ColorMatrix2\x00CameraCalibration1\x00CameraCalibration2\x00ReductionMatrix1\x00ReductionMatrix2\x00AnalogBalance\x00AsShotNeutral\x00AsShotWhiteXY\x00BaselineExposure\x00BaselineNoise\x00BaselineSharpness\x00BayerGreenSplit\x00LinearResponseLimit\x00CameraSerialNumber\x00LensInfo\x00ChromaBlurRadius\x00AntiAliasStrength\x00ShadowScale\x00DNGPrivateData\x00MakerNoteSafety\x00CalibrationIlluminant1\x00CalibrationIlluminant2\x00RawDataUniqueID\x00OriginalRawFileName\x00OriginalRawFileData\x00ActiveArea\x00MaskedAreas\x00AsShotICCProfile\x00AsShotPreProfileMatrix\x00CurrentICCProfile\x00CurrentPreProfileMatrix\x00PerSample\x00EP CFARepeatPatternDim\x00EP CFAPattern\x00Indexed\x00GlobalParametersIFD\x00ProfileType\x00FaxProfile\x00CodingMethods\x00VersionYear\x00ModeNumber\x00Decode\x00ImageBaseColor\x00T82Options\x00StripRowCounts\x00ImageLayer\x00ExposureTime\x00FNumber\x00ExposureProgram\x00SpectralSensitivity\x00ISOSpeedRatings\x00OptoelectricConversionFactor\x00SensitivityType\x00StandardOutputSensitivity\x00RecommendedExposureIndex\x00ISOSpeed\x00ISOSpeedLatitudeyyy\x00ISOSpeedLatitudezzz\x00ExifVersion\x00DateTimeOriginal\x00DateTimeDigitized\x00OffsetTime\x00OffsetTimeOriginal\x00OffsetTimeDigitized\x00ComponentsConfiguration\x00CompressedBitsPerPixel\x00ShutterSpeedValue\x00ApertureValue\x00BrightnessValue\x00ExposureBiasValue\x00MaxApertureValue\x00SubjectDistance\x00MeteringMode\x00LightSource\x00Flash\x00FocalLength\x00SubjectArea\x00MakerNote\x00UserComment\x00SubSecTime\x00SubSecTimeOriginal\x00SubSecTimeDigitized\x00Temperature\x00Humidity\x00Pressure\x00WaterDepth\x00Acceleration\x00CameraElevationAngle\x00FlashpixVersion\x00ColorSpace\x00PixelXDimension\x00PixelYDimension\x00RelatedSoundFile\x00FlashEnergy\x00SpatialFrequencyResponse\x00FocalPlaneXResolution\x00FocalPlaneYResolution\x00FocalPlaneResolutionUnit\x00SubjectLocation\x00ExposureIndex\x00SensingMethod\x00FileSource\x00SceneType\x00CFAPattern\x00CustomRendered\x00ExposureMode\x00WhiteBalance\x00DigitalZoomRatio\x00FocalLengthIn35mmFilm\x00SceneCaptureType\x00GainControl\x00Contrast\x00Saturation\x00Sharpness\x00DeviceSettingDescription\x00SubjectDistanceRange\x00ImageUniqueID\x00CameraOwnerName\x00BodySerialNumber\x00LensSpecification\x00LensMake\x00LensModel\x00LensSerialNumber\x00Gamma\x00CompositeImage\x00SourceImageNumberOfCompositeImage\x00SourceExposureTimesOfCompositeImage\x00VersionID\x00LatitudeRef\x00Latitude\x00LongitudeRef\x00Longitude\x00AltitudeRef\x00Altitude\x00TimeStamp\x00Satellites\x00Status\x00MeasureMode\x00DOP\x00SpeedRef\x00Speed\x00TrackRef\x00Track\x00ImgDirectionRef\x00ImgDirection\x00MapDatum\x00DestLatitudeRef\x00DestLatitude\x00DestLongitudeRef\x00DestLongitude\x00DestBearingRef\x00DestBearing\x00DestDistanceRef\x00DestDistance\x00ProcessingMethod\x00AreaInformation\x00DateStamp\x00Differential\x00HorizontalPositioningError\x00_TIFFSetupFields\x00Setting up field info failed\x00Failed to allocate fields array\x00%s: \n\x00TRUE\x00FALSE\x00field[%2d] %5lu, %2d, %2d, %d, %2d, %5s, %5s, %s\n\x00TIFFFieldWithTag\x00Warning, unknown tag 0x%x\x00TIFFFieldWithName\x00Warning, unknown tag %s\x00Tag %d\x00The value of field_readcount and field_writecount must be greater than or equal to -3 and not zero.\x00Field_name of %d.th allocation tag %d is NULL\x00ExtraSamples tag value is changing, but TransferFunction was read with a different value. Canceling it\x00TIFFSetField\x00%s: Invalid InkNames value; no null at given buffer end location %u, after %u ink\x00SamplesPerPixel tag value is changing, but SMinSampleValue tag was read with a different value. Canceling it\x00SamplesPerPixel tag value is changing, but SMaxSampleValue tag was read with a different value. Canceling it\x00SamplesPerPixel tag value is changing, but TransferFunction was read with a different value. Canceling it\x00Nonstandard tile width %u, convert file\x00Nonstandard tile length %u, convert file\x00%s: Sorry, cannot nest SubIFDs\x00Warning %s; Tag %s:\n  Value %u of NumberOfInks is different from the number of inks %u.\n  -> NumberOfInks value adapted to %u\x00Warning %s; Tag %s:\n  Value %u of NumberOfInks is different from the SamplesPerPixel value %u\x00Error %s; Tag %s:\n  It is not possible to set the value %u for NumberOfInks\n  which is different from the number of inks in the InkNames tag (%u)\x00pseudo-\x00%s: Ignored %stag \"%s\" (not supported by libtiff)\x00%s: Invalid %stag \"%s\" (not supported by codec)\x00%s: Failed to allocate space for list of custom values\x00%s: Bad field type %d for \"%s\"\x00%s: Too long string value for \"%s\". Maximum supported is 2147483647 bytes\x00%s: Null count for \"%s\" (type %d, writecount %d, passcount %d)\x00custom tag binary object\x00%s: Bad LONG8 value %llu at %d. array position for \"%s\" tag %d in ClassicTIFF. Tag won't be written to file\x00%s: Bad SLONG8 value %lli at %d. array position for \"%s\" tag %d in ClassicTIFF. Tag won't be written to file\x00%s: Bad LONG8 or IFD8 value %llu for \"%s\" tag %d in ClassicTIFF. Tag won't be written to file\x00%s: Bad SLONG8 value %lli for \"%s\" tag %d in ClassicTIFF. Tag won't be written to file\x00Rational2Double: .set_field_type in not 4 but %d\x00%s: Bad value %u for \"%s\" tag\x00%s: Bad value %f for \"%s\" tag\x00%s: Unknown %stag %u\x00%s: Cannot modify tag \"%s\" while writing\x00_TIFFVGetField\x00Starting directory %u at offset 0x%llx (%llu) might cause an IFD loop\x00%s:%d: %s: Error fetching directory count\x00./../compat/libtiff/libtiff/tif_dir.c\x00Error fetching directory link\x00Sanity check on directory count failed\x00%s: Error fetching directory link\x00the next directory %u at offset 0x%llx (%llu) might be an IFD loop. Treating directory %d as last directory\x00Can not unlink directory in read-only file\x00For TIFFUnlinkDirectory() first directory starts with number 1 and not 0\x00Directory %u does not exist\x00Error writing directory link\x00TIFFReadDirEntryArray\x00ReadDirEntryArray\x00Requested memory size for tag %d (0x%x) %u is greater than filesize %llu. Memory not allocated, tag not read\x00Incorrect count for \"%s\"\x00Incompatible type for \"%s\"\x00IO error during reading of \"%s\"\x00Incorrect value for \"%s\"\x00Cannot handle different values per sample for \"%s\"\x00Sanity check on size of \"%s\" value failed\x00Out of memory reading of \"%s\"\x00Incorrect count for \"%s\"; tag ignored\x00Incompatible type for \"%s\"; tag ignored\x00IO error during reading of \"%s\"; tag ignored\x00Incorrect value for \"%s\"; tag ignored\x00Cannot handle different values per sample for \"%s\"; tag ignored\x00Sanity check on size of \"%s\" value failed; tag ignored\x00Out of memory reading of \"%s\"; tag ignored\x00EvaluateIFDdatasizeReading\x00Too large IFD data size\x00Failed to read directory at offset %llu\x00Failed to allocate memory for counting IFD data size at reading\x00Unknown field with tag %u (0x%x) encountered\x00Registering anonymous field with tag %u (0x%x) failed\x00Planarconfig tag value assumed incorrect, assuming data is contig instead of chunky\x00unknown tagname\x00Invalid data type for tag %s\x00Ignoring %s since BitsPerSample tag not found\x00Ignoring %s because BitsPerSample=%u>24\x00Photometric tag is missing, assuming data is YCbCr\x00Photometric tag value assumed incorrect, assuming data is YCbCr instead of RGB\x00BitsPerSample tag is missing, assuming 8 bits per sample\x00SamplesPerPixel tag is missing, assuming correct SamplesPerPixel value is 3\x00SamplesPerPixel tag is missing, applying correct SamplesPerPixel value of 3\x00tiles\x00strips\x00Cannot handle zero number of %s\x00Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.\x00Failed to allocate memory for temporary new sampleinfo array (%u 16 bit elements)\x00Colormap\x00TIFF directory is missing required \"StripByteCounts\" field, calculating from imagelength\x00Bogus \"StripByteCounts\" field, ignoring and calculating from imagelength\x00Wrong \"StripByteCounts\" field, ignoring and calculating from imagelength\x00Cannot handle zero scanline size\x00Cannot handle zero tile size\x00Cannot handle zero strip size\x00Invalid TIFF directory; tags are not sorted in ascending order\x00Failed to read custom directory at offset %llu\x00Wrong data type %u for \"%s\"; tag ignored\x00Requested memory size for StripByteCounts of %llu is greater than filesize %llu. Memory not allocated\x00for \"StripByteCounts\" array\x00Cannot determine size of unknown tag type %u\x00TIFF directory is missing required \"%s\" field\x00_TIFFCheckDirNumberAndOffset\x00Not enough memory\x00TIFF directory %d has IFD looping to directory %u at offset 0x%llx (%llu)\x00Insertion in tif_map_dir_offset_to_number failed\x00Insertion in tif_map_dir_number_to_offset failed\x00Cannot handle more than %u TIFF directories\x00malloc(sizeof(TIFFOffsetAndDirNumber)) failed\x00_TIFFRemoveEntryFromDirectoryListByOffset\x00Unexpectedly tif_map_dir_number_to_offset is missing but tif_map_dir_offset_to_number exists.\x00incorrect count for field \"%s\" (%llu, expecting %u); tag ignored\x00incorrect count for field \"%s\" (%llu, expecting %u); tag trimmed\x00%s: Seek error accessing TIFF directory\x00%s: Can not read TIFF directory count\x00Sanity check on directory count failed, this is probably not a valid IFD offset\x00to read TIFF directory\x00%.100s: Can not read TIFF directory\x00Can not read TIFF directory count\x00Sanity check on directory count failed, zero tag directories not supported\x00Requested memory size for TIFF directory of %llu is greater than filesize %llu. Memory not allocated, TIFF directory not read\x00Can not read TIFF directory\x00TIFFFetchNormalTag\x00No definition found for tag %u\x00Defined set_field_type of custom tag %u (%s) is TIFF_SETGET_UNDEFINED and thus tag is not read from file\x00ASCII value for tag \"%s\" contains null byte in value; value incorrectly truncated during reading due to implementation limitations\x00ASCII value for tag \"%s\" does not end in null byte. Forcing it to be null\x00incorrect count for field \"%s\", expected 2, got %llu\x00incorrect count for field \"%s\", expected %d, got %llu\x00ASCII value for ASCII array tag \"%s\" does not end in null byte. Forcing it to be null\x00LIBTIFF_STRILE_ARRAY_MAX_RESIZE_COUNT\x00Requested memory size for StripArray of %llu is greater than filesize %llu. Memory not allocated\x00for strip array\x00allocChoppedUpStripArrays\x00Requested memory size for StripByteCount and StripOffsets %llu is greater than filesize %llu. Memory not allocated\x00for chopped \"StripByteCounts\" array\x00for chopped \"StripOffsets\" array\x00Invalid type for [Strip|Tile][Offset/ByteCount] tag\x00Cannot read offset/size for strile %d\x00Cannot read offset/size for strile around ~%d\x00File too short\x00Cannot allocate strip offset and bytecount arrays\x00File opened in read-only mode\x00Directory has already been written\x00Error updating TIFF header\x00tif->tif_diroff exceeds 32 bit range allowed for Classic TIFF\x00Error fetching directory count\x00Sanity check on tag count failed, likely corrupt TIFF\x00Error post-encoding before directory write\x00Error flushing data before directory write\x00Creating TIFF with legacy Deflate codec identifier, COMPRESSION_ADOBE_DEFLATE is more widely supported\x00unknown\x00Cannot write tag %u (%s)\x00TIFFLib: _TIFFWriteDirectorySec()\x00Rational2Double: .set_field_type is not 4 but %d\x00Maximum TIFF file size exceeded\x00Cannot find SubIFD tag\x00IO error writing directory at seek to offset\x00IO error writing directory\x00tif_curdircount is TIFF_NON_EXISTENT_DIR_NUMBER, not expected !! Line %d\x00Attempt to write unsigned long value %llu larger than 0xFFFFFFFF for tag %d in Classic TIFF file. TIFF file writing aborted\x00Attempt to write signed long value %lli larger than 0x7FFFFFFF (2147483647) for tag %d in Classic TIFF file. TIFF writing to file aborted\x00Attempt to write signed long value %lli smaller than 0x80000000 (-2147483648) for tag %d in Classic TIFF file. TIFF writing to file aborted\x00Attempt to write value larger than 0xFFFFFFFF in LONG array.\x00Attempt to write value larger than 0xFFFF in SHORT array.\x00Attempt to write value larger than 0xFFFFFFFF in Classic TIFF file.\x00Too few TransferFunctions provided. Tag not written to file\x00Illegal value for SubIFD tag\x00TIFFWriteDirectoryTagCheckedLong8Array\x00LONG8 not allowed for ClassicTIFF\x00TIFFWriteDirectoryTagCheckedSlong8Array\x00SLONG8 not allowed for ClassicTIFF\x00Negative value is illegal\x00Not-a-number value is illegal\x00TIFFLib: DoubleToRational()\x00 Negative Value for Unsigned Rational given.\x00 Num or Denom exceeds ULONG: val=%14.6f, num=%12llu, denom=%12llu | num2=%12llu, denom2=%12llu\x00TIFFLib: DoubleToSrational()\x00 Num or Denom exceeds LONG: val=%14.6f, num=%12llu, denom=%12llu | num2=%12llu, denom2=%12llu\x00IO error writing tag data\x00libtiff does not allow writing more than 2147483647 bytes in a tag\x00Error writing SubIFD directory link\x00Error writing TIFF header\x00Memory mapped files not currently supported for this operation.\x00Attempt to reset field on directory not already on disk.\x00%s: Can not read TIFF directory entry.\x00%s: Could not find tag %u.\x00for field buffer.\x00Value exceeds 32bit range of output type.\x00Value exceeds 16bit range of output type.\x00Unhandled type conversion.\x00%s: Can not write TIFF directory entry.\x00Not enough data for scanline %u, expected a request for at most %d bytes, got a request for %d bytes\x00Bad code word at line %u of %s %u (x %u)\x00Uncompressed data (not supported) at line %u of %s %u (x %u)\x00Premature EOL\x00Line length mismatch\x00%s at line %u of %s %u (got %u, expected %u)\x00Premature EOF at line %u of %s %u (x %u)\x00Fractional scanlines cannot be read\x00End of file has already been reached %d times within that strip\x00Buffer overflow at line %u of %s %u\x00Bits/sample must be 1 for Group 3/4 encoding/decoding\x00Inconsistent number of bytes per row : rowbytes=%lld rowpixels=%u\x00Row pixels integer overflow (rowpixels %u)\x00for Group 3/4 run arrays\x00No space for Group 3/4 reference line\x00Fractional scanlines cannot be written\x00FaxMode\x00FaxFillFunc\x00BadFaxLines\x00CleanFaxData\x00ConsecutiveBadFaxLines\x00Group3Options\x00Group4Options\x00 \x00  Group 4 Options:\x00%suncompressed data\x00  Group 3 Options:\x00%s2-d encoding\x00+\x00%sEOL padding\x00 (%u = 0x%x)\n\x00  Fax Data:\x00 clean\x00 receiver regenerated\x00 uncorrected errors\x00  Bad Fax Lines: %u\n\x00  Consecutive Bad Fax Lines: %u\n\x00InitCCITTFax3\x00Merging common CCITT Fax codec-specific tags failed\x00No space for state block\x00TIFFInitCCITTFax3\x00Merging CCITT Fax 3 codec-specific tags failed\x00Buffer overrun detected : %d bytes available, %d bits needed\x00TIFFInitCCITTFax4\x00Merging CCITT Fax 4 codec-specific tags failed\x00Directory has not yet been written\x00Directory has changes other than the strile arrays. TIFFRewriteDirectory() should be called instead\x00Function not called together with TIFFDeferStrileArrayWriting()\x00tifftcl\x004.7.0\x00Sorry, requested compression method is not configured\x00Sorry, can not handle images with %u-bit samples\x00Sorry, can not handle images with IEEE floating-point samples\x00Missing needed %s tag\x00Sorry, can not handle contiguous data with %s=%u, and %s=%u and Bits/Sample=%u\x00Samples/pixel\x00Sorry, can not handle RGB image with %s=%d\x00Color channels\x00Sorry, can not handle separated image with %s=%d\x00Sorry, can not handle separated image with %s=%u\x00Sorry, LogL data must have %s=%d\x00Sorry, LogLuv data must have %s=%d or %d\x00Sorry, can not handle LogLuv images with %s=%u\x00Planarconfiguration\x00Sorry, can not handle image with %s=%u, %s=%d\x00colorchannels\x00Sorry, can not handle image with %s=%u, %s=%d and %s=%u\x00Bits/sample\x00Sorry, can not handle image with %s=%u\x00Missing required \"Colormap\" tag\x00Out of memory for colormap copy\x00Sorry, can not handle image\x00No \"get\" routine setup\x00No \"put\" routine setupl; probably can not handle image format\x00%s\x00No space for tile buffer\x00unsupported tile size (too wide)\x00tile width or height is zero\x00gtTileSeparate\x00Invalid vertical YCbCr subsampling\x00Width overflow\x00rowsperstrip is zero\x00Integer overflow in gtStripContig\x00gtStripSeparate\x00Integer overflow in gtStripSeparate\x00No space for YCbCr->RGB conversion state\x00Invalid values for YCbCrCoefficients tag\x00Invalid values for ReferenceBlackWhite tag\x00Invalid value for WhitePoint tag.\x00No space for CIE L*a*b*->RGB conversion state.\x00Failed to initialize CIE L*a*b*->RGB conversion state.\x00No space for B&W mapping table\x00No space for photometric conversion table\x00No space for Palette mapping table\x00Assuming 8-bit colormap\x00Can't use TIFFReadRGBAStrip() with tiled file.\x00Row passed to TIFFReadRGBAStrip() must be first in a strip.\x00Invalid row passed to TIFFReadRGBAStrip().\x00Can't use TIFFReadRGBATile() with striped file.\x00tile_xsize or tile_ysize is zero\x00Row/col passed to TIFFReadRGBATile() must be topleft corner of a tile.\x00Invalid row/col passed to TIFFReadRGBATile().\x00Translation buffer too short\x00Not enough data at row %u (short %d pixels)\x00Sorry, can not handle LogL image with %s=%u\x00No support for converting user data format to LogL\x00No space for SGILog translation buffer\x00SGILog compression cannot handle non-contiguous data\x00No support for converting user data format to LogLuv\x00Inappropriate photometric interpretation %u for SGILog compression; %s\x00must be either LogLUV or LogL\x00Y, L\x00XYZ, Luv\x00SGILog compression supported only for %s, or raw data\x00Unknown data format %d for LogLuv compression\x00Unknown encoding %d for LogLuv compression\x00SGILogDataFmt\x00SGILogEncode\x00Merging SGILog codec-specific tags failed\x00%s: No space for LogLuv state block\x00No space for LZW state block\x00No space for LZW code table\x00Old-style LZW codes, convert file\x00LZWDecode: Scanline %u cannot be read due to previous error\x00Not enough data at scanline %u (short %llu bytes)\x00LZWDecode: Strip %u not terminated with EOI code\x00Using code not yet in table\x00LZWDecode: Corrupted LZW table at scanline %u\x00Corrupted LZW table at scanline %u\x00Wrong length of decoded string: data probably corrupted at scanline %u\x00No space for LZW hash table\x00Invalid data for scanline %u\x00Not enough data for scanline %u\x00Unsupported BitsPerSample = %u\x00\"%s\": Bad mode\x00Memory allocation of %llu bytes is beyond the %llu byte limit defined in open options\x00Cumulated memory allocation of %llu + %llu bytes is beyond the %llu cumulated byte limit defined in open options\x00_TIFFmallocExt\x00_TIFFcallocExt\x00_TIFFreallocExt\x00%s: Memory allocation of %llu bytes is beyond the %llu byte limit defined in open options\x00%s: Memory allocation of %llu bytes is beyond the %llu cumulated byte limit defined in open options\x00%s: Out of memory (TIFF structure)\x00One of the client procedures is NULL pointer.\x00H(ost) mode is deprecated. Since libtiff 4.5.1, it is an alias of 'B' / FILLORDER_MSB2LSB.\x00Cannot read TIFF header\x00Not a TIFF or MDI file, bad magic number %u (0x%x)\x00Not a TIFF file, bad version number %u (0x%x)\x00Not a TIFF file, bad BigTIFF offsetsize %u (0x%x)\x00Not a TIFF file, bad BigTIFF unused %u (0x%x)\x00Discarding %d bytes to avoid buffer overrun\x00Terminating PackBitsDecode due to lack of data.\x00Horizontal differencing \"Predictor\" not supported with %u-bit samples\x00Floating point \"Predictor\" not supported with %u data format\x00Floating point \"Predictor\" not supported with %u-bit samples\x00\"Predictor\" value %d not supported\x00horAcc8\x00(cc%stride)!=0\x00horAcc16\x00cc%(2*stride))!=0\x00horAcc32\x00cc%(4*stride))!=0\x00horAcc64\x00cc%(8*stride))!=0\x00fpAcc\x00cc%(bps*stride))!=0\x00PredictorDecodeTile\x00occ0%rowsize != 0\x00horDiff8\x00(cc%(2*stride))!=0\x00horDiff32\x00(cc%(4*stride))!=0\x00horDiff64\x00(cc%(8*stride))!=0\x00fpDiff\x00(cc%(bps*stride))!=0\x00Out of memory allocating %lld byte temp buffer.\x00PredictorEncodeTile\x00(cc0%rowsize)!=0\x00Predictor\x00  Predictor: \x00none \x00horizontal differencing \x00floating point predictor \x00%d (0x%x)\n\x00TIFFPredictorInit\x00Merging Predictor codec-specific tags failed\x00min-is-white\x00min-is-black\x00RGB color\x00palette color (RGB from colormap)\x00transparency mask\x00separated\x00YCbCr\x007 (0x7)\x00CIE L*a*b*\x00ICC L*a*b*\x00ITU L*a*b*\x000 (0x0)\x00row 0 top, col 0 lhs\x00row 0 top, col 0 rhs\x00row 0 bottom, col 0 rhs\x00row 0 bottom, col 0 lhs\x00row 0 lhs, col 0 top\x00row 0 rhs, col 0 top\x00row 0 rhs, col 0 bottom\x00row 0 lhs, col 0 bottom\x00GDAL Metadata\x00GDAL NoDataValue\x00  %s: \x000x%x\x00%lf\x00%f\x00%llu\x00%lld\x000x%llx\x00<unsupported data type in TIFFPrint>\x00,\x00  Ink Set: \x00CMYK\n\x00%u (0x%x)\n\x00  Dot Range: %u-%u\n\x00  White Point: %g-%g\n\x00  XMLPacket (XMP Metadata):\n\x00  RichTIFFIPTC Data: <present>, %u bytes\n\x00  Photoshop Data: <present>, %u bytes\n\x00  ICC Profile: <present>, %u bytes\n\x00  Sample to Nits conversion factor: %.4e\n\x00TIFF Directory at offset 0x%llx (%llu)\n\x00  Subfile Type:\x00%sreduced-resolution image\x00/\x00%smulti-page document\x00%stransparency mask\x00  Image Width: %u Image Length: %u\x00 Image Depth: %u\x00  Tile Width: %u Tile Length: %u\x00 Tile Depth: %u\x00  Resolution: %g, %g\x00 (unitless)\x00 pixels/inch\x00 pixels/cm\x00 (unit %u = 0x%x)\x00  Position: %g, %g\n\x00  Bits/Sample: %u\n\x00  Sample Format: \x00void\n\x00signed integer\n\x00unsigned integer\n\x00IEEE floating point\n\x00complex signed integer\n\x00complex IEEE floating point\n\x00  Compression Scheme: \x00  Photometric Interpretation: \x00CIE Log2(L)\n\x00CIE Log2(L) (u',v')\n\x00  Extra Samples: %u<\x00%sunspecified\x00%sassoc-alpha\x00%sunassoc-alpha\x00%s%u (0x%x)\x00, \x00>\n\x00  Ink Names: \x00  NumberOfInks: %d\n\x00  Thresholding: \x00bilevel art scan\n\x00halftone or dithered scan\n\x00error diffused\n\x00  FillOrder: \x00msb-to-lsb\n\x00lsb-to-msb\n\x00  YCbCr Subsampling: %u, %u\n\x00  YCbCr Positioning: \x00centered\n\x00cosited\n\x00  Halftone Hints: light %u dark %u\n\x00  Orientation: \x00  Samples/Pixel: %x\n\x00  Rows/Strip: \x00(infinite)\n\x00%u\n\x00  Min Sample Value: %u\n\x00  Max Sample Value: %u\n\x00  SMin Sample Value:\x00 %g\x00  SMax Sample Value:\x00  Planar Configuration: \x00single image plane\n\x00separate image planes\n\x00  Page Number: %u-%u\n\x00  Color Map: \x00   %5ld: %5u %5u %5u\n\x00(present)\n\x00  Reference Black/White:\n\x00    %2d: %5g %5g\n\x00  Transfer Function: \x00    %2ld: %5u\x00 %5u\x00  SubIFD Offsets:\x00 %5llu\x00Tiles\x00Strips\x00  %u %s:\n\x00    %3u: [%8llu, %8llu]\n\x00\tt\bb\rr\nn\vv\x00\\%c\x00\\%03o\x00  %s: \"\x00\"\n\x00Chunk size requested is larger than file size.\x00Invalid buffer size\x00No space for data buffer at scanline %u\x00Read error at scanline %u; got %d bytes, expected %d\x00Read error at row %u, col %u, tile %u; got %d bytes, expected %d\x00Data buffer too small to hold part of strip %d\x00Seek error at scanline %u, strip %d\x00%u: Row out of range, max %u\x00%u: Sample out of range, max %u\x00%u: Strip out of range, max %u\x00No space for strip buffer\x00Seek error at scanline %u, strip %u\x00Read error at scanline %u, strip %u; got %d bytes, expected %d\x00Seek error at row %u, col %u, tile %u\x00Compression scheme does not support access to raw uncompressed data\x00Invalid strip byte count %llu, strip %u\x00Too large strip byte count %llu, strip %u. Limiting to %llu\x00Read error on strip %u; got %llu bytes, expected %llu\x00Data buffer too small to hold strip %u\x00%u: Tile out of range, max %u\x00Invalid tile byte count for tile %u. Expected %llu, got %llu\x00Likely invalid tile byte count for tile %u. Uncompressed tile size is %llu, compressed one is %llu\x00Read error at row %u, col %u; got %d bytes, expected %d\x00%llu: Invalid tile byte count, tile %u\x00Too large tile byte count %llu, tile %u. Limiting to %llu\x00Data buffer too small to hold tile %u\x00Zero tilewidth\x00Zero tiles\x00File not open for reading\x00Can not read tiles from a striped image\x00Can not read scanlines from a tiled image\x00Cannot compute strip: RowsPerStrip is zero\x00%lu: Sample out of range, max %lu\x00TIFFNumberOfStrips\x00RowsPerStrip is zero\x00Invalid td_samplesperpixel value\x00Invalid YCbCr subsampling (%dx%d)\x00%llu: Invalid strip byte count, strip %lu\x00Invalid YCbCr subsampling\x00Computed scanline size is zero\x00Wrong bitspersample value (%d), Thunder decoder only supports 4bits per sample.\x00Not enough\x00Too much\x00%s data at scanline %lu (%llu != %llu)\x00%lu: Col out of range, max %lu\x00%lu: Row out of range, max %lu\x00%lu: Depth out of range, max %lu\x00TIFFNumberOfTiles\x00Tile length is zero\x00Tile width is zero\x00TIFFTileRowSize\x00Samples per pixel is zero\x00Computed tile row size is zero\x00%s: %s\x00%s: Cannot open\x00%s: \x00Warning, \x00.\n\x00Can not change \"ImageLength\" when using separate planes\x00Zero strips per image\x00Can not grow image by strips when using separate planes\x00Tile %lu out of range, max %lu\x00TIFFSetupStrips\x00Too large Strip/Tile Offsets/ByteCounts arrays\x00for \"StripOffsets\" array\x00File not open for writing\x00Can not write tiles to a striped image\x00Can not write scanlines to a tiled image\x00Must set \"ImageWidth\" before writing data\x00No space for %s arrays\x00No space for output buffer\x00No space to expand strip arrays\x00Seek error at scanline %lu\x00Seek error\x00Cannot read\x00Cannot write\x00Write error at scanline %lu\x00pcx\x00img::pcx\x00\tSize in pixel     : %d x %d\n\x00\tDots per inch     : %d x %d\n\x00\tNumber of channels: %d\n\x00\tBits per pixel    : %d\n\x00\tBytes per line    : %d\n\x00yes\x00no\x00\tRLE compression   : %s\n\x00Unexpected end-of-file while scanline %d\x00Unexpected end-of-file while reading colormap\x00-compression\x00rle\x00Invalid compression mode \"%s\": must be none or rle.\x00Format (4 channels, 1 bit per channel) \x00is not supported yet.\x00Image has invalid channel/bpp combination: (%d, %d)\x00Can't write PCX header.\x00Can't write %d bytes to image file.\x00pixmap\x00-data\x00-file\x00Unable to allocate memory for PixmapMaster.\x00must specify one of -data or -file\x00can't get image from a file in a\x00 safe interpreter\x00TkimgXpmGetData(): -data and -file are all NULL\x00File format error\x00/* XPM\x00r\x00Unable to allocate memory for command buffer.\x00: \x00Unable to allocate memory for ColorStruct.\x00Unable to allocate memory for color string.\x00Unable to allocate memory for color name.\x00black\x00wrong # args: should be \"\x00 option ?arg arg ...?\"\x00cget\x00 cget option\"\x00configure\x00refcount\x00bad option \"\x00\": must be cget, configure or refcount\x00Unable to allocate memory for PixmapInstance.\x00tried to delete pixmap image when instances still exist\x00img::pixmap\x00png\x00img::png\x00\tDots per inch   : %.0f x %.0f\n\x00\tNum channels    : %d\n\x00\tBits per channel: %d\n\x00\tFile gamma      : %s\n\x00\tFile gamma      : %f\n\x00\tTags:\n\x00\t  %s: %s\n\x00-alpha\x00-withalpha\x00-matte\x00-tag\x00Invalid alpha value \"%s\": must be a double value greater or equal to zero.\x00Invalid withalpha mode \"%s\": must be 1 or 0, on or off, true or false.\x00Maximum number of tags (10) exceeded.\x00No value specified for key \"%s\".\x00ppm\x00img::ppm\x00\tMaximum value     : %d\n\x00\tGamma correction  : %f\n\x00\tMinimum map value : %f\n\x00\tMaximum map value : %f\n\x00TopDown\x00BottomUp\x00\tVertical encoding : %s\n\x00Yes\x00No\x00\tAscii format      : %s\n\x00\tHost byte order   : %s\n\x00cannot read next ASCII value\x00-scanorder\x00-ascii\x00Invalid scanline mode \"%s\": must be TopDown or BottomUp.\x00Invalid ascii mode \"%s\": must be 1 or 0, on or off, true or false.\x00couldn't read PPM header from file \"\x00PPM image file \"\x00\" has bad maximum intensity value \x00%d\n\x00P%d\n%d %d\n255\n\x00Error writing \"\x00P6 \x00P3 \x00P5 \x00P2 \x00%d %d %d\x00ps\x00pdf\x00img::ps\x00  Page            : %d\n\x00  Size in pixel   : %d x %d\n\x00  Zoom            : %.2f x %.2f\n\x00  Ghostscript call:\x00 %s\x00-zoom\x00-gs\x00gs\x00Invalid x zoom value \"%s\": must be a double value greater than zero.\x00Invalid y zoom value \"%s\": must be a double value greater than zero.\x00%!PS-Adobe-\x00%B\x00oundingBox:\x00-r%dx%d\x00-sOutputFile=\x00-dFirstPage=%d -dLastPage=%d\x00%%BoundingBox:\x00-g%dx%d\x00-sDEVICE=ppmraw\x00-q\x00-dNOPAUSE\x00-\x00\nquit\n\x00gs error: \"\x00%PDF-\x00raw\x00img::raw\x00byte\x00\tPixel type        : %s\n\x00\tVertical encoding  : %s\n\x00\tHost byte order    : %s\n\x00\tFile byte order    : %s\n\x00\tMapping mode       : %s\n\x00\tGamma correction  : %lf\n\x00\tMinimum map value : %lf\n\x00\tMaximum map value : %lf\n\x00\tSaturation        : %lf\n\x00\tCutOff            : %lf%%\n\x00RAW handler: Error reading header line\n\x00Magic=%s\n\x00Unable to parse header field Magic\n\x00RAW\x00Invalid value for header field Magic:\x00Must be \"RAW\"\n\x00Width=%d\n\x00Unable to parse header field Width\n\x00Height=%d\n\x00Unable to parse header field Height\n\x00NumChan=%d\n\x00Unable to parse header field NumChan\n\x00Invalid value for header field NumChan:\x00Must be 1 or 3\n\x00ByteOrder=%s\n\x00Unable to parse header field ByteOrder\n\x00Invalid value for header field ByteOrder:\x00Must be \x00 or \x00ScanOrder=%s\n\x00Unable to parse header field ScanOrder\n\x00Invalid value for header field ScanOrder:\x00PixelType=%s\n\x00Unable to parse header field PixelType\n\x00, short\x00-useheader\x00-width\x00-height\x00-nchan\x00-byteorder\x00-pixeltype\x00-skipbytes\x00-uuencode\x00-nomap\x00scanorder\x00Invalid useheader mode \"%s\": must be 1 or 0, on or off, true or false.\x00Invalid image width value \"%s\": must be an integer value greater than zero.\x00Invalid image height value \"%s\": must be an integer value greater than zero.\x00Invalid number of channels \"%s\": must be 1, 2, 3 or 4.\x00Invalid byteorder mode \"%s\": must be Intel or Motorola.\x00Invalid scanorder mode \"%s\": must be TopDown or BottomUp.\x00Invalid pixeltype mode \"%s\": must be double, float, int, short or byte.\x00Invalid nomap mode \"%s\": must be 1 or 0, on or off, true or false.\x00Invalid skipbytes value \"%s\": must be an integer value greater or equal to zero.\x00sgi\x00img::sgi\x00Read/Write mode not supported.\x00no name\x00Error writing image header.\x00Error reading image header.\x00Bad magic number in image header.\x00Error allocating image rows.\x00Error reading rowstart.\x00Error allocating temporary buffer.\x00Error writing rowstart.\x00Row number out of range\x00Invalid image dimension.\x00Invalid image type.\x00Invalid bytes per pixel.\x00\tBytes per pixel   : %d\n\x00\tCompression       : %s\n\x00Error open output file\x00Invalid number of channels: %d\x00sun\x00img::sun\x00\tDepth of pixels : %d\n\x00RLE\x00\tCompression     : %s\n\x00\tColormap type   : %d\n\x00Can't allocate memory of size %d\x00Unexpected EOF while reading scanline %d\x00Cannot read image data\x00Unknown Sun Raster type: %d\x00Unable to read color map\x00Image has invalid pixel depth: %d\x00Can't write %d bytes to image file\x00tga\x00img::tga\x00Unexpected end of file\x00\tSize in pixel      : %d x %d\n\x00\tNumber of channels : %d\n\x00\tCompression        : %s\n\x00TopBottom\x00BottomTop\x00LeftRight\x00RightLeft\x00\tHorizontal encoding: %s\n\x00JPEGTables\x00JPEGLib\x00TIFFjpeg_progress_monitor\x00Scan number %d exceeds maximum scans (%d). This limit can be raised through the LIBTIFF_JPEG_MAX_ALLOWED_SCAN_NUMBER environment variable.\x00LIBTIFF_JPEG_MAX_ALLOWED_SCAN_NUMBER\x00TIFFjpeg_tables_dest\x00No space for JPEGTables\x00Unable to allocate memory for auto-correcting of subsampling values; auto-correcting skipped\x00Unable to auto-correct subsampling values, likely corrupt JPEG compressed data in first strip/tile; auto-correcting skipped\x00Subsampling values inside JPEG compressed data have no TIFF equivalent, auto-correction of TIFF subsampling values failed\x00Auto-corrected former TIFF subsampling values [%u,%u] to match subsampling values inside JPEG compressed data [%u,%u]\x00JPEGSetupDecode\x00Bogus JPEGTables field\x00Improper JPEG strip/tile size, expected %ux%u, got %ux%u\x00JPEG strip size exceeds expected dimensions, expected %ux%u, got %ux%u\x00JPEG strip/tile size exceeds expected dimensions, expected %ux%u, got %ux%u\x00Improper JPEG component count\x00Improper JPEG data precision\x00The JPEG strip/tile is encoded with progressive mode, which is normally not legal for JPEG-in-TIFF.\nlibtiff should be able to decode it, but it might cause compatibility issues with other readers\x00LIBTIFF_ALLOW_LARGE_LIBJPEG_MEM_ALLOC\x00Reading this image would require libjpeg to allocate at least %llu bytes. This is disabled since above the %ld threshold. You may override this restriction by defining the LIBTIFF_ALLOW_LARGE_LIBJPEG_MEM_ALLOC environment variable, or setting the JPEGMEM environment variable to a value greater or equal to '%lluM'\x00Improper JPEG sampling factors %d,%d\nApparently should be %u,%u.\x00Improper JPEG sampling factors\x00fractional scanline not read\x00TIFFReadScanline\x00scanline oriented access is not supported for downsampled JPEG compressed images, consider enabling TIFF_JPEGCOLORMODE as JPEGCOLORMODE_RGB.\x00JPEGDecodeRaw\x00application buffer not large enough for all data.\x00application buffer not large enough for all data, possible subsampling issue\x00mozjpeg library likely detected. Disable emission of Huffman tables in JpegTables tag, and use optimize_coding to avoid potential issues\x00Invalig horizontal/vertical sampling value\x00BitsPerSample %u not allowed for JPEG\x00PhotometricInterpretation %u not allowed for JPEG\x00JPEG tile height must be multiple of %u\x00JPEG tile width must be multiple of %u\x00RowsPerStrip must be multiple of %u for JPEG\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00Strip/tile too large for JPEG\x00fractional scanline discarded\x00JPEGEncode\x00Failed to allocate memory\x00  JPEG Tables: (%u bytes)\n\x00TIFFInitJPEG\x00Merging JPEG codec-specific tags failed\x00No space for JPEG state block\x00Failed to allocate memory for JPEG tables\x00tiff\x00img::tiff\x00\tDots per inch: %.0f x %.0f\n\x00Null count for\x00no image data for this index\x00Image size too large\x00Cannot allocate raster memory\x00deflate\x00logluv\x00lzw\x00packbits\x00pixarlog\x00Invalid compression mode \"%s\": must be deflate, jpeg, logluv, lzw, packbits, pixarlog or none.\x00smallendian\x00wl\x00littleendian\x00bigendian\x00network\x00Invalid byteorder \"%s\": must be bigendian, littleendian, network, smallendian or none.\x00PixarLog compression can't handle bits depth/data format combination (depth: %u)\x00(null)\x00ZLib cannot deal with buffers this size\x00%u bit input not supported in PixarLog\x00sp->stream.avail_out > sp->tbuf_size\x00Decoding error at scanline %u, %s\x00ZLib error: %s\x00Not enough data at scanline %u (short %u bytes)\x00stride %d is not a multiple of sample count, %d, data truncated.\x00Unsupported bits/sample: %u\x00PixarLog compression can't handle %u bit linear encodings\x00Too many input bytes provided\x00Encoder error: %s\x00Merging PixarLog codec-specific tags failed\x00No space for PixarLog state block\x00Decoding error at scanline %lu, %s\x00Not enough data at scanline %lu (short %llu bytes)\x00Invalid ZipQuality value. Should be in [-1,%d] range\x00Invalid DeflateCodec value.\x00DeflateCodec = DEFLATE_SUBCODEC_LIBDEFLATE unsupported in this build\x00Merging Deflate codec-specific tags failed\x00No space for ZIP state block\x00window\x00img::window\x00 Window \"\x00\" does not exist.\x00\" is not mapped.\x00Window \"\x00\" cannot be transformed into a pixmap (possibly obscured?)\x00xbm\x00img::xbm\x00-background\x00-foreground\x00Cannot read next word.\x00_width\x00_height\x00_x_hot\x00_y_hot\x00char\x00%c 0x%02x\x00};\x00,\n\x00xpm\x00img::xpm\x00Width and Height: %dx%d\n\x00Number of colors: %d\n\x00Byte size:        %d\n\x00couldn't read XPM header\x00XPM image file has dimension(s) <= 0\x00XPM image file has invalid byte size \x00(should be 1, 2, 3 or 4)\x00Unable to allocate memory for row data.\x00Unable to read color map.\x00Unable to read color definition.\x00/* XPM */\nstatic char * %s[] = {\n\x00\"%d %d %d %d\",\n\x00    \x00\"%s s None c None\",\n\x00\"%s c #%02x%02x%02x\",\n\x00\"};\x00\",\n\x00<fd:%d>\x00%s%s%s\x00unexpected end of file\x00internal error: inflate stream corrupt\x00compressed data error\x00request does not fit in an int\x00request does not fit in a size_t\x00out of room to push characters\x00internal error: deflate stream corrupt\x00requested length does not fit in int\x00string length does not fit in int\x00invalid block type\x00invalid stored block lengths\x00too many length or distance symbols\x00invalid code lengths set\x00invalid bit length repeat\x00invalid code -- missing end-of-block\x00invalid literal/lengths set\x00invalid distances set\x00invalid literal/length code\x00invalid distance code\x00invalid distance too far back\x00incorrect header check\x00unknown compression method\x00invalid window size\x00unknown header flags set\x00header crc mismatch\x00incorrect data check\x00incorrect length check\x00zlibtcl\x00need dictionary\x00stream end\x00file error\x00stream error\x00data error\x00buffer error\x00incompatible version\x00tcl\x00Tcl\x00interpreter uses an incompatible stubs mechanism\x00tk\x00Tk\x00missing stub table pointer\x00Error loading \x00 (requested version \x00, actual version \x00): \x00"
+var __ccgo_ts1 = "tkimg_Read: Invalid stream state %d\x00tkimg_Write: Invalid stream state %d\x00-buffersize\x00131072\x00-translation\x00binary\x00TMPDIR\x00/tmp\x00%06d\x00/Img\x00\x01\x02\x00\tMinimum pixel values :\x00 %u\x00\n\x00\tMaximum pixel values :\x00 %f\x00 %lf\x00agc globalMin %lf\n\x00agc globalMax %lf\n\x00agc histogram %3d %5d\n\x00agc histostat %d %d\n\x00agc lut %3d %.3f\n\x00agc cutOff %lf\n\x00agc lutMinInd %d\n\x00agc lutMaxInd %d\n\x00agc lutMin %lf\n\x00agc lutMax %lf\n\x008.6-\x00img::base\x002.0.1\x00::tcl::build-info\x00::tkimg::build-info\x002.0.1+941.gcc-1202\x00Invalid resolution value \"%s\"\x00TK\x00VALUE\x00SCREEN_DISTANCE\x00DPI\x00aspect\x00numpages\x00bmp\x008.7-\x00img::bmp\x00%s %s\n\x00\tSize in pixel   : %d x %d\n\x00\tDots per inch   : %d x %d\n\x00\tBits per pixel  : %d\n\x00-verbose\x00-resolution\x00-xresolution\x00-yresolution\x00format option\x00No value specified for option \"%s\".\x00Invalid verbose mode \"%s\": must be 1 or 0, on or off, true or false.\x00 specified for x resolution.\x00 specified for y resolution.\x00InlineData\x00w\x00BM\x00Reading image:\x00Unable to allocate memory for image data.\x00Unable to read pixel row.\x00Color index exceeds color map size\x00%d\x00-bits BMP file not (yet) supported\x00RLE compression not supported for \x00-bit pixel values\x00Unexpected EOF\x00Decoding inconsistency\x00\x00\x00\x00\x00Saving image:\x00dted\x00img::dted\x00%s\n\x00\tLongitude of origin  : %.8s\n\x00\tLatitude of origin   : %.8s\n\x00\tEast-West interval   : %.4s\n\x00\tNorth-South interval : %.4s\n\x00\tVertical accuracy    : %.4s\n\x00\tSecurity Code        : %.3s\n\x00\tDTED level           : %.5s\n\x00\tNumber of rows       : %.4s\n\x00\tNumber of columns    : %.4s\n\x00\tCell coverage        : %.2s\n\x00\tGamma correction     : %f\n\x00\tMinimum map value    : %d\n\x00\tMaximum map value    : %d\n\x00Intel\x00Motorola\x00\tHost byte order      : %s\n\x00UHL\x00Error reading column header.\x00Invalid column recognition sentinel %d.\x00Error reading elevation data.\x00Error reading checksum.\x00DTED Checksum Error (0x%08x vs. 0x%08x).\x00 %d\x00-min\x00-max\x00-gamma\x00No write functionality available.\x00Invalid minimum map value \"%s\": must be a short value.\x00Invalid maximum map value \"%s\": must be a short value.\x00Invalid gamma value \"%s\": must be a double value greater or equal to zero.\x00%04d\x00Width or height are negative\x00Writing not supported for format %s\x00flir\x00img::flir\x00\tSize in pixel    : %d x %d\n\x00double\x00float\x00int\x00short\x00Unknown\x00\tPixel type       : %s\n\x00none\x00minmax\x00agc\x00\tMapping mode     : %s\n\x00\tGamma correction : %f\n\x00\tMinimum map value: %f\n\x00\tMaximum map value: %f\n\x00\tSaturation       : %f\n\x00\tCutOff           : %f%%\n\x00FPF Public Image Format\x00Invalid value for header field FPF_ID:\x00Must be \"FPF Public Image Format\"\n\x00Invalid value for header field Width:\x00Must be greater than zero\n\x00Invalid value for header field Height:\x00Invalid value for header field PixelType:\x00Must be 0, 1, 2 or 3\x00-map\x00-saturation\x00-cutoff\x00-printagc\x00Invalid minimum map value \"%s\": must be a double value.\x00Invalid maximum map value \"%s\": must be a double value.\x00Invalid mapping mode \"%s\": must be none, minmax or agc.\x00Invalid saturation value \"%s\": must be a double value.\x00Invalid cutoff value \"%s\": must be a double value greater or equal to zero.\x00Invalid printagc mode \"%s\": must be 1 or 0, on or off, true or false.\x00Invalid min and max values: Maximum must be grater than minimum.\x00Invalid value for pixel type.\x00Only short, int, float and double values supported.\n\x00gif\x00img::gif\x00\tSize in pixel: %d x %d\n\x00\tPage index   : %d\n\x00-index\x00Invalid index value \"%s\": must be an integer value greater or equal to zero.\x00Could not read GIF header from file \"\x00\"\x00GIF image file \"\x00\" has dimension(s) <= 0\x00Inconsistent decoding\x00Error reading color map\x00Premature end of image data\x00No image data for this index\x00Error reading extension function code in GIF image\x00Error reading extension in GIF image\x00Could not read left/top/width/height in GIF image\x00inline data\x00GIF87a\x00GIF89a\x00Error reading GIF image: \x00Error reading GIF image: malformed image\x00Image contains more than 256 colors.\x00\xf9\x04\x01\x00\x00\x00\x00ico\x00img::ico\x00  Number of icons: %d\n\x00  Icon %d:\n\x00    Width and Height: %dx%d\n\x00    Number of colors: %d\n\x00    Number of planes: %d\n\x00    Bits per pixel:   %d\n\x00    Size in bytes:    %d\n\x00    File offset:      %d\n\x00Error reading header\x00Invalid icon index: %d\x00Unable to read image data.\x00Error reading info header\x00Unsupported compression type (%d)\x00ICO sizes don't match (%dx%d) vs. (%dx%d)\x00%d-bits ICO file not supported\x00ICO images must be less than 256 pixels.\x00jpeg\x00img::jpeg\x00\tDots per inch: %d x %d\n\x00-fast\x00-grayscale\x00-optimize\x00-progressive\x00-quality\x00-smooth\x00Invalid quality value \"%s\": must be an integer value greater or equal to zero.\x00Invalid smooth value \"%s\": must be an integer value greater or equal to zero.\x009.6.0\x00Could not use \"\x00jpegtcl\x00\": please upgrade to at least version 6a\x00Could not read JPEG file: \x00Could not read JPEG string: \x00Unsupported JPEG precision\x00Unsupported JPEG color space\x00Could not write JPEG file \"\x00\": \x00Could not write JPEG string: \x00SOS\x00LSE\x00Bogus message code %d\x00ALIGN_TYPE is wrong, please fix\x00MAX_ALLOC_CHUNK is wrong, please fix\x00Bogus buffer control mode\x00Invalid component ID %d in SOS\x00Invalid crop request\x00DCT coefficient out of range\x00DCT scaled block size %dx%d not supported\x00Component index %d: mismatching sampling ratio %d:%d, %d:%d, %c\x00Bogus Huffman table definition\x00Bogus input colorspace\x00Bogus JPEG colorspace\x00Bogus marker length\x00Wrong JPEG library version: library is %d, caller expects %d\x00Sampling factors too large for interleaved scan\x00Invalid memory pool code %d\x00Unsupported JPEG data precision %d\x00Invalid progressive parameters Ss=%d Se=%d Ah=%d Al=%d\x00Invalid progressive parameters at scan script entry %d\x00Bogus sampling factors\x00Invalid scan script at entry %d\x00Improper call to JPEG library in state %d\x00JPEG parameter struct mismatch: library thinks size is %u, caller expects %u\x00Bogus virtual array access\x00Buffer passed to JPEG library is too small\x00Suspension not allowed here\x00CCIR601 sampling not implemented yet\x00Too many color components: %d, max %d\x00Unsupported color conversion request\x00Bogus DAC index %d\x00Bogus DAC value 0x%x\x00Bogus DHT index %d\x00Bogus DQT index %d\x00Empty JPEG image (DNL not supported)\x00Read from EMS failed\x00Write to EMS failed\x00Didn't expect more than one scan\x00Input file read error\x00Output file write error --- out of disk space?\x00Fractional sampling not implemented yet\x00Huffman code size table out of bounds\x00Missing Huffman code table entry\x00Maximum supported image dimension is %u pixels\x00Empty input file\x00Premature end of input file\x00Cannot transcode due to multiple use of quantization table %d\x00Scan script does not transmit all data\x00Invalid color quantization mode change\x00Not implemented yet\x00Requested feature was omitted at compile time\x00Arithmetic table 0x%02x was not defined\x00Backing store not supported\x00Huffman table 0x%02x was not defined\x00JPEG datastream contains no image\x00Quantization table 0x%02x was not defined\x00Not a JPEG file: starts with 0x%02x 0x%02x\x00Insufficient memory (case %d)\x00Cannot quantize more than %d color components\x00Cannot quantize to fewer than %d colors\x00Cannot quantize to more than %d colors\x00Invalid JPEG file structure: %s before SOF\x00Invalid JPEG file structure: two SOF markers\x00Invalid JPEG file structure: missing SOS marker\x00Unsupported JPEG process: SOF type 0x%02x\x00Invalid JPEG file structure: two SOI markers\x00Failed to create temporary file %s\x00Read failed on temporary file\x00Seek failed on temporary file\x00Write failed on temporary file --- out of disk space?\x00Application transferred too few scanlines\x00Unsupported marker type 0x%02x\x00Virtual array controller messed up\x00Image too wide for this implementation\x00Read from XMS failed\x00Write to XMS failed\x00Copyright (C) 2024, Thomas G. Lane, Guido Vollbeding\x009f  14-Jan-2024\x00Caution: quantization tables are too coarse for baseline JPEG\x00Adobe APP14 marker: version %d, flags 0x%04x 0x%04x, transform %d\x00Unknown APP0 marker (not JFIF), length %u\x00Unknown APP14 marker (not Adobe), length %u\x00Define Arithmetic Table 0x%02x: 0x%02x\x00Define Huffman Table 0x%02x\x00Define Quantization Table %d  precision %d\x00Define Restart Interval %u\x00Freed EMS handle %u\x00Obtained EMS handle %u\x00End Of Image\x00        %3d %3d %3d %3d %3d %3d %3d %3d\x00JFIF APP0 marker: version %d.%02d, density %dx%d  %d\x00Warning: thumbnail image size does not match data length %u\x00JFIF extension marker: type 0x%02x, length %u\x00    with %d x %d thumbnail image\x00Miscellaneous marker 0x%02x, length %u\x00Unexpected marker 0x%02x\x00        %4u %4u %4u %4u %4u %4u %4u %4u\x00Quantizing to %d = %d*%d*%d colors\x00Quantizing to %d colors\x00Selected %d colors for quantization\x00At marker 0x%02x, recovery action %d\x00RST%d\x00Smoothing not supported with nonstandard sampling ratios\x00Start Of Frame 0x%02x: width=%u, height=%u, components=%d\x00    Component %d: %dhx%dv q=%d\x00Start of Image\x00Start Of Scan: %d components\x00    Component %d: dc=%d ac=%d\x00  Ss=%d, Se=%d, Ah=%d, Al=%d\x00Closed temporary file %s\x00Opened temporary file %s\x00JFIF extension marker: JPEG-compressed thumbnail image, length %u\x00JFIF extension marker: palette thumbnail image, length %u\x00JFIF extension marker: RGB thumbnail image, length %u\x00Unrecognized component IDs %d %d %d, assuming YCbCr\x00Freed XMS handle %u\x00Obtained XMS handle %u\x00Unknown Adobe color transform code %d\x00Corrupt JPEG data: bad arithmetic code\x00Inconsistent progression sequence for component %d coefficient %d\x00Corrupt JPEG data: %u extraneous bytes before marker 0x%02x\x00Corrupt JPEG data: premature end of data segment\x00Corrupt JPEG data: bad Huffman code\x00Warning: unknown JFIF revision number %d.%02d\x00Premature end of JPEG file\x00Corrupt JPEG data: found marker 0x%02x instead of RST%d\x00Invalid SOS parameters for sequential JPEG\x00Application transferred too many scanlines\x00\x00JPEGMEM\x00%ld%c\x00fixed point overflow in \x00Libpng jmp_buf still allocated\x00Application jmp_buf size changed\x00undefined\x00libpng error: %s\x00libpng warning: %s\x00bad longjmp: \x00png_get_eXIf does not work; use png_get_eXIf_1\x00sCAL width\x00sCAL height\x00internal error: array alloc\x00internal error: array realloc\x00Out of memory\x00Out of Memory\x00Too many bytes for PNG signature\x00Potential overflow in png_zalloc()\x001.6.44\x00Application built with libpng-\x00 but running with \x00Unknown freer parameter in png_data_freer\x00 +0000\x00Ignoring invalid time value\x00\nlibpng version 1.6.44\nCopyright (c) 2018-2024 Cosmin Truta\nCopyright (c) 1998-2002,2004,2006-2018 Glenn Randers-Pehrson\nCopyright (c) 1996-1997 Andreas Dilger\nCopyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.\n\x00 libpng version 1.6.44\n\n\x00unexpected zlib return code\x00unexpected end of LZ stream\x00missing LZ dictionary\x00zlib IO error\x00bad parameters to zlib\x00damaged LZ stream\x00insufficient memory\x00truncated\x00unsupported zlib version\x00unexpected zlib return\x00gamma value does not match sRGB\x00gamma value does not match libpng estimate\x00gamma value out of range\x00duplicate\x00inconsistent chromaticities\x00invalid chromaticities\x00internal error checking chromaticities\x00invalid end points\x00profile '\x00': \x00h: \x00sRGB\x00invalid sRGB rendering intent\x00inconsistent rendering intents\x00duplicate sRGB information ignored\x00cHRM chunk does not match sRGB\x00too short\x00exceeds application limits\x00length does not match profile\x00invalid length\x00tag count too large\x00invalid rendering intent\x00intent outside defined range\x00invalid signature\x00PCS illuminant is not D50\x00RGB color space not permitted on grayscale PNG\x00Gray color space not permitted on RGB PNG\x00invalid ICC profile color space\x00invalid embedded Abstract ICC profile\x00unexpected DeviceLink ICC profile class\x00unexpected NamedColor ICC profile class\x00unrecognized ICC profile class\x00unexpected ICC PCS encoding\x00ICC profile tag outside profile\x00ICC profile tag start not a multiple of 4\x00known incorrect sRGB profile\x00out-of-date sRGB profile with no signature\x00Not recognizing known sRGB profile that has been edited\x00internal error handling cHRM coefficients\x00internal error handling cHRM->XYZ\x00Image width is zero in IHDR\x00Invalid image width in IHDR\x00Image width is too large for this architecture\x00Image width exceeds user limit in IHDR\x00Image height is zero in IHDR\x00Invalid image height in IHDR\x00Image height exceeds user limit in IHDR\x00Invalid bit depth in IHDR\x00Invalid color type in IHDR\x00Invalid color type/bit depth combination in IHDR\x00Unknown interlace method in IHDR\x00Unknown compression method in IHDR\x00MNG features are not allowed in a PNG datastream\x00Unknown filter method in IHDR\x00Invalid filter method in IHDR\x00Invalid IHDR data\x00ASCII conversion buffer too small\x00fixed point overflow ignored\x00gamma table being rebuilt\x00png_process_data_skip is not implemented in any current version of libpng\x00Not a PNG file\x00PNG file corrupted by ASCII conversion\x00Missing IHDR before IDAT\x00Missing PLTE before IDAT\x00Too many IDATs found\x00Invalid IHDR length\x00Potential overflow of save_buffer\x00Insufficient memory for save_buffer\x00save_buffer error\x00Not enough compressed data\x00No IDAT data (internal error)\x00Truncated compressed data in IDAT\x00IDAT: ADLER32 checksum mismatch\x00Decompression error in IDAT\x00Extra compressed data in IDAT\x00Extra compression data in IDAT\x00bad adaptive filter value\x00progressive row overflow\x00internal progressive row size calculation error\x00png_read_update_info/png_start_read_image: duplicate call\x00png_start_read_image/png_read_update_info: duplicate call\x00Invalid attempt to read row data\x00sequential row overflow\x00internal sequential row size calculation error\x00Interlace handling should be turned on when using png_read_image\x00Read palette index exceeding num_palette\x00.Too many IDATs found\x00..Too many IDATs found\x00Image is too high to process with png_read_png()\x00png_image_read: out of memory\x00png_image_read: opaque pointer not NULL\x00png_image_begin_read_from_stdio: invalid argument\x00png_image_begin_read_from_stdio: incorrect PNG_IMAGE_VERSION\x00rb\x00png_image_begin_read_from_file: invalid argument\x00png_image_begin_read_from_file: incorrect PNG_IMAGE_VERSION\x00read beyond end of data\x00invalid memory read\x00png_image_begin_read_from_memory: invalid argument\x00png_image_begin_read_from_memory: incorrect PNG_IMAGE_VERSION\x00unexpected encoding (internal error)\x00color-map index out of range\x00bad encoding (internal error)\x00background color must be supplied to remove alpha/transparency\x00gray[8] color-map: too few entries\x00gray[16] color-map: too few entries\x00gray+alpha color-map: too few entries\x00gray-alpha color-map: too few entries\x00ga-alpha color-map: too few entries\x00rgb[ga] color-map: too few entries\x00rgb[gray] color-map: too few entries\x00rgb+alpha color-map: too few entries\x00rgb-alpha color-map: too few entries\x00rgb color-map: too few entries\x00palette color-map: too few entries\x00invalid PNG color type\x00bad data option (internal error)\x00color map overflow (BAD internal error)\x00bad processing option (internal error)\x00bad background index (internal error)\x00unknown interlace type\x00bad color-map processing (internal error)\x00lost rgb to gray\x00unexpected compose\x00lost/gained channels\x00unexpected 8-bit transformation\x00unexpected bit depth\x00png_read_image: unsupported transformation\x00png_image_read: alpha channel lost\x00unexpected alpha swap transformation\x00png_read_image: invalid transformations\x00png_image_finish_read[color-map]: no color-map\x00png_image_finish_read: image too large\x00png_image_finish_read: invalid argument\x00png_image_finish_read: row_stride too large\x00png_image_finish_read: damaged PNG_IMAGE_VERSION\x00Call to NULL read function\x00Read Error\x00Can't set both read_data_fn and write_data_fn in the same structure\x00Can't discard critical data on CRC error\x00invalid after png_start_read_image or png_read_update_info\x00invalid before the PNG header has been read\x00Application must supply a known background gamma\x00png_set_background\x00gamma value\x00output gamma out of expected range\x00invalid alpha mode\x00conflicting calls to set alpha mode and background\x00invalid file gamma in png_set_gamma\x00invalid screen gamma in png_set_gamma\x00invalid error action to rgb_to_gray\x00ignoring out of range rgb_to_gray coefficients\x00rgb to gray red coefficient\x00rgb to gray green coefficient\x00libpng does not support gamma+background+rgb_to_gray\x00invalid background gamma type\x00Palette is NULL in indexed image\x00png_do_encode_alpha: unexpected call\x00NULL row buffer\x00Uninitialized row\x00png_do_rgb_to_gray found nongray pixel\x00png_do_quantize returned rowbytes=0\x00PNG unsigned integer out of range\x00PNG fixed point integer out of range\x00CRC error\x00insufficient memory to read chunk\x00 using zstream\x001.3.1\x00invalid window size (libpng)\x00zstream unclaimed\x00extra compressed data\x00out of place\x00invalid\x00missing IHDR\x00ignored in grayscale PNG\x00tRNS must be after\x00hIST must be after\x00bKGD must be after\x00invalid values\x00too many profiles\x00out of memory\x00bad compression method\x00bad keyword\x00No space in chunk cache for sPLT\x00malformed sPLT chunk\x00sPLT chunk has bad length\x00sPLT chunk too long\x00sPLT chunk requires too much memory\x00invalid with alpha channel\x00invalid index\x00invalid gray level\x00invalid color\x00incorrect byte-order specifier\x00invalid parameter count\x00unrecognized equation type\x00invalid data\x00invalid unit\x00bad width format\x00non-positive width\x00bad height format\x00non-positive height\x00no space in chunk cache\x00Insufficient memory to process text chunk\x00unknown compression type\x00Read failure in png_handle_zTXt\x00bad compression info\x00unknown chunk exceeds memory limits\x00error in user chunk\x00Saving unknown chunk:\x00forcing save of an unhandled chunk; please call png_set_keep_unknown_chunks\x00unhandled critical chunk\x00invalid chunk type\x00chunk data is too large\x00internal row logic error\x00internal row size calculation error\x00internal row width error\x00invalid user transform pixel depth\x00Not enough image data\x00Extra compressed data\x00Too much image data\x00Row has too many bytes to allocate in memory\x00cHRM White X\x00cHRM White Y\x00cHRM Red X\x00cHRM Red Y\x00cHRM Green X\x00cHRM Green Y\x00cHRM Blue X\x00cHRM Blue Y\x00cHRM Red Z\x00cHRM Green Z\x00cHRM Blue Z\x00png_set_eXIf does not work; use png_set_eXIf_1\x00Insufficient memory for eXIf chunk data\x00png_set_gAMA\x00Invalid palette size, hIST allocation skipped\x00Insufficient memory for hIST chunk data\x00Invalid pCAL equation type\x00Invalid pCAL parameter count\x00Invalid format for pCAL parameter\x00Insufficient memory for pCAL purpose\x00Insufficient memory for pCAL units\x00Insufficient memory for pCAL params\x00Insufficient memory for pCAL parameter\x00Invalid sCAL unit\x00Invalid sCAL width\x00Invalid sCAL height\x00Memory allocation failed while processing sCAL\x00Invalid sCAL width ignored\x00Invalid sCAL height ignored\x00Invalid palette length\x00Invalid palette\x00Invalid iCCP compression method\x00Insufficient memory to process iCCP chunk\x00Insufficient memory to process iCCP profile\x00Insufficient memory to store text\x00too many text chunks\x00text compression mode is out of range\x00text chunk: out of memory\x00tRNS chunk has out-of-range samples for bit_depth\x00too many sPLT chunks\x00png_set_sPLT: invalid sPLT\x00sPLT out of memory\x00png_set_unknown_chunks now expects a valid location\x00invalid location in png_set_unknown_chunks\x00too many unknown chunks\x00unknown chunk: out of memory\x00invalid unknown chunk location\x00png_set_keep_unknown_chunks: invalid keep\x00png_set_keep_unknown_chunks: no chunk list\x00png_set_keep_unknown_chunks: too many chunks\x00invalid compression buffer size\x00Compression buffer size cannot be changed because it is in use\x00Compression buffer size limited to system maximum\x00Compression buffer size cannot be reduced below 6\x00keyword truncated\x00keyword \"@1\": bad character '0x@2'\x00pngtcl\x00png_set_filler is invalid for low bit depth gray output\x00png_set_filler: inappropriate color type\x00info change after png_start_read_image or png_read_update_info\x00Call to NULL write function\x00Write Error\x00Writing zero-length unknown chunk\x00profile matches sRGB but writing iCCP instead\x00Valid palette required for paletted images\x00No IDATs written into file\x00Wrote palette index exceeding num_palette\x00png_write_info was never called before png_write_row\x00internal write transform logic error\x00Unknown row filter for method 0\x00png_set_filter: UP/AVG/PAETH cannot be added after start\x00Unknown custom filter method\x00Only compression windows <= 32k supported by PNG\x00Only compression windows >= 256 supported by PNG\x00Only compression method 8 is supported by PNG\x00no rows for png_write_image to write\x00PNG_TRANSFORM_STRIP_FILLER: BEFORE+AFTER not supported\x00png_image_write_: out of memory\x00png_write_image: internal call error\x00memory image too large\x00supplied row stride too small\x00image row stride too large\x00no color-map for color-mapped image\x00png_write_image: unsupported transformation\x00png_image_write_to_memory: PNG too big\x00png_image_write_to_memory: invalid argument\x00png_image_write_to_memory: incorrect PNG_IMAGE_VERSION\x00png_image_write_to_stdio: invalid argument\x00png_image_write_to_stdio: incorrect PNG_IMAGE_VERSION\x00wb\x00png_image_write_to_file: invalid argument\x00png_image_write_to_file: incorrect PNG_IMAGE_VERSION\x00length exceeds PNG maximum\x00in use by IDAT\x00deflateEnd failed (ignored)\x00compressed data too long\x00error writing ancillary chunked compressed data\x00Invalid bit depth for grayscale image\x00Invalid bit depth for RGB image\x00Invalid bit depth for paletted image\x00Invalid bit depth for grayscale+alpha image\x00Invalid bit depth for RGBA image\x00Invalid image color type specified\x00Invalid compression type specified\x00Invalid filter type specified\x00Invalid interlace type specified\x00Invalid number of colors in palette\x00Ignoring request to write a PLTE chunk in grayscale PNG\x00Z_OK on Z_FINISH with output space\x00Invalid sRGB rendering intent specified\x00No profile for iCCP chunk\x00ICC profile too short\x00ICC profile length invalid (not a multiple of 4)\x00Profile length does not match profile\x00iCCP: invalid keyword\x00sPLT: invalid keyword\x00Invalid sBIT depth specified\x00Invalid number of transparent colors specified\x00Ignoring attempt to write tRNS chunk out-of-range for bit_depth\x00Ignoring attempt to write 16-bit tRNS chunk when bit_depth is 8\x00Can't write tRNS with an alpha channel\x00Invalid background palette index\x00Ignoring attempt to write 16-bit bKGD chunk when bit_depth is 8\x00Ignoring attempt to write bKGD chunk out-of-range for bit_depth\x00Invalid number of histogram entries specified\x00tEXt: invalid keyword\x00tEXt: text too long\x00zTXt: invalid compression type\x00zTXt: invalid keyword\x00iTXt: invalid keyword\x00iTXt: invalid compression\x00iTXt: uncompressed text too long\x00Unrecognized unit type for oFFs chunk\x00Unrecognized equation type for pCAL chunk\x00pCAL: invalid keyword\x00Can't write sCAL (buffer too small)\x00Unrecognized unit type for pHYs chunk\x00Invalid time specified for tIME chunk\x00Integer overflow in %s\x00Invalid argument to _TIFFMultiplySSize() in %s\x00Integer overflow\x00Failed to allocate memory for %s (%d elements of %d bytes each)\x00Cannot get \"Predictor\" tag as plugin is not configured\x00No space for \"TransferFunction\" tag\x00TIFFCleanup\x00tif_cur_cumulated_mem_alloc = %llu whereas it should be 0\x00None\x00LZW\x00PackBits\x00ThunderScan\x00NeXT\x00JPEG\x00Old-style JPEG\x00CCITT RLE\x00CCITT RLE/W\x00CCITT Group 3\x00CCITT Group 4\x00ISO JBIG\x00Deflate\x00AdobeDeflate\x00PixarLog\x00SGILog\x00SGILog24\x00LZMA\x00ZSTD\x00WEBP\x00LERC\x00%u\x00%s compression support is not configured\x00%s %s encoding is not implemented\x00Compression scheme %u %s encoding is not implemented\x00scanline\x00strip\x00tile\x00%s %s decoding is not implemented\x00Compression scheme %u %s decoding is not implemented\x00Compression algorithm does not support random access\x00TIFFRegisterCODEC\x00No space to register compression scheme %s\x00TIFFUnRegisterCODEC\x00Cannot remove compression scheme %s; not registered\x00SubfileType\x00OldSubfileType\x00ImageWidth\x00ImageLength\x00BitsPerSample\x00Compression\x00PhotometricInterpretation\x00Threshholding\x00CellWidth\x00CellLength\x00FillOrder\x00DocumentName\x00ImageDescription\x00Make\x00Model\x00StripOffsets\x00Orientation\x00SamplesPerPixel\x00RowsPerStrip\x00StripByteCounts\x00MinSampleValue\x00MaxSampleValue\x00XResolution\x00YResolution\x00PlanarConfiguration\x00PageName\x00XPosition\x00YPosition\x00FreeOffsets\x00FreeByteCounts\x00GrayResponseUnit\x00GrayResponseCurve\x00ResolutionUnit\x00PageNumber\x00ColorResponseUnit\x00TransferFunction\x00Software\x00DateTime\x00Artist\x00HostComputer\x00WhitePoint\x00PrimaryChromaticities\x00ColorMap\x00HalftoneHints\x00TileWidth\x00TileLength\x00TileOffsets\x00TileByteCounts\x00SubIFD\x00InkSet\x00InkNames\x00NumberOfInks\x00DotRange\x00TargetPrinter\x00ExtraSamples\x00SampleFormat\x00SMinSampleValue\x00SMaxSampleValue\x00ClipPath\x00XClipPathUnits\x00YClipPathUnits\x00YCbCrCoefficients\x00YCbCrSubsampling\x00YCbCrPositioning\x00ReferenceBlackWhite\x00XMLPacket\x00Matteing\x00DataType\x00ImageDepth\x00TileDepth\x00ImageFullWidth\x00ImageFullLength\x00TextureFormat\x00TextureWrapModes\x00FieldOfViewCotangent\x00MatrixWorldToScreen\x00MatrixWorldToCamera\x00Copyright\x00RichTIFFIPTC\x00Photoshop\x00EXIFIFDOffset\x00ICC Profile\x00GPSIFDOffset\x00FaxRecvParams\x00FaxSubAddress\x00FaxRecvTime\x00FaxDcs\x00StoNits\x00Adobe Photoshop Document Data Block\x00InteroperabilityIFDOffset\x00DNGVersion\x00DNGBackwardVersion\x00UniqueCameraModel\x00LocalizedCameraModel\x00CFAPlaneColor\x00CFALayout\x00LinearizationTable\x00BlackLevelRepeatDim\x00BlackLevel\x00BlackLevelDeltaH\x00BlackLevelDeltaV\x00WhiteLevel\x00DefaultScale\x00BestQualityScale\x00DefaultCropOrigin\x00DefaultCropSize\x00ColorMatrix1\x00ColorMatrix2\x00CameraCalibration1\x00CameraCalibration2\x00ReductionMatrix1\x00ReductionMatrix2\x00AnalogBalance\x00AsShotNeutral\x00AsShotWhiteXY\x00BaselineExposure\x00BaselineNoise\x00BaselineSharpness\x00BayerGreenSplit\x00LinearResponseLimit\x00CameraSerialNumber\x00LensInfo\x00ChromaBlurRadius\x00AntiAliasStrength\x00ShadowScale\x00DNGPrivateData\x00MakerNoteSafety\x00CalibrationIlluminant1\x00CalibrationIlluminant2\x00RawDataUniqueID\x00OriginalRawFileName\x00OriginalRawFileData\x00ActiveArea\x00MaskedAreas\x00AsShotICCProfile\x00AsShotPreProfileMatrix\x00CurrentICCProfile\x00CurrentPreProfileMatrix\x00PerSample\x00EP CFARepeatPatternDim\x00EP CFAPattern\x00Indexed\x00GlobalParametersIFD\x00ProfileType\x00FaxProfile\x00CodingMethods\x00VersionYear\x00ModeNumber\x00Decode\x00ImageBaseColor\x00T82Options\x00StripRowCounts\x00ImageLayer\x00ExposureTime\x00FNumber\x00ExposureProgram\x00SpectralSensitivity\x00ISOSpeedRatings\x00OptoelectricConversionFactor\x00SensitivityType\x00StandardOutputSensitivity\x00RecommendedExposureIndex\x00ISOSpeed\x00ISOSpeedLatitudeyyy\x00ISOSpeedLatitudezzz\x00ExifVersion\x00DateTimeOriginal\x00DateTimeDigitized\x00OffsetTime\x00OffsetTimeOriginal\x00OffsetTimeDigitized\x00ComponentsConfiguration\x00CompressedBitsPerPixel\x00ShutterSpeedValue\x00ApertureValue\x00BrightnessValue\x00ExposureBiasValue\x00MaxApertureValue\x00SubjectDistance\x00MeteringMode\x00LightSource\x00Flash\x00FocalLength\x00SubjectArea\x00MakerNote\x00UserComment\x00SubSecTime\x00SubSecTimeOriginal\x00SubSecTimeDigitized\x00Temperature\x00Humidity\x00Pressure\x00WaterDepth\x00Acceleration\x00CameraElevationAngle\x00FlashpixVersion\x00ColorSpace\x00PixelXDimension\x00PixelYDimension\x00RelatedSoundFile\x00FlashEnergy\x00SpatialFrequencyResponse\x00FocalPlaneXResolution\x00FocalPlaneYResolution\x00FocalPlaneResolutionUnit\x00SubjectLocation\x00ExposureIndex\x00SensingMethod\x00FileSource\x00SceneType\x00CFAPattern\x00CustomRendered\x00ExposureMode\x00WhiteBalance\x00DigitalZoomRatio\x00FocalLengthIn35mmFilm\x00SceneCaptureType\x00GainControl\x00Contrast\x00Saturation\x00Sharpness\x00DeviceSettingDescription\x00SubjectDistanceRange\x00ImageUniqueID\x00CameraOwnerName\x00BodySerialNumber\x00LensSpecification\x00LensMake\x00LensModel\x00LensSerialNumber\x00Gamma\x00CompositeImage\x00SourceImageNumberOfCompositeImage\x00SourceExposureTimesOfCompositeImage\x00VersionID\x00LatitudeRef\x00Latitude\x00LongitudeRef\x00Longitude\x00AltitudeRef\x00Altitude\x00TimeStamp\x00Satellites\x00Status\x00MeasureMode\x00DOP\x00SpeedRef\x00Speed\x00TrackRef\x00Track\x00ImgDirectionRef\x00ImgDirection\x00MapDatum\x00DestLatitudeRef\x00DestLatitude\x00DestLongitudeRef\x00DestLongitude\x00DestBearingRef\x00DestBearing\x00DestDistanceRef\x00DestDistance\x00ProcessingMethod\x00AreaInformation\x00DateStamp\x00Differential\x00HorizontalPositioningError\x00_TIFFSetupFields\x00Setting up field info failed\x00Failed to allocate fields array\x00%s: \n\x00TRUE\x00FALSE\x00field[%2d] %5lu, %2d, %2d, %d, %2d, %5s, %5s, %s\n\x00TIFFFieldWithTag\x00Warning, unknown tag 0x%x\x00TIFFFieldWithName\x00Warning, unknown tag %s\x00Tag %d\x00The value of field_readcount and field_writecount must be greater than or equal to -3 and not zero.\x00Field_name of %d.th allocation tag %d is NULL\x00ExtraSamples tag value is changing, but TransferFunction was read with a different value. Canceling it\x00TIFFSetField\x00%s: Invalid InkNames value; no null at given buffer end location %u, after %u ink\x00SamplesPerPixel tag value is changing, but SMinSampleValue tag was read with a different value. Canceling it\x00SamplesPerPixel tag value is changing, but SMaxSampleValue tag was read with a different value. Canceling it\x00SamplesPerPixel tag value is changing, but TransferFunction was read with a different value. Canceling it\x00Nonstandard tile width %u, convert file\x00Nonstandard tile length %u, convert file\x00%s: Sorry, cannot nest SubIFDs\x00Warning %s; Tag %s:\n  Value %u of NumberOfInks is different from the number of inks %u.\n  -> NumberOfInks value adapted to %u\x00Warning %s; Tag %s:\n  Value %u of NumberOfInks is different from the SamplesPerPixel value %u\x00Error %s; Tag %s:\n  It is not possible to set the value %u for NumberOfInks\n  which is different from the number of inks in the InkNames tag (%u)\x00pseudo-\x00%s: Ignored %stag \"%s\" (not supported by libtiff)\x00%s: Invalid %stag \"%s\" (not supported by codec)\x00%s: Failed to allocate space for list of custom values\x00%s: Bad field type %d for \"%s\"\x00%s: Too long string value for \"%s\". Maximum supported is 2147483647 bytes\x00%s: Null count for \"%s\" (type %d, writecount %d, passcount %d)\x00custom tag binary object\x00%s: Bad LONG8 value %llu at %d. array position for \"%s\" tag %d in ClassicTIFF. Tag won't be written to file\x00%s: Bad SLONG8 value %lli at %d. array position for \"%s\" tag %d in ClassicTIFF. Tag won't be written to file\x00%s: Bad LONG8 or IFD8 value %llu for \"%s\" tag %d in ClassicTIFF. Tag won't be written to file\x00%s: Bad SLONG8 value %lli for \"%s\" tag %d in ClassicTIFF. Tag won't be written to file\x00Rational2Double: .set_field_type in not 4 but %d\x00%s: Bad value %u for \"%s\" tag\x00%s: Bad value %f for \"%s\" tag\x00%s: Unknown %stag %u\x00%s: Cannot modify tag \"%s\" while writing\x00_TIFFVGetField\x00Starting directory %u at offset 0x%llx (%llu) might cause an IFD loop\x00%s:%d: %s: Error fetching directory count\x00./../compat/libtiff/libtiff/tif_dir.c\x00Error fetching directory link\x00Sanity check on directory count failed\x00%s: Error fetching directory link\x00the next directory %u at offset 0x%llx (%llu) might be an IFD loop. Treating directory %d as last directory\x00Can not unlink directory in read-only file\x00For TIFFUnlinkDirectory() first directory starts with number 1 and not 0\x00Directory %u does not exist\x00Error writing directory link\x00TIFFReadDirEntryArray\x00ReadDirEntryArray\x00Requested memory size for tag %d (0x%x) %u is greater than filesize %llu. Memory not allocated, tag not read\x00Incorrect count for \"%s\"\x00Incompatible type for \"%s\"\x00IO error during reading of \"%s\"\x00Incorrect value for \"%s\"\x00Cannot handle different values per sample for \"%s\"\x00Sanity check on size of \"%s\" value failed\x00Out of memory reading of \"%s\"\x00Incorrect count for \"%s\"; tag ignored\x00Incompatible type for \"%s\"; tag ignored\x00IO error during reading of \"%s\"; tag ignored\x00Incorrect value for \"%s\"; tag ignored\x00Cannot handle different values per sample for \"%s\"; tag ignored\x00Sanity check on size of \"%s\" value failed; tag ignored\x00Out of memory reading of \"%s\"; tag ignored\x00EvaluateIFDdatasizeReading\x00Too large IFD data size\x00Failed to read directory at offset %llu\x00Failed to allocate memory for counting IFD data size at reading\x00Unknown field with tag %u (0x%x) encountered\x00Registering anonymous field with tag %u (0x%x) failed\x00Planarconfig tag value assumed incorrect, assuming data is contig instead of chunky\x00unknown tagname\x00Invalid data type for tag %s\x00Ignoring %s since BitsPerSample tag not found\x00Ignoring %s because BitsPerSample=%u>24\x00Photometric tag is missing, assuming data is YCbCr\x00Photometric tag value assumed incorrect, assuming data is YCbCr instead of RGB\x00BitsPerSample tag is missing, assuming 8 bits per sample\x00SamplesPerPixel tag is missing, assuming correct SamplesPerPixel value is 3\x00SamplesPerPixel tag is missing, applying correct SamplesPerPixel value of 3\x00tiles\x00strips\x00Cannot handle zero number of %s\x00Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.\x00Failed to allocate memory for temporary new sampleinfo array (%u 16 bit elements)\x00Colormap\x00TIFF directory is missing required \"StripByteCounts\" field, calculating from imagelength\x00Bogus \"StripByteCounts\" field, ignoring and calculating from imagelength\x00Wrong \"StripByteCounts\" field, ignoring and calculating from imagelength\x00Cannot handle zero scanline size\x00Cannot handle zero tile size\x00Cannot handle zero strip size\x00Invalid TIFF directory; tags are not sorted in ascending order\x00Failed to read custom directory at offset %llu\x00Wrong data type %u for \"%s\"; tag ignored\x00Requested memory size for StripByteCounts of %llu is greater than filesize %llu. Memory not allocated\x00for \"StripByteCounts\" array\x00Cannot determine size of unknown tag type %u\x00TIFF directory is missing required \"%s\" field\x00_TIFFCheckDirNumberAndOffset\x00Not enough memory\x00TIFF directory %d has IFD looping to directory %u at offset 0x%llx (%llu)\x00Insertion in tif_map_dir_offset_to_number failed\x00Insertion in tif_map_dir_number_to_offset failed\x00Cannot handle more than %u TIFF directories\x00malloc(sizeof(TIFFOffsetAndDirNumber)) failed\x00_TIFFRemoveEntryFromDirectoryListByOffset\x00Unexpectedly tif_map_dir_number_to_offset is missing but tif_map_dir_offset_to_number exists.\x00incorrect count for field \"%s\" (%llu, expecting %u); tag ignored\x00incorrect count for field \"%s\" (%llu, expecting %u); tag trimmed\x00%s: Seek error accessing TIFF directory\x00%s: Can not read TIFF directory count\x00Sanity check on directory count failed, this is probably not a valid IFD offset\x00to read TIFF directory\x00%.100s: Can not read TIFF directory\x00Can not read TIFF directory count\x00Sanity check on directory count failed, zero tag directories not supported\x00Requested memory size for TIFF directory of %llu is greater than filesize %llu. Memory not allocated, TIFF directory not read\x00Can not read TIFF directory\x00TIFFFetchNormalTag\x00No definition found for tag %u\x00Defined set_field_type of custom tag %u (%s) is TIFF_SETGET_UNDEFINED and thus tag is not read from file\x00ASCII value for tag \"%s\" contains null byte in value; value incorrectly truncated during reading due to implementation limitations\x00ASCII value for tag \"%s\" does not end in null byte. Forcing it to be null\x00incorrect count for field \"%s\", expected 2, got %llu\x00incorrect count for field \"%s\", expected %d, got %llu\x00ASCII value for ASCII array tag \"%s\" does not end in null byte. Forcing it to be null\x00LIBTIFF_STRILE_ARRAY_MAX_RESIZE_COUNT\x00Requested memory size for StripArray of %llu is greater than filesize %llu. Memory not allocated\x00for strip array\x00allocChoppedUpStripArrays\x00Requested memory size for StripByteCount and StripOffsets %llu is greater than filesize %llu. Memory not allocated\x00for chopped \"StripByteCounts\" array\x00for chopped \"StripOffsets\" array\x00Invalid type for [Strip|Tile][Offset/ByteCount] tag\x00Cannot read offset/size for strile %d\x00Cannot read offset/size for strile around ~%d\x00File too short\x00Cannot allocate strip offset and bytecount arrays\x00File opened in read-only mode\x00Directory has already been written\x00Error updating TIFF header\x00tif->tif_diroff exceeds 32 bit range allowed for Classic TIFF\x00Error fetching directory count\x00Sanity check on tag count failed, likely corrupt TIFF\x00Error post-encoding before directory write\x00Error flushing data before directory write\x00Creating TIFF with legacy Deflate codec identifier, COMPRESSION_ADOBE_DEFLATE is more widely supported\x00unknown\x00Cannot write tag %u (%s)\x00TIFFLib: _TIFFWriteDirectorySec()\x00Rational2Double: .set_field_type is not 4 but %d\x00Maximum TIFF file size exceeded\x00Cannot find SubIFD tag\x00IO error writing directory at seek to offset\x00IO error writing directory\x00tif_curdircount is TIFF_NON_EXISTENT_DIR_NUMBER, not expected !! Line %d\x00Attempt to write unsigned long value %llu larger than 0xFFFFFFFF for tag %d in Classic TIFF file. TIFF file writing aborted\x00Attempt to write signed long value %lli larger than 0x7FFFFFFF (2147483647) for tag %d in Classic TIFF file. TIFF writing to file aborted\x00Attempt to write signed long value %lli smaller than 0x80000000 (-2147483648) for tag %d in Classic TIFF file. TIFF writing to file aborted\x00Attempt to write value larger than 0xFFFFFFFF in LONG array.\x00Attempt to write value larger than 0xFFFF in SHORT array.\x00Attempt to write value larger than 0xFFFFFFFF in Classic TIFF file.\x00Too few TransferFunctions provided. Tag not written to file\x00Illegal value for SubIFD tag\x00TIFFWriteDirectoryTagCheckedLong8Array\x00LONG8 not allowed for ClassicTIFF\x00TIFFWriteDirectoryTagCheckedSlong8Array\x00SLONG8 not allowed for ClassicTIFF\x00Negative value is illegal\x00Not-a-number value is illegal\x00TIFFLib: DoubleToRational()\x00 Negative Value for Unsigned Rational given.\x00 Num or Denom exceeds ULONG: val=%14.6f, num=%12llu, denom=%12llu | num2=%12llu, denom2=%12llu\x00TIFFLib: DoubleToSrational()\x00 Num or Denom exceeds LONG: val=%14.6f, num=%12llu, denom=%12llu | num2=%12llu, denom2=%12llu\x00IO error writing tag data\x00libtiff does not allow writing more than 2147483647 bytes in a tag\x00Error writing SubIFD directory link\x00Error writing TIFF header\x00Memory mapped files not currently supported for this operation.\x00Attempt to reset field on directory not already on disk.\x00%s: Can not read TIFF directory entry.\x00%s: Could not find tag %u.\x00for field buffer.\x00Value exceeds 32bit range of output type.\x00Value exceeds 16bit range of output type.\x00Unhandled type conversion.\x00%s: Can not write TIFF directory entry.\x00Not enough data for scanline %u, expected a request for at most %d bytes, got a request for %d bytes\x00Bad code word at line %u of %s %u (x %u)\x00Uncompressed data (not supported) at line %u of %s %u (x %u)\x00Premature EOL\x00Line length mismatch\x00%s at line %u of %s %u (got %u, expected %u)\x00Premature EOF at line %u of %s %u (x %u)\x00Fractional scanlines cannot be read\x00End of file has already been reached %d times within that strip\x00Buffer overflow at line %u of %s %u\x00Bits/sample must be 1 for Group 3/4 encoding/decoding\x00Inconsistent number of bytes per row : rowbytes=%lld rowpixels=%u\x00Row pixels integer overflow (rowpixels %u)\x00for Group 3/4 run arrays\x00No space for Group 3/4 reference line\x00Fractional scanlines cannot be written\x00FaxMode\x00FaxFillFunc\x00BadFaxLines\x00CleanFaxData\x00ConsecutiveBadFaxLines\x00Group3Options\x00Group4Options\x00 \x00  Group 4 Options:\x00%suncompressed data\x00  Group 3 Options:\x00%s2-d encoding\x00+\x00%sEOL padding\x00 (%u = 0x%x)\n\x00  Fax Data:\x00 clean\x00 receiver regenerated\x00 uncorrected errors\x00  Bad Fax Lines: %u\n\x00  Consecutive Bad Fax Lines: %u\n\x00InitCCITTFax3\x00Merging common CCITT Fax codec-specific tags failed\x00No space for state block\x00TIFFInitCCITTFax3\x00Merging CCITT Fax 3 codec-specific tags failed\x00Buffer overrun detected : %d bytes available, %d bits needed\x00TIFFInitCCITTFax4\x00Merging CCITT Fax 4 codec-specific tags failed\x00Directory has not yet been written\x00Directory has changes other than the strile arrays. TIFFRewriteDirectory() should be called instead\x00Function not called together with TIFFDeferStrileArrayWriting()\x00tifftcl\x004.7.0\x00Sorry, requested compression method is not configured\x00Sorry, can not handle images with %u-bit samples\x00Sorry, can not handle images with IEEE floating-point samples\x00Missing needed %s tag\x00Sorry, can not handle contiguous data with %s=%u, and %s=%u and Bits/Sample=%u\x00Samples/pixel\x00Sorry, can not handle RGB image with %s=%d\x00Color channels\x00Sorry, can not handle separated image with %s=%d\x00Sorry, can not handle separated image with %s=%u\x00Sorry, LogL data must have %s=%d\x00Sorry, LogLuv data must have %s=%d or %d\x00Sorry, can not handle LogLuv images with %s=%u\x00Planarconfiguration\x00Sorry, can not handle image with %s=%u, %s=%d\x00colorchannels\x00Sorry, can not handle image with %s=%u, %s=%d and %s=%u\x00Bits/sample\x00Sorry, can not handle image with %s=%u\x00Missing required \"Colormap\" tag\x00Out of memory for colormap copy\x00Sorry, can not handle image\x00No \"get\" routine setup\x00No \"put\" routine setupl; probably can not handle image format\x00%s\x00No space for tile buffer\x00unsupported tile size (too wide)\x00tile width or height is zero\x00gtTileSeparate\x00Invalid vertical YCbCr subsampling\x00Width overflow\x00rowsperstrip is zero\x00Integer overflow in gtStripContig\x00gtStripSeparate\x00Integer overflow in gtStripSeparate\x00No space for YCbCr->RGB conversion state\x00Invalid values for YCbCrCoefficients tag\x00Invalid values for ReferenceBlackWhite tag\x00Invalid value for WhitePoint tag.\x00No space for CIE L*a*b*->RGB conversion state.\x00Failed to initialize CIE L*a*b*->RGB conversion state.\x00No space for B&W mapping table\x00No space for photometric conversion table\x00No space for Palette mapping table\x00Assuming 8-bit colormap\x00Can't use TIFFReadRGBAStrip() with tiled file.\x00Row passed to TIFFReadRGBAStrip() must be first in a strip.\x00Invalid row passed to TIFFReadRGBAStrip().\x00Can't use TIFFReadRGBATile() with striped file.\x00tile_xsize or tile_ysize is zero\x00Row/col passed to TIFFReadRGBATile() must be topleft corner of a tile.\x00Invalid row/col passed to TIFFReadRGBATile().\x00Translation buffer too short\x00Not enough data at row %u (short %d pixels)\x00Sorry, can not handle LogL image with %s=%u\x00No support for converting user data format to LogL\x00No space for SGILog translation buffer\x00SGILog compression cannot handle non-contiguous data\x00No support for converting user data format to LogLuv\x00Inappropriate photometric interpretation %u for SGILog compression; %s\x00must be either LogLUV or LogL\x00Y, L\x00XYZ, Luv\x00SGILog compression supported only for %s, or raw data\x00Unknown data format %d for LogLuv compression\x00Unknown encoding %d for LogLuv compression\x00SGILogDataFmt\x00SGILogEncode\x00Merging SGILog codec-specific tags failed\x00%s: No space for LogLuv state block\x00No space for LZW state block\x00No space for LZW code table\x00Old-style LZW codes, convert file\x00LZWDecode: Scanline %u cannot be read due to previous error\x00Not enough data at scanline %u (short %llu bytes)\x00LZWDecode: Strip %u not terminated with EOI code\x00Using code not yet in table\x00LZWDecode: Corrupted LZW table at scanline %u\x00Corrupted LZW table at scanline %u\x00Wrong length of decoded string: data probably corrupted at scanline %u\x00No space for LZW hash table\x00Invalid data for scanline %u\x00Not enough data for scanline %u\x00Unsupported BitsPerSample = %u\x00\"%s\": Bad mode\x00Memory allocation of %llu bytes is beyond the %llu byte limit defined in open options\x00Cumulated memory allocation of %llu + %llu bytes is beyond the %llu cumulated byte limit defined in open options\x00_TIFFmallocExt\x00_TIFFcallocExt\x00_TIFFreallocExt\x00%s: Memory allocation of %llu bytes is beyond the %llu byte limit defined in open options\x00%s: Memory allocation of %llu bytes is beyond the %llu cumulated byte limit defined in open options\x00%s: Out of memory (TIFF structure)\x00One of the client procedures is NULL pointer.\x00H(ost) mode is deprecated. Since libtiff 4.5.1, it is an alias of 'B' / FILLORDER_MSB2LSB.\x00Cannot read TIFF header\x00Not a TIFF or MDI file, bad magic number %u (0x%x)\x00Not a TIFF file, bad version number %u (0x%x)\x00Not a TIFF file, bad BigTIFF offsetsize %u (0x%x)\x00Not a TIFF file, bad BigTIFF unused %u (0x%x)\x00Discarding %d bytes to avoid buffer overrun\x00Terminating PackBitsDecode due to lack of data.\x00Horizontal differencing \"Predictor\" not supported with %u-bit samples\x00Floating point \"Predictor\" not supported with %u data format\x00Floating point \"Predictor\" not supported with %u-bit samples\x00\"Predictor\" value %d not supported\x00horAcc8\x00(cc%stride)!=0\x00horAcc16\x00cc%(2*stride))!=0\x00horAcc32\x00cc%(4*stride))!=0\x00horAcc64\x00cc%(8*stride))!=0\x00fpAcc\x00cc%(bps*stride))!=0\x00PredictorDecodeTile\x00occ0%rowsize != 0\x00horDiff8\x00(cc%(2*stride))!=0\x00horDiff32\x00(cc%(4*stride))!=0\x00horDiff64\x00(cc%(8*stride))!=0\x00fpDiff\x00(cc%(bps*stride))!=0\x00Out of memory allocating %lld byte temp buffer.\x00PredictorEncodeTile\x00(cc0%rowsize)!=0\x00Predictor\x00  Predictor: \x00none \x00horizontal differencing \x00floating point predictor \x00%d (0x%x)\n\x00TIFFPredictorInit\x00Merging Predictor codec-specific tags failed\x00min-is-white\x00min-is-black\x00RGB color\x00palette color (RGB from colormap)\x00transparency mask\x00separated\x00YCbCr\x007 (0x7)\x00CIE L*a*b*\x00ICC L*a*b*\x00ITU L*a*b*\x000 (0x0)\x00row 0 top, col 0 lhs\x00row 0 top, col 0 rhs\x00row 0 bottom, col 0 rhs\x00row 0 bottom, col 0 lhs\x00row 0 lhs, col 0 top\x00row 0 rhs, col 0 top\x00row 0 rhs, col 0 bottom\x00row 0 lhs, col 0 bottom\x00GDAL Metadata\x00GDAL NoDataValue\x00  %s: \x000x%x\x00%lf\x00%f\x00%llu\x00%lld\x000x%llx\x00<unsupported data type in TIFFPrint>\x00,\x00  Ink Set: \x00CMYK\n\x00%u (0x%x)\n\x00  Dot Range: %u-%u\n\x00  White Point: %g-%g\n\x00  XMLPacket (XMP Metadata):\n\x00  RichTIFFIPTC Data: <present>, %u bytes\n\x00  Photoshop Data: <present>, %u bytes\n\x00  ICC Profile: <present>, %u bytes\n\x00  Sample to Nits conversion factor: %.4e\n\x00TIFF Directory at offset 0x%llx (%llu)\n\x00  Subfile Type:\x00%sreduced-resolution image\x00/\x00%smulti-page document\x00%stransparency mask\x00  Image Width: %u Image Length: %u\x00 Image Depth: %u\x00  Tile Width: %u Tile Length: %u\x00 Tile Depth: %u\x00  Resolution: %g, %g\x00 (unitless)\x00 pixels/inch\x00 pixels/cm\x00 (unit %u = 0x%x)\x00  Position: %g, %g\n\x00  Bits/Sample: %u\n\x00  Sample Format: \x00void\n\x00signed integer\n\x00unsigned integer\n\x00IEEE floating point\n\x00complex signed integer\n\x00complex IEEE floating point\n\x00  Compression Scheme: \x00  Photometric Interpretation: \x00CIE Log2(L)\n\x00CIE Log2(L) (u',v')\n\x00  Extra Samples: %u<\x00%sunspecified\x00%sassoc-alpha\x00%sunassoc-alpha\x00%s%u (0x%x)\x00, \x00>\n\x00  Ink Names: \x00  NumberOfInks: %d\n\x00  Thresholding: \x00bilevel art scan\n\x00halftone or dithered scan\n\x00error diffused\n\x00  FillOrder: \x00msb-to-lsb\n\x00lsb-to-msb\n\x00  YCbCr Subsampling: %u, %u\n\x00  YCbCr Positioning: \x00centered\n\x00cosited\n\x00  Halftone Hints: light %u dark %u\n\x00  Orientation: \x00  Samples/Pixel: %x\n\x00  Rows/Strip: \x00(infinite)\n\x00%u\n\x00  Min Sample Value: %u\n\x00  Max Sample Value: %u\n\x00  SMin Sample Value:\x00 %g\x00  SMax Sample Value:\x00  Planar Configuration: \x00single image plane\n\x00separate image planes\n\x00  Page Number: %u-%u\n\x00  Color Map: \x00   %5ld: %5u %5u %5u\n\x00(present)\n\x00  Reference Black/White:\n\x00    %2d: %5g %5g\n\x00  Transfer Function: \x00    %2ld: %5u\x00 %5u\x00  SubIFD Offsets:\x00 %5llu\x00Tiles\x00Strips\x00  %u %s:\n\x00    %3u: [%8llu, %8llu]\n\x00\tt\bb\rr\nn\vv\x00\\%c\x00\\%03o\x00  %s: \"\x00\"\n\x00Chunk size requested is larger than file size.\x00Invalid buffer size\x00No space for data buffer at scanline %u\x00Read error at scanline %u; got %d bytes, expected %d\x00Read error at row %u, col %u, tile %u; got %d bytes, expected %d\x00Data buffer too small to hold part of strip %d\x00Seek error at scanline %u, strip %d\x00%u: Row out of range, max %u\x00%u: Sample out of range, max %u\x00%u: Strip out of range, max %u\x00No space for strip buffer\x00Seek error at scanline %u, strip %u\x00Read error at scanline %u, strip %u; got %d bytes, expected %d\x00Seek error at row %u, col %u, tile %u\x00Compression scheme does not support access to raw uncompressed data\x00Invalid strip byte count %llu, strip %u\x00Too large strip byte count %llu, strip %u. Limiting to %llu\x00Read error on strip %u; got %llu bytes, expected %llu\x00Data buffer too small to hold strip %u\x00%u: Tile out of range, max %u\x00Invalid tile byte count for tile %u. Expected %llu, got %llu\x00Likely invalid tile byte count for tile %u. Uncompressed tile size is %llu, compressed one is %llu\x00Read error at row %u, col %u; got %d bytes, expected %d\x00%llu: Invalid tile byte count, tile %u\x00Too large tile byte count %llu, tile %u. Limiting to %llu\x00Data buffer too small to hold tile %u\x00Zero tilewidth\x00Zero tiles\x00File not open for reading\x00Can not read tiles from a striped image\x00Can not read scanlines from a tiled image\x00Cannot compute strip: RowsPerStrip is zero\x00%lu: Sample out of range, max %lu\x00TIFFNumberOfStrips\x00RowsPerStrip is zero\x00Invalid td_samplesperpixel value\x00Invalid YCbCr subsampling (%dx%d)\x00%llu: Invalid strip byte count, strip %lu\x00Invalid YCbCr subsampling\x00Computed scanline size is zero\x00Wrong bitspersample value (%d), Thunder decoder only supports 4bits per sample.\x00Not enough\x00Too much\x00%s data at scanline %lu (%llu != %llu)\x00%lu: Col out of range, max %lu\x00%lu: Row out of range, max %lu\x00%lu: Depth out of range, max %lu\x00TIFFNumberOfTiles\x00Tile length is zero\x00Tile width is zero\x00TIFFTileRowSize\x00Samples per pixel is zero\x00Computed tile row size is zero\x00%s: %s\x00%s: Cannot open\x00%s: \x00Warning, \x00.\n\x00Can not change \"ImageLength\" when using separate planes\x00Zero strips per image\x00Can not grow image by strips when using separate planes\x00Tile %lu out of range, max %lu\x00TIFFSetupStrips\x00Too large Strip/Tile Offsets/ByteCounts arrays\x00for \"StripOffsets\" array\x00File not open for writing\x00Can not write tiles to a striped image\x00Can not write scanlines to a tiled image\x00Must set \"ImageWidth\" before writing data\x00No space for %s arrays\x00No space for output buffer\x00No space to expand strip arrays\x00Seek error at scanline %lu\x00Seek error\x00Cannot read\x00Cannot write\x00Write error at scanline %lu\x00pcx\x00img::pcx\x00\tSize in pixel     : %d x %d\n\x00\tDots per inch     : %d x %d\n\x00\tNumber of channels: %d\n\x00\tBits per pixel    : %d\n\x00\tBytes per line    : %d\n\x00yes\x00no\x00\tRLE compression   : %s\n\x00Unexpected end-of-file while scanline %d\x00Unexpected end-of-file while reading colormap\x00-compression\x00rle\x00Invalid compression mode \"%s\": must be none or rle.\x00Format (4 channels, 1 bit per channel) \x00is not supported yet.\x00Image has invalid channel/bpp combination: (%d, %d)\x00Can't write PCX header.\x00Can't write %d bytes to image file.\x00pixmap\x00-data\x00-file\x00Unable to allocate memory for PixmapMaster.\x00must specify one of -data or -file\x00can't get image from a file in a\x00 safe interpreter\x00TkimgXpmGetData(): -data and -file are all NULL\x00File format error\x00/* XPM\x00r\x00Unable to allocate memory for command buffer.\x00: \x00Unable to allocate memory for ColorStruct.\x00Unable to allocate memory for color string.\x00Unable to allocate memory for color name.\x00black\x00wrong # args: should be \"\x00 option ?arg arg ...?\"\x00cget\x00 cget option\"\x00configure\x00refcount\x00bad option \"\x00\": must be cget, configure or refcount\x00Unable to allocate memory for PixmapInstance.\x00tried to delete pixmap image when instances still exist\x00img::pixmap\x00png\x00img::png\x00\tDots per inch   : %.0f x %.0f\n\x00\tNum channels    : %d\n\x00\tBits per channel: %d\n\x00\tFile gamma      : %s\n\x00\tFile gamma      : %f\n\x00\tTags:\n\x00\t  %s: %s\n\x00-alpha\x00-withalpha\x00-matte\x00-tag\x00Invalid alpha value \"%s\": must be a double value greater or equal to zero.\x00Invalid withalpha mode \"%s\": must be 1 or 0, on or off, true or false.\x00Maximum number of tags (10) exceeded.\x00No value specified for key \"%s\".\x00ppm\x00img::ppm\x00\tMaximum value     : %d\n\x00\tGamma correction  : %f\n\x00\tMinimum map value : %f\n\x00\tMaximum map value : %f\n\x00TopDown\x00BottomUp\x00\tVertical encoding : %s\n\x00Yes\x00No\x00\tAscii format      : %s\n\x00\tHost byte order   : %s\n\x00cannot read next ASCII value\x00-scanorder\x00-ascii\x00Invalid scanline mode \"%s\": must be TopDown or BottomUp.\x00Invalid ascii mode \"%s\": must be 1 or 0, on or off, true or false.\x00couldn't read PPM header from file \"\x00PPM image file \"\x00\" has bad maximum intensity value \x00%d\n\x00P%d\n%d %d\n255\n\x00Error writing \"\x00P6 \x00P3 \x00P5 \x00P2 \x00%d %d %d\x00ps\x00pdf\x00img::ps\x00  Page            : %d\n\x00  Size in pixel   : %d x %d\n\x00  Zoom            : %.2f x %.2f\n\x00  Ghostscript call:\x00 %s\x00-zoom\x00-gs\x00gs\x00Invalid x zoom value \"%s\": must be a double value greater than zero.\x00Invalid y zoom value \"%s\": must be a double value greater than zero.\x00%!PS-Adobe-\x00%B\x00oundingBox:\x00-r%dx%d\x00-sOutputFile=\x00-dFirstPage=%d -dLastPage=%d\x00%%BoundingBox:\x00-g%dx%d\x00-sDEVICE=ppmraw\x00-q\x00-dNOPAUSE\x00-\x00\nquit\n\x00gs error: \"\x00%PDF-\x00raw\x00img::raw\x00byte\x00\tPixel type        : %s\n\x00\tVertical encoding  : %s\n\x00\tHost byte order    : %s\n\x00\tFile byte order    : %s\n\x00\tMapping mode       : %s\n\x00\tGamma correction  : %lf\n\x00\tMinimum map value : %lf\n\x00\tMaximum map value : %lf\n\x00\tSaturation        : %lf\n\x00\tCutOff            : %lf%%\n\x00RAW handler: Error reading header line\n\x00Magic=%s\n\x00Unable to parse header field Magic\n\x00RAW\x00Invalid value for header field Magic:\x00Must be \"RAW\"\n\x00Width=%d\n\x00Unable to parse header field Width\n\x00Height=%d\n\x00Unable to parse header field Height\n\x00NumChan=%d\n\x00Unable to parse header field NumChan\n\x00Invalid value for header field NumChan:\x00Must be 1 or 3\n\x00ByteOrder=%s\n\x00Unable to parse header field ByteOrder\n\x00Invalid value for header field ByteOrder:\x00Must be \x00 or \x00ScanOrder=%s\n\x00Unable to parse header field ScanOrder\n\x00Invalid value for header field ScanOrder:\x00PixelType=%s\n\x00Unable to parse header field PixelType\n\x00, short\x00-useheader\x00-width\x00-height\x00-nchan\x00-byteorder\x00-pixeltype\x00-skipbytes\x00-uuencode\x00-nomap\x00scanorder\x00Invalid useheader mode \"%s\": must be 1 or 0, on or off, true or false.\x00Invalid image width value \"%s\": must be an integer value greater than zero.\x00Invalid image height value \"%s\": must be an integer value greater than zero.\x00Invalid number of channels \"%s\": must be 1, 2, 3 or 4.\x00Invalid byteorder mode \"%s\": must be Intel or Motorola.\x00Invalid scanorder mode \"%s\": must be TopDown or BottomUp.\x00Invalid pixeltype mode \"%s\": must be double, float, int, short or byte.\x00Invalid nomap mode \"%s\": must be 1 or 0, on or off, true or false.\x00Invalid skipbytes value \"%s\": must be an integer value greater or equal to zero.\x00sgi\x00img::sgi\x00Read/Write mode not supported.\x00no name\x00Error writing image header.\x00Error reading image header.\x00Bad magic number in image header.\x00Error allocating image rows.\x00Error reading rowstart.\x00Error allocating temporary buffer.\x00Error writing rowstart.\x00Row number out of range\x00Invalid image dimension.\x00Invalid image type.\x00Invalid bytes per pixel.\x00\tBytes per pixel   : %d\n\x00\tCompression       : %s\n\x00Error open output file\x00Invalid number of channels: %d\x00sun\x00img::sun\x00\tDepth of pixels : %d\n\x00RLE\x00\tCompression     : %s\n\x00\tColormap type   : %d\n\x00Can't allocate memory of size %d\x00Unexpected EOF while reading scanline %d\x00Cannot read image data\x00Unknown Sun Raster type: %d\x00Unable to read color map\x00Image has invalid pixel depth: %d\x00Can't write %d bytes to image file\x00tga\x00img::tga\x00Unexpected end of file\x00\tSize in pixel      : %d x %d\n\x00\tNumber of channels : %d\n\x00\tCompression        : %s\n\x00TopBottom\x00BottomTop\x00LeftRight\x00RightLeft\x00\tHorizontal encoding: %s\n\x00JPEGTables\x00JPEGLib\x00TIFFjpeg_progress_monitor\x00Scan number %d exceeds maximum scans (%d). This limit can be raised through the LIBTIFF_JPEG_MAX_ALLOWED_SCAN_NUMBER environment variable.\x00LIBTIFF_JPEG_MAX_ALLOWED_SCAN_NUMBER\x00TIFFjpeg_tables_dest\x00No space for JPEGTables\x00Unable to allocate memory for auto-correcting of subsampling values; auto-correcting skipped\x00Unable to auto-correct subsampling values, likely corrupt JPEG compressed data in first strip/tile; auto-correcting skipped\x00Subsampling values inside JPEG compressed data have no TIFF equivalent, auto-correction of TIFF subsampling values failed\x00Auto-corrected former TIFF subsampling values [%u,%u] to match subsampling values inside JPEG compressed data [%u,%u]\x00JPEGSetupDecode\x00Bogus JPEGTables field\x00Improper JPEG strip/tile size, expected %ux%u, got %ux%u\x00JPEG strip size exceeds expected dimensions, expected %ux%u, got %ux%u\x00JPEG strip/tile size exceeds expected dimensions, expected %ux%u, got %ux%u\x00Improper JPEG component count\x00Improper JPEG data precision\x00The JPEG strip/tile is encoded with progressive mode, which is normally not legal for JPEG-in-TIFF.\nlibtiff should be able to decode it, but it might cause compatibility issues with other readers\x00LIBTIFF_ALLOW_LARGE_LIBJPEG_MEM_ALLOC\x00Reading this image would require libjpeg to allocate at least %llu bytes. This is disabled since above the %ld threshold. You may override this restriction by defining the LIBTIFF_ALLOW_LARGE_LIBJPEG_MEM_ALLOC environment variable, or setting the JPEGMEM environment variable to a value greater or equal to '%lluM'\x00Improper JPEG sampling factors %d,%d\nApparently should be %u,%u.\x00Improper JPEG sampling factors\x00fractional scanline not read\x00TIFFReadScanline\x00scanline oriented access is not supported for downsampled JPEG compressed images, consider enabling TIFF_JPEGCOLORMODE as JPEGCOLORMODE_RGB.\x00JPEGDecodeRaw\x00application buffer not large enough for all data.\x00application buffer not large enough for all data, possible subsampling issue\x00mozjpeg library likely detected. Disable emission of Huffman tables in JpegTables tag, and use optimize_coding to avoid potential issues\x00Invalig horizontal/vertical sampling value\x00BitsPerSample %u not allowed for JPEG\x00PhotometricInterpretation %u not allowed for JPEG\x00JPEG tile height must be multiple of %u\x00JPEG tile width must be multiple of %u\x00RowsPerStrip must be multiple of %u for JPEG\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00Strip/tile too large for JPEG\x00fractional scanline discarded\x00JPEGEncode\x00Failed to allocate memory\x00  JPEG Tables: (%u bytes)\n\x00TIFFInitJPEG\x00Merging JPEG codec-specific tags failed\x00No space for JPEG state block\x00Failed to allocate memory for JPEG tables\x00tiff\x00img::tiff\x00\tDots per inch: %.0f x %.0f\n\x00Null count for\x00no image data for this index\x00Image size too large\x00Cannot allocate raster memory\x00deflate\x00logluv\x00lzw\x00packbits\x00pixarlog\x00Invalid compression mode \"%s\": must be deflate, jpeg, logluv, lzw, packbits, pixarlog or none.\x00smallendian\x00wl\x00littleendian\x00bigendian\x00network\x00Invalid byteorder \"%s\": must be bigendian, littleendian, network, smallendian or none.\x00PixarLog compression can't handle bits depth/data format combination (depth: %u)\x00(null)\x00ZLib cannot deal with buffers this size\x00%u bit input not supported in PixarLog\x00sp->stream.avail_out > sp->tbuf_size\x00Decoding error at scanline %u, %s\x00ZLib error: %s\x00Not enough data at scanline %u (short %u bytes)\x00stride %d is not a multiple of sample count, %d, data truncated.\x00Unsupported bits/sample: %u\x00PixarLog compression can't handle %u bit linear encodings\x00Too many input bytes provided\x00Encoder error: %s\x00Merging PixarLog codec-specific tags failed\x00No space for PixarLog state block\x00Decoding error at scanline %lu, %s\x00Not enough data at scanline %lu (short %llu bytes)\x00Invalid ZipQuality value. Should be in [-1,%d] range\x00Invalid DeflateCodec value.\x00DeflateCodec = DEFLATE_SUBCODEC_LIBDEFLATE unsupported in this build\x00Merging Deflate codec-specific tags failed\x00No space for ZIP state block\x00window\x00img::window\x00 Window \"\x00\" does not exist.\x00\" is not mapped.\x00Window \"\x00\" cannot be transformed into a pixmap (possibly obscured?)\x00xbm\x00img::xbm\x00-background\x00-foreground\x00Cannot read next word.\x00_width\x00_height\x00_x_hot\x00_y_hot\x00char\x00%c 0x%02x\x00};\x00,\n\x00xpm\x00img::xpm\x00Width and Height: %dx%d\n\x00Number of colors: %d\n\x00Byte size:        %d\n\x00couldn't read XPM header\x00XPM image file has dimension(s) <= 0\x00XPM image file has invalid byte size \x00(should be 1, 2, 3 or 4)\x00Unable to allocate memory for row data.\x00Unable to read color map.\x00Unable to read color definition.\x00/* XPM */\nstatic char * %s[] = {\n\x00\"%d %d %d %d\",\n\x00    \x00\"%s s None c None\",\n\x00\"%s c #%02x%02x%02x\",\n\x00\"};\x00\",\n\x00<fd:%d>\x00%s%s%s\x00unexpected end of file\x00internal error: inflate stream corrupt\x00compressed data error\x00request does not fit in an int\x00request does not fit in a size_t\x00out of room to push characters\x00internal error: deflate stream corrupt\x00requested length does not fit in int\x00string length does not fit in int\x00invalid block type\x00invalid stored block lengths\x00too many length or distance symbols\x00invalid code lengths set\x00invalid bit length repeat\x00invalid code -- missing end-of-block\x00invalid literal/lengths set\x00invalid distances set\x00invalid literal/length code\x00invalid distance code\x00invalid distance too far back\x00incorrect header check\x00unknown compression method\x00invalid window size\x00unknown header flags set\x00header crc mismatch\x00incorrect data check\x00incorrect length check\x00zlibtcl\x00need dictionary\x00stream end\x00file error\x00stream error\x00data error\x00buffer error\x00incompatible version\x00tcl\x00Tcl\x00this extension is compiled for Tcl %d.%d\x00this extension is compiled for Tcl \x00.\x00interpreter uses an incompatible stubs mechanism\x00tk\x00Tk\x00missing stub table pointer\x00Error loading \x00 (requested version \x00, actual version \x00): \x00"
