@@ -213,6 +213,9 @@ func bindLibs(cacheDir string) {
 		return
 	}
 
+	tclLibPath := fmt.Sprintf("//zipfs:%s/tcl_library", libTclMountPoint)
+	os.Setenv("TCL_LIBRARY", tclLibPath)
+
 	if r, _, _ := purego.SyscallN(tclInitProc, interp); r != tcl_ok {
 		Error = fmt.Errorf("failed to initialize the Tcl interpreter: %s", tclResult())
 		return
