@@ -2415,7 +2415,8 @@ type SpinboxWidget struct {
 //
 // Specifies a boolean that says whether the blinking insertion cursor should be
 // drawn as a character-sized rectangular block. If false (the default) a thin
-// vertical line is used for the insertion cursor.
+// vertical line is used for the insertion cursor. For further discussion
+// refer to section THE INSERTION CURSOR below.
 //
 // [Endline]
 //

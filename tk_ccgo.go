@@ -37,8 +37,8 @@ var (
 
 	shasig = map[string]string{
 		// other
-		"tcl_library.zip": "1849c8e8df2e23cdaf904bd04f1316be29473612a215e84c9f9f8ba144d16b2f",
-		"tk_library.zip":  "ea619ae0c921446db3659cbfc4efa2c700f2531c9a20ce9029b603b629c29711",
+		"tcl_library.zip": "a110318d8ae64708dde9716a1420e4bc40e8ade4a5651a781b3ee0dccc62f05a",
+		"tk_library.zip":  "5ce5f05cd865c062259c8952a6a0a246b4585c351d297bc24150fdb4fbad7c1c",
 	}
 
 	tclEventCallback = __ccgo_fp(tclEventProc)
