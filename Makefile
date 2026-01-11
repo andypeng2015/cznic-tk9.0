@@ -99,13 +99,13 @@ lib_win64: download
 	tar xf $(TK_TAR)
 	tar xf $(TK_IMG_TAR)
 	patch Img-2.0.1/tiff/tiff.c internal/tiff.c.patch
-	sh -c "cd tcl9.0.3/win ; ./configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32"
+	sh -c "cd tcl9.0.3/win ; ./configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32 --enable-64bit=amd64"
 	make -C tcl9.0.3/win -j$(GOMAXPROCS)
 	cp -v tcl9.0.3/win/*.dll $(WIN64)
-	sh -c "cd tk9.0.3/win ; ./configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32 --with-tcl=$(PWD)/tcl9.0.3/win"
+	sh -c "cd tk9.0.3/win ; ./configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32 --enable-64bit=amd64 --with-tcl=$(PWD)/tcl9.0.3/win"
 	make -C tk9.0.3/win -j$(GOMAXPROCS)
 	cp -v tk9.0.3/win/tcl9tk90.dll tk9.0.3/win/libtk9.0.3.zip $(WIN64)
-	sh -c "cd Img-2.0.1 ; ./configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32 --with-tcl=$(PWD)/tcl9.0.3/win  --with-tk=$(PWD)/tk9.0.3/win"
+	sh -c "cd Img-2.0.1 ; ./configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32 --enable-64bit=amd64 --with-tcl=$(PWD)/tcl9.0.3/win  --with-tk=$(PWD)/tk9.0.3/win"
 	make -C Img-2.0.1 -j$(GOMAXPROCS)
 	find Img-2.0.1 -name \*.dll -exec cp {} $(WIN64) \;
 	go run internal/shasig.go -goos=windows -goarch=amd64 tk_windows_amd64.go
@@ -113,6 +113,7 @@ lib_win64: download
 	zip -j $(WIN64)/lib.zip.tmp $(WIN64)/*.dll $(WIN64)/*.zip
 	rm -f $(WIN64)/*.dll $(WIN64)/*.zip
 	mv $(WIN64)/lib.zip.tmp $(WIN64)/lib.zip
+	cp -v tcl9.0.3/win/libtcl9.0.3.zip $(WIN64)/tcl_library.zip
 	rm -rf tcl9.0.3/ tk9.0.3/ Img-2.0.1/
 	GOOS=windows GOARCH=amd64 go build -v
 	git status
@@ -140,6 +141,7 @@ lib_win32: download
 	zip -j $(WIN32)/lib.zip.tmp $(WIN32)/*.dll $(WIN32)/*.zip
 	rm -f $(WIN32)/*.dll $(WIN32)/*.zip
 	mv $(WIN32)/lib.zip.tmp $(WIN32)/lib.zip
+	cp -v tcl9.0.3/win/libtcl9.0.3.zip $(WIN32)/tcl_library.zip
 	rm -rf tcl9.0.3/ tk9.0.3/ Img-2.0.1/
 	GOOS=windows GOARCH=386 go build -v
 	git status
@@ -168,6 +170,7 @@ lib_winarm64: download
 	zip -j $(WINARM64)/lib.zip.tmp $(WINARM64)/*.dll $(WINARM64)/*.zip
 	rm -f $(WINARM64)/*.dll $(WINARM64)/*.zip
 	mv $(WINARM64)/lib.zip.tmp $(WINARM64)/lib.zip
+	cp -v tcl9.0.3/win/libtcl9.0.3.zip $(WINARM64)/tcl_library.zip
 	rm -rf tcl9.0.3/ tk9.0.3/ Img-2.0.1/
 	GOOS=windows GOARCH=arm64 go build -v
 	git status

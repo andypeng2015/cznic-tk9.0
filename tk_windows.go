@@ -103,6 +103,14 @@ func lazyInit() {
 	setDefaults()
 }
 
+const (
+	libTclMountPoint = "/tcl"
+)
+
+var (
+	tclMount = []byte(libTclMountPoint + "\x00")
+)
+
 func bindLibs(cacheDir string) {
 	var wd string
 	if wd, Error = os.Getwd(); Error != nil {
@@ -125,7 +133,7 @@ func bindLibs(cacheDir string) {
 		return
 	}
 
-	var tclCreateInterp, tclInit, tkInit *windows.Proc
+	var tclCreateInterp, tclInit, tkInit, mountBufProc *windows.Proc
 	if tclCreateInterp, Error = tclDll.FindProc("Tcl_CreateInterp"); Error != nil {
 		return
 	}
@@ -190,6 +198,22 @@ func bindLibs(cacheDir string) {
 		Error = fmt.Errorf("failed to create a Tcl interpreter")
 		return
 	}
+
+	if mountBufProc, Error = tclDll.FindProc("TclZipfs_MountBuffer"); Error != nil {
+		return
+	}
+
+	if r, _, _ := mountBufProc.Call(interp, uintptr(unsafe.Pointer(&libTcl[0])), uintptr(len(libTcl)), uintptr(unsafe.Pointer(&tclMount[0])), 0); r != tcl_ok {
+		Error = fmt.Errorf("failed to mount Tcl library")
+		return
+	}
+
+	if _, Error = eval(fmt.Sprintf("set tcl_library //zipfs:%s/tcl_library", libTclMountPoint)); Error != nil {
+		return
+	}
+
+	tclLibPath := fmt.Sprintf("//zipfs:%s/tcl_library", libTclMountPoint)
+	os.Setenv("TCL_LIBRARY", tclLibPath)
 
 	if r, _, _ := tclInit.Call(interp); r != tcl_ok {
 		Error = fmt.Errorf("failed to initialize the Tcl interpreter")
