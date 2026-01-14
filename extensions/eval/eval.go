@@ -53,6 +53,12 @@ func Eval(tcl string) (r string, err error) {
 	return ctx.Eval(tcl)
 }
 
+// Evalv evaluates raw Tcl words with no substitution/expansion/unescaping. Use
+// with caution.
+func Evalv(words ...string) (r string, err error) {
+	return ctx.Evalv(words...)
+}
+
 // EvalErr evaluates raw Tcl string 'tcl'. Errors are handled accoring to
 // [ErrorMode]. Use with caution.
 //

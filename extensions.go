@@ -53,6 +53,11 @@ type ExtensionContext interface {
 	// EvalErr is like Eval, but handles errors according to the current value of
 	// [ErrorMode].
 	EvalErr(tcl string) (r string)
+	// Evalv evaluates tcl words with no substitution/expansion/unescaping.
+	//
+	//	Eval("puts [expr 3*5]") # prints `15`
+	//	Evalv("puts", "[expr 3*5]") # prints `[expr 3*5]`
+	Evalv(words ...string) (r string, err error)
 	RegisterWindow(path string) *Window
 	Collect(w *Window, options ...any) string
 	// Returns a single Tcl string, no braces, except "{}" is returned for s == "".
@@ -71,6 +76,10 @@ func (extensionContext) TclSafeString(s string) (r string) {
 
 func (extensionContext) Eval(tcl string) (r string, err error) {
 	return eval(tcl)
+}
+
+func (extensionContext) Evalv(words ...string) (r string, err error) {
+	return evalv(words...)
 }
 
 func (extensionContext) EvalErr(tcl string) (r string) {

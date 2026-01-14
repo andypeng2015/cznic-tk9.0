@@ -2,6 +2,7 @@ package main
 
 import (
 	"fmt"
+	"strings"
 
 	. "modernc.org/tk9.0"
 	. "modernc.org/tk9.0/extensions/eval"
@@ -17,6 +18,10 @@ func main() {
 		out,
 		TButton(Txt("Eval"), Command(func() {
 			r, err := Eval(in.Textvariable())
+			out.Configure(Textvariable(fmt.Sprintf("result: %s\nerr: %v", r, err)))
+		})),
+		TButton(Txt("Evalv"), Command(func() {
+			r, err := Evalv(strings.Fields(in.Textvariable())...)
 			out.Configure(Textvariable(fmt.Sprintf("result: %s\nerr: %v", r, err)))
 		})),
 		TExit(), style)

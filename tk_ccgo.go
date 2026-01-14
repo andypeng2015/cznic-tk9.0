@@ -13,6 +13,7 @@ import (
 	"os"
 	"path/filepath"
 	"runtime"
+	"strings"
 	"unsafe"
 
 	"modernc.org/libc"
@@ -237,6 +238,107 @@ func eval(code string) (r string, err error) {
 	}
 
 	return interp.Eval(code, tcl.EvalDirect)
+}
+
+func evalv(words ...string) (r string, err error) {
+	if dmesgs {
+		var sb strings.Builder
+		for i, w := range words {
+			if i > 0 {
+				sb.WriteByte(' ')
+			}
+			if len(w) > 50 {
+				sb.WriteString(fmt.Sprintf("%q...", w[:50]))
+			} else {
+				isBinary := false
+				for _, c := range w {
+					if c < 32 && c != '\t' && c != '\n' && c != '\r' {
+						isBinary = true
+						break
+					}
+				}
+				if isBinary {
+					sb.WriteString("[binary data]")
+				} else {
+					sb.WriteString(w)
+				}
+			}
+		}
+		dmesg("", sb.String())
+
+		defer func() {
+			if r != "" || err != nil {
+				s := r
+				if len(s) > 256 {
+					s = s[:256] + "..."
+				}
+				dmesg("result=%v err=%v", s, err)
+			}
+		}()
+	}
+
+	if !initialized {
+		lazyInit()
+		if Error != nil {
+			return "", Error
+		}
+	}
+
+	var freeList []unsafe.Pointer
+
+	objv, _ := malloc(int(unsafe.Sizeof(uintptr(0)) * uintptr(len(words))))
+	if objv == 0 {
+		return "", fmt.Errorf("OOM")
+	}
+
+	freeList = append(freeList, unsafe.Pointer(objv))
+
+	defer func() {
+		for _, v := range freeList {
+			free(uintptr(v))
+		}
+	}()
+
+	tls := interp.TLS()
+	for i, v := range words {
+		cs, _ := cString(v)
+		if cs == 0 {
+			return "", fmt.Errorf("OOM")
+		}
+
+		freeList = append(freeList, unsafe.Pointer(cs))
+
+		p := libtcl.XTcl_NewStringObj(tls, cs, libtcl.TTcl_Size(len(v)))
+		libtcl.XTcl_IncrRefCount(tls, p)
+		unsafe.Slice((*unsafe.Pointer)(unsafe.Pointer(objv)), len(words))[i] = unsafe.Pointer(p)
+	}
+
+	defer func() {
+		objSlice := unsafe.Slice((*uintptr)(unsafe.Pointer(objv)), len(words))
+		for _, p := range objSlice {
+			libtcl.XTcl_DecrRefCount(tls, p)
+		}
+	}()
+
+	switch rc := libtcl.XTcl_EvalObjv(tls, interp.Handle(), libtcl.TTcl_Size(len(words)), objv, 0); rc {
+	case tcl_ok, tcl_return:
+		return tclResult(), nil
+	default:
+		return "", fmt.Errorf("rc=%v: %s", rc, tclResult())
+	}
+}
+
+func tclResult() string {
+	r := libtcl.XTcl_GetObjResult(interp.TLS(), interp.Handle())
+	if r == 0 {
+		return ""
+	}
+
+	if r = libtcl.XTcl_GetString(interp.TLS(), r); r != 0 {
+		return goString(r)
+	}
+
+	return ""
 }
 
 func eventDispatcher(data any, interp *tcl.Interp, argv []string) int {
