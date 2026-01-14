@@ -394,6 +394,14 @@ func evalv(words ...string) (r string, err error) {
 			}
 		}()
 	}
+
+	if !initialized {
+		lazyInit()
+		if Error != nil {
+			return "", Error
+		}
+	}
+
 	var freeList []unsafe.Pointer
 
 	objv, _ := malloc(int(unsafe.Sizeof(uintptr(0)) * uintptr(len(words))))
