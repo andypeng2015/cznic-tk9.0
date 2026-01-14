@@ -51,9 +51,12 @@ var (
 	setObjResultProc        *windows.Proc
 	splitListProc           *windows.Proc
 	tclAllocProc            *windows.Proc
+	tclDecrRefCountProc     *windows.Proc
 	tclDll                  *windows.DLL
+	tclEvalObjvProc         *windows.Proc
 	tclEventCallback        = windows.NewCallbackCDecl(tclEventProc)
 	tclGetCurrentThreadProc *windows.Proc
+	tclIncrRefCountProc     *windows.Proc
 	tclThreadAlertProc      *windows.Proc
 	tclThreadQueueEventProc *windows.Proc
 	tkDll                   *windows.DLL
@@ -182,6 +185,18 @@ func bindLibs(cacheDir string) {
 		return
 	}
 
+	if tclDecrRefCountProc, Error = tclDll.FindProc("Tcl_DecrRefCount"); Error != nil {
+		return
+	}
+
+	if tclIncrRefCountProc, Error = tclDll.FindProc("Tcl_IncrRefCount"); Error != nil {
+		return
+	}
+
+	if tclEvalObjvProc, Error = tclDll.FindProc("Tcl_EvalObjv"); Error != nil {
+		return
+	}
+
 	if tclThreadQueueEventProc, Error = tclDll.FindProc("Tcl_ThreadQueueEvent"); Error != nil {
 		return
 	}
@@ -208,7 +223,7 @@ func bindLibs(cacheDir string) {
 		return
 	}
 
-	if _, Error = eval(fmt.Sprintf("set tcl_library //zipfs:%s/tcl_library", libTclMountPoint)); Error != nil {
+	if _, Error = evalv("set", "tcl_library", fmt.Sprintf("//zipfs:%s/tcl_library", libTclMountPoint)); Error != nil {
 		return
 	}
 
@@ -220,7 +235,8 @@ func bindLibs(cacheDir string) {
 		return
 	}
 
-	if _, Error := eval(fmt.Sprintf("zipfs mount lib%s.zip /app", libVersion)); Error != nil {
+	fn := filepath.Join(cacheDir, fmt.Sprintf("lib%s.zip", libVersion))
+	if _, Error := evalv("zipfs", "mount", fn, "/app"); Error != nil {
 		return
 	}
 
@@ -373,6 +389,93 @@ func eval(code string) (r string, err error) {
 	default:
 		// trcw("%s->{}, %s", code, tclResult())
 		return "", fmt.Errorf("%s", tclResult())
+	}
+}
+
+func evalv(words ...string) (r string, err error) {
+	if dmesgs {
+		var sb strings.Builder
+		for i, w := range words {
+			if i > 0 {
+				sb.WriteByte(' ')
+			}
+			if len(w) > 50 {
+				sb.WriteString(fmt.Sprintf("%q...", w[:50]))
+			} else {
+				isBinary := false
+				for _, c := range w {
+					if c < 32 && c != '\t' && c != '\n' && c != '\r' {
+						isBinary = true
+						break
+					}
+				}
+				if isBinary {
+					sb.WriteString("[binary data]")
+				} else {
+					sb.WriteString(w)
+				}
+			}
+		}
+		dmesg("", sb.String())
+
+		defer func() {
+			if r != "" || err != nil {
+				s := r
+				if len(s) > 256 {
+					s = s[:256] + "..."
+				}
+				dmesg("result=%v err=%v", s, err)
+			}
+		}()
+	}
+
+	if !initialized {
+		lazyInit()
+		if Error != nil {
+			return "", Error
+		}
+	}
+
+	var freeList []unsafe.Pointer
+
+	objv, _ := malloc(int(unsafe.Sizeof(uintptr(0)) * uintptr(len(words))))
+	if objv == 0 {
+		return "", fmt.Errorf("OOM")
+	}
+
+	freeList = append(freeList, unsafe.Pointer(objv))
+
+	defer func() {
+		for _, v := range freeList {
+			free(uintptr(v))
+		}
+	}()
+
+	for i, v := range words {
+		cs, _ := cString(v)
+		if cs == 0 {
+			return "", fmt.Errorf("OOM")
+		}
+
+		freeList = append(freeList, unsafe.Pointer(cs))
+
+		p, _, _ := newStringObjProc.Call(cs, uintptr(len(v)))
+		tclIncrRefCountProc.Call(p)
+		unsafe.Slice((*unsafe.Pointer)(unsafe.Pointer(objv)), len(words))[i] = unsafe.Pointer(p)
+	}
+
+	defer func() {
+		objSlice := unsafe.Slice((*uintptr)(unsafe.Pointer(objv)), len(words))
+		for _, p := range objSlice {
+			tclDecrRefCountProc.Call(p)
+		}
+	}()
+
+	switch rc, _, _ := tclEvalObjvProc.Call(interp, uintptr(len(words)), objv, 0); rc {
+	case tcl_ok, tcl_return:
+		return tclResult(), nil
+	default:
+		return "", fmt.Errorf("rc=%v: %s", rc, tclResult())
 	}
 }
 
