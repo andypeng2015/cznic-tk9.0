@@ -15,7 +15,7 @@ require (
 	modernc.org/fileutil v1.3.40
 	modernc.org/knuth v0.5.5
 	modernc.org/libX11 v0.11.25
-	modernc.org/libc v1.67.4
+	modernc.org/libc v1.67.6
 	modernc.org/libtcl9.0 v0.17.0
 	modernc.org/libtk9.0 v0.17.2
 	modernc.org/mathutil v1.7.1
