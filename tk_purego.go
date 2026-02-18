@@ -17,7 +17,7 @@ import (
 	"unsafe"
 
 	"github.com/ebitengine/purego"
-	"github.com/evilsocket/islazy/zip"
+	zip "modernc.org/fileutil/ccgo"
 	"modernc.org/memory"
 	"modernc.org/tk9.0/cgo"
 )

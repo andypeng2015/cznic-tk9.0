@@ -14,7 +14,7 @@ import (
 	"strings"
 	"unsafe"
 
-	"github.com/evilsocket/islazy/zip"
+	zip "modernc.org/fileutil/ccgo"
 	"golang.org/x/sys/windows"
 	"modernc.org/memory"
 	"modernc.org/tk9.0/cgo"

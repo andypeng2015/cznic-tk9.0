@@ -6,13 +6,12 @@ require (
 	github.com/adrg/xdg v0.5.3
 	github.com/disintegration/imaging v1.6.2
 	github.com/ebitengine/purego v0.9.1
-	github.com/evilsocket/islazy v1.11.0
 	github.com/expr-lang/expr v1.17.2
 	github.com/mileusna/useragent v1.3.5
 	golang.org/x/image v0.26.0
 	golang.org/x/net v0.39.0
 	golang.org/x/sys v0.40.0
-	modernc.org/fileutil v1.3.40
+	modernc.org/fileutil v1.4.0
 	modernc.org/knuth v0.5.5
 	modernc.org/libX11 v0.11.26
 	modernc.org/libc v1.68.0
@@ -23,7 +22,7 @@ require (
 	modernc.org/ngrab v0.1.0
 	modernc.org/opt v0.1.4
 	modernc.org/rec v0.3.6
-	modernc.org/tcl9.0 v0.17.4
+	modernc.org/tcl9.0 v0.17.5
 )
 
 require (
