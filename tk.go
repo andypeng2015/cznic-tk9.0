@@ -1682,6 +1682,14 @@ func (m *Img) Copy(src *Img, options ...Opt) (r *Img) {
 	return m
 }
 
+// Zoom option.
+//
+// Known uses:
+//   - [Img.Copy]
+func Zoom(x, y float64) Opt {
+	return rawOption(fmt.Sprintf(`-zoom %v %v`, x, y))
+}
+
 // From option.
 //
 // Known uses:

@@ -14,8 +14,8 @@ import (
 	"strings"
 	"unsafe"
 
-	zip "modernc.org/fileutil/ccgo"
 	"golang.org/x/sys/windows"
+	zip "modernc.org/fileutil/ccgo"
 	"modernc.org/memory"
 	"modernc.org/tk9.0/cgo"
 )
