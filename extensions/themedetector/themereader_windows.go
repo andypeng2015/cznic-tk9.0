@@ -9,6 +9,7 @@ package themedetector
 import (
 	"context"
 	"errors"
+	"log"
 
 	"golang.org/x/sys/windows/registry"
 )
@@ -79,5 +80,11 @@ func init() {
 	r := &winRegistryReader{
 		name: "winRegistryReader",
 	}
-	availableReaders = append(availableReaders, r)
+	if r.Applicable() {
+		if _, ok := availableReaders[r.name]; !ok {
+			availableReaders[r.name] = r
+		} else {
+			log.Fatalf("ThemeReader %v is already registerred", r.name)
+		}
+	}
 }

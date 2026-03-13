@@ -9,6 +9,7 @@ package themedetector
 import (
 	"context"
 	"fmt"
+	"log"
 )
 
 var _ themeReader = (*gdbusReader)(nil)
@@ -81,6 +82,10 @@ func init() {
 		},
 	}
 	if r.Applicable() {
-		availableReaders = append(availableReaders, r)
+		if _, ok := availableReaders[r.name]; !ok {
+			availableReaders[r.name] = r
+		} else {
+			log.Fatalf("ThemeReader %v is already registerred", r.name)
+		}
 	}
 }

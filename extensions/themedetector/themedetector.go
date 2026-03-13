@@ -77,23 +77,27 @@ type themeReader interface {
 	Read(context.Context) readResult
 }
 
-var availableReaders []themeReader
+var availableReaders map[string]themeReader
 
 func GetPreference(timeout time.Duration) (ThemePreference, error) {
 	if len(availableReaders) == 0 {
 		return UnknownTheme, ErrorNoReader
 	}
-	results := make([]readResult, len(availableReaders))
-	for idx, reader := range availableReaders {
+	results := make(map[string]readResult)
+	for readerName, reader := range availableReaders {
 		ctx, cancel := context.WithTimeout(context.Background(), timeout)
 		defer cancel()
-		results[idx] = reader.Read(ctx)
+		results[readerName] = reader.Read(ctx)
 	}
 	var possibleErrors error
 	var foundTheme ThemePreference
 	for _, res := range results {
 		if res.Err != nil {
-			possibleErrors = fmt.Errorf("%w; %v had error %v", possibleErrors, res.Name, res.Err.Error())
+			if possibleErrors == nil {
+				possibleErrors = res.Err
+			} else {
+				possibleErrors = fmt.Errorf("%w; %v had error %v", possibleErrors, res.Name, res.Err.Error())
+			}
 		} else {
 			foundTheme = res.Theme
 		}
