@@ -32,10 +32,10 @@ func (me *cmdExecutor) Applicable() bool {
 }
 
 func (me *cmdExecutor) Execute(ctx context.Context) (string, error) {
-	var res string
-	output, err := exec.CommandContext(ctx, me.application, me.arguments...).Output()
+	cmd := exec.CommandContext(ctx, me.application, me.arguments...)
+	res, err := cmd.CombinedOutput()
 	if err != nil {
-		return res, err
+		return strings.TrimSpace(string(res)), err
 	}
-	return strings.TrimSpace(string(output)), nil
+	return strings.TrimSpace(string(res)), nil
 }
