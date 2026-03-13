@@ -77,7 +77,7 @@ type themeReader interface {
 	Read(context.Context) readResult
 }
 
-var availableReaders map[string]themeReader
+var availableReaders map[string]themeReader = make(map[string]themeReader)
 
 func GetPreference(timeout time.Duration) (ThemePreference, error) {
 	if len(availableReaders) == 0 {
