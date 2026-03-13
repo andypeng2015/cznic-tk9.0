@@ -30,7 +30,7 @@ func (me *osaScriptReader) Read(ctx context.Context) readResult {
 		return readResult{
 			Name:  me.name,
 			Theme: UnknownTheme,
-			Err:   err,
+			Err:   fmt.Errorf("%w: stderr '%v'", ErrorUnexpectedValue, result),
 		}
 	}
 	switch result {
