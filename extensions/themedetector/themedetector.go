@@ -2,7 +2,38 @@
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file.
 
-// Package themedetector provides information which theme is preferred by the user
+// # Overview
+//
+// Package themedetector provides information which theme is preferred by the user.
+// There are four possible results that are exposed as ThemePreference:
+//   - UnknownTheme -- The extension was unable to determine the theme preference
+//   - LightTheme -- The extension detected a preference for a light theme
+//   - DarkTheme -- The extension detected a preference for a dark theme
+//   - NoPreferredTheme -- The extension detected that there is no preference for any theme
+//
+// # Working OS's
+//
+//   - Windows
+//   - Mac (darwin)
+//   - on some Linux desktop environments
+//
+// # Constraints on Linux
+//
+// Currently on Linux the provided reader queries the gdbus interface to read the preference.
+// If the desktop environment correctly exposes the information on the gdbus then the extension will work.
+// The following command lind snippet can be used to determine if the information is exposed:
+//
+//	gdbus call --session \
+//	  --dest=org.freedesktop.portal.Desktop \
+//	  --object-path=/org/freedesktop/portal/desktop \
+//	  --method=org.freedesktop.portal.Settings.Read \
+//	  org.freedesktop.appearance \
+//	  color-scheme
+//
+// As there are many other possible ways to determine the information that are dependant on the desktop environment please feel free to file an issue.
+// Apart from the gdbus interface the information might be provided via gsettings or dconf or any other possible interface.
+//
+// # Interfacing
 //
 // To make the extension available in an application:
 //
@@ -55,18 +86,20 @@ func (e *extension) Initialize(context tk.ExtensionContext) error {
 type ThemePreference int8
 
 const (
-	UnknownTheme ThemePreference = iota
-	LightTheme
-	DarkTheme
-	NoPreferredTheme
+	UnknownTheme     ThemePreference = iota // The extension was unable to determine the theme
+	LightTheme                              // The extension detected a light theme preference
+	DarkTheme                               // The extension detected a dark theme preference
+	NoPreferredTheme                        // The extension detected that the system has not been configured with a preferred theme
 )
 
+// Errors
 var (
-	ErrorNoReader        error = fmt.Errorf("no reader available")
-	ErrorUnexpectedValue error = fmt.Errorf("received an unexpected value during read")
+	ErrorNoReader        error = fmt.Errorf("no reader available")                      // No reader is available on the current system
+	ErrorUnexpectedValue error = fmt.Errorf("received an unexpected value during read") // A reader received a value that was not anticipated
 )
 
-var ReaderTimeout time.Duration
+// The reader timeout is applied when running the actual readers.
+var ReaderTimeout time.Duration = 50 * time.Millisecond
 
 type readResult struct {
 	Name  string
@@ -81,6 +114,10 @@ type themeReader interface {
 
 var availableReaders map[string]themeReader = make(map[string]themeReader)
 
+// The function iterates all available readers and queries them for theme preferences.
+// All results of the available readers are collected, and iterated.
+// Errors are collected and surfaced to the caller.
+// The last detected theme is currently returned.
 func GetPreference() (ThemePreference, error) {
 	if len(availableReaders) == 0 {
 		return UnknownTheme, ErrorNoReader
