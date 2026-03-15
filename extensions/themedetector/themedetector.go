@@ -47,6 +47,7 @@ package themedetector // import "modernc.org/tk9.0/extensions/themedetector"
 
 import (
 	"context"
+	"errors"
 	"fmt"
 	"time"
 
@@ -94,8 +95,9 @@ const (
 
 // Errors
 var (
-	ErrorNoReader        error = fmt.Errorf("no reader available")                      // No reader is available on the current system
-	ErrorUnexpectedValue error = fmt.Errorf("received an unexpected value during read") // A reader received a value that was not anticipated
+	ErrorNoReader          error = fmt.Errorf("no reader available")                       // No reader is available on the current system
+	ErrorUnexpectedValue   error = fmt.Errorf("received an unexpected value during read")  // A reader received a value that was not anticipated
+	ErrorReadingPreference error = fmt.Errorf("there was an error reading the preference") // An error occured reading the preference
 )
 
 // The reader timeout is applied when running the actual readers.
@@ -128,18 +130,18 @@ func GetPreference() (ThemePreference, error) {
 		defer cancel()
 		results[readerName] = reader.Read(ctx)
 	}
-	var possibleErrors error
+	possibleErrors := []error{ErrorReadingPreference}
 	var foundTheme ThemePreference
 	for _, res := range results {
 		if res.Err != nil {
-			if possibleErrors == nil {
-				possibleErrors = res.Err
-			} else {
-				possibleErrors = fmt.Errorf("%w; %v had error %v", possibleErrors, res.Name, res.Err.Error())
-			}
+			possibleErrors = append(possibleErrors, fmt.Errorf("%v encountered an error: %w", res.Name, res.Err))
 		} else {
 			foundTheme = res.Theme
 		}
 	}
-	return foundTheme, possibleErrors
+	var returnErrors error
+	if len(possibleErrors) > 1 {
+		returnErrors = errors.Join(possibleErrors...)
+	}
+	return foundTheme, returnErrors
 }
