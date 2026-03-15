@@ -53,7 +53,7 @@ func init() {
 			application: "/usr/bin/defaults",
 			arguments: []string{
 				"read",
-				"-g",
+				"Apple Global Domain",
 				"AppleInterfaceStyle",
 			},
 		},
