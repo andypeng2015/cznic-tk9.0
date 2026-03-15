@@ -1,4 +1,4 @@
-//go:build !windows
+//go:build darwin
 
 // Copyright 2026 The tk9.0-go Authors. All rights reserved.
 // Use of this source code is governed by a BSD-style
