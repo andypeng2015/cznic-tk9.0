@@ -60,7 +60,9 @@ func init() {
 	}
 	if r.Applicable() {
 		if r.Applicable() {
-			if _, ok := availableReaders[r.name]; ok {
+			if _, ok := availableReaders[r.name]; !ok {
+				availableReaders[r.name] = r
+			} else {
 				log.Fatalf("ThemeReader %v is already registerred", r.name)
 			}
 		}
