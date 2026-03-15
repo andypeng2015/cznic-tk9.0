@@ -33,9 +33,6 @@
 // As there are many other possible ways to determine the information that are dependant on the desktop environment please feel free to file an issue.
 // Apart from the gdbus interface the information might be provided via gsettings or dconf or any other possible interface.
 //
-// # Constraint on Mac
-//
-// Currently the extension calls the application osascript.
 // # Interfacing
 //
 // To make the extension available in an application:
