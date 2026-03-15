@@ -17,6 +17,19 @@
 //   - Mac (darwin)
 //   - on some Linux desktop environments
 //
+// # Implementation on Windows
+//
+// The extensions reads the Registry key AppsUseLightTheme within HKCU\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize.
+// If that key does not exist, the the key SystemUsesLightTheme within HKCU\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize.
+// If this key does not exist, then we return UnknownTheme.
+// Otherwise the theme is derived from the read keys.
+//
+// # Implementation on Mac
+//
+// The extension calls the application defaults and queries the key AppleInterfaceStyle in the domain 'Apple Global Domain'.
+// If that key does not exist, then mac uses a light theme.
+// If that key exists, currently it reports 'Dark' and mac is configured to use a dark theme.
+//
 // # Constraints on Linux
 //
 // Currently on Linux the provided reader queries the gdbus interface to read the preference.
