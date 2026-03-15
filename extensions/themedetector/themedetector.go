@@ -66,6 +66,8 @@ var (
 	ErrorUnexpectedValue error = fmt.Errorf("received an unexpected value during read")
 )
 
+var ReaderTimeout time.Duration
+
 type readResult struct {
 	Name  string
 	Theme ThemePreference
@@ -79,13 +81,13 @@ type themeReader interface {
 
 var availableReaders map[string]themeReader = make(map[string]themeReader)
 
-func GetPreference(timeout time.Duration) (ThemePreference, error) {
+func GetPreference() (ThemePreference, error) {
 	if len(availableReaders) == 0 {
 		return UnknownTheme, ErrorNoReader
 	}
 	results := make(map[string]readResult)
 	for readerName, reader := range availableReaders {
-		ctx, cancel := context.WithTimeout(context.Background(), timeout)
+		ctx, cancel := context.WithTimeout(context.Background(), ReaderTimeout)
 		defer cancel()
 		results[readerName] = reader.Read(ctx)
 	}

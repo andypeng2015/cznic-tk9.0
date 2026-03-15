@@ -3,8 +3,6 @@
 package main
 
 import (
-	"time"
-
 	. "modernc.org/tk9.0"
 	"modernc.org/tk9.0/extensions/themedetector"
 	_ "modernc.org/tk9.0/themes/azure"
@@ -12,7 +10,7 @@ import (
 
 func main() {
 	InitializeExtension("themedetector")
-	preference, err := themedetector.GetPreference(2 * time.Second)
+	preference, err := themedetector.GetPreference()
 	if err != nil {
 		panic(err)
 	}
