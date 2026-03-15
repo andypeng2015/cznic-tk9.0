@@ -11,6 +11,9 @@
 //   - DarkTheme -- The extension detected a preference for a dark theme
 //   - NoPreferredTheme -- The extension detected that there is no preference for any theme
 //
+// Under the hood, this package calls os/exec to run commandline applications with a timout configured by [ReaderTimeout].
+// If you receive sigkill errors, try to increase the [ReaderTimeout] and see if this helps.
+//
 // # Working OS's
 //
 //   - Windows
