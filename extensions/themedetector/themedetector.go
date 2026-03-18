@@ -113,7 +113,7 @@ const (
 var (
 	ErrorNoReader          error = fmt.Errorf("no reader available")                       // No reader is available on the current system
 	ErrorUnexpectedValue   error = fmt.Errorf("received an unexpected value during read")  // A reader received a value that was not anticipated
-	ErrorReadingPreference error = fmt.Errorf("there was an error reading the preference") // An error occured reading the preference
+	ErrorReadingPreference error = fmt.Errorf("there was an error reading the preference") // An error occurred reading the preference
 )
 
 // The reader timeout is applied when running the actual readers.
