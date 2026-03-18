@@ -155,7 +155,9 @@ func GetPreference() (ThemePreference, error) {
 	for _, reader := range readReaders {
 		if res := results[reader]; res.Err == nil {
 			foundTheme = res.Theme
-			break
+			if foundTheme == DarkTheme || foundTheme == LightTheme {
+				break
+			}
 		}
 	}
 	for _, reader := range readReaders {
