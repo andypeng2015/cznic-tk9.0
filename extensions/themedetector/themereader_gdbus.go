@@ -54,7 +54,7 @@ func (me *gdbusReader) Read(ctx context.Context) readResult {
 	case "(<<uint32 2>>,)":
 		return readResult{
 			Name:  me.name,
-			Theme: DarkTheme,
+			Theme: LightTheme,
 		}
 	default:
 		return readResult{
