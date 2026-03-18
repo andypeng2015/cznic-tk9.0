@@ -65,6 +65,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"slices"
 	"time"
 
 	tk "modernc.org/tk9.0"
@@ -141,18 +142,25 @@ func GetPreference() (ThemePreference, error) {
 		return UnknownTheme, ErrorNoReader
 	}
 	results := make(map[string]readResult)
+	readReaders := make([]string, 0)
 	for readerName, reader := range availableReaders {
 		ctx, cancel := context.WithTimeout(context.Background(), ReaderTimeout)
 		defer cancel()
 		results[readerName] = reader.Read(ctx)
+		readReaders = append(readReaders, readerName)
 	}
+	slices.Sort(readReaders)
 	possibleErrors := []error{ErrorReadingPreference}
 	var foundTheme ThemePreference
-	for _, res := range results {
-		if res.Err != nil {
-			possibleErrors = append(possibleErrors, fmt.Errorf("%v encountered an error: %w", res.Name, res.Err))
-		} else {
+	for _, reader := range readReaders {
+		if res := results[reader]; res.Err == nil {
 			foundTheme = res.Theme
+			break
+		}
+	}
+	for _, reader := range readReaders {
+		if res := results[reader]; res.Err != nil {
+			possibleErrors = append(possibleErrors, fmt.Errorf("%v encountered an error: %w", res.Name, res.Err))
 		}
 	}
 	var returnErrors error
