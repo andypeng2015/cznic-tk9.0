@@ -20,5 +20,5 @@ if [ -x "$(which dconf)" ]; then
         done
     done
 else
-    echo "Applicaiton unavailable: dconf"
+    echo "Application unavailable: dconf"
 fi
