@@ -185,13 +185,26 @@ func TestExamples(t *testing.T) {
 		blacklist["dialog.go"] = struct{}{} // uses X11 specific stuff
 	}
 	switch target {
+	case "freebsd/amd64":
+		blacklist["themedetector.go"] = struct{}{} // Xvfb
+	case "freebsd/arm64":
+		blacklist["themedetector.go"] = struct{}{} // Xvfb
+	case "linux/loong64":
+		blacklist["themedetector.go"] = struct{}{} // Xvfb
+	case "linux/ppc64le":
+		blacklist["themedetector.go"] = struct{}{} // Xvfb
+	case "linux/riscv64":
+		blacklist["themedetector.go"] = struct{}{} // Xvfb
 	case "linux/s390x":
 		blacklist["autoscroll.go"] = struct{}{}    // Looks like a qemu/builder setup issue.
 		blacklist["embed.go"] = struct{}{}         // Looks like a qemu/builder setup issue.
 		blacklist["font.go"] = struct{}{}          // Looks like a qemu/builder setup issue.
 		blacklist["fontmeasure.go"] = struct{}{}   // Looks like a qemu/builder setup issue.
 		blacklist["grid_content.go"] = struct{}{}  // Looks like a qemu/builder setup issue.
+		blacklist["themedetector.go"] = struct{}{} // Xvfb
 		blacklist["winfoChildren.go"] = struct{}{} // Looks like a qemu/builder setup issue.
+	case "openbsd/amd64":
+		blacklist["themedetector.go"] = struct{}{} // Xvfb
 	case "windows/amd64":
 		blacklist["animated_gif.go"] = struct{}{} // See #66
 		blacklist["photo_gif.go"] = struct{}{}    // See #66
