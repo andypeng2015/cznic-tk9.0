@@ -3056,6 +3056,18 @@ func (f *FontFace) String() string {
 	return f.optionString(nil)
 }
 
+// GetNamedFont returns a FontFace wrapping an existing Tk named font
+// (e.g., "TkTextFont", "TkDefaultFont"), or nil if the font does not exist.
+func GetNamedFont(name string) *FontFace {
+	if _, err := eval(fmt.Sprintf("font actual %s", name)); err != nil {
+		return nil
+	}
+
+	return &FontFace{
+		name: name, // Directly use the named font identifier
+	}
+}
+
 // NewFont — Create and inspect fonts.
 //
 // # Description

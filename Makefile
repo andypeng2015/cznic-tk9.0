@@ -68,7 +68,7 @@ download:
 	@if [ ! -f $(TK_IMG_TAR) ]; then wget $(TK_IMG_URL) ; fi
 
 edit:
-	@if [ -f "Session.vim" ]; then gvim -S & else gvim -p Makefile go.mod builder.json *.go & fi
+	@if [ -f "Session.vim" ]; then gvim -S & else gvim -p Makefile go.mod builder.json tk.go & fi
 
 editor:
 	go test -vet=off -c -o /dev/null
