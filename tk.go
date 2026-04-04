@@ -591,6 +591,13 @@ type Event struct {
 	// ButtonRelease, Enter, Leave, and Motion events, it is a bit field.
 	// Visibility events are not currently supported, and the value will be 0.
 	State Modifier
+	// Substitutes the UNICODE character corresponding to the event, or the empty
+	// string if the event does not correspond to a UNICODE character (e.g. the
+	// shift key was pressed). On X11, XmbLookupString (or XLookupString when input
+	// method support is turned off) does all the work of translating from the
+	// event to a UNICODE character. On X11, valid only for Key event. On Windows
+	// and macOS/aqua, valid only for Key and KeyRelease events.
+	Char string
 
 	args []string
 }
@@ -634,6 +641,11 @@ func newEvent(arg1 string) (id int, e *Event, err error) {
 			e.Delta = atoi(v)
 		case 10: // %s
 			e.State = Modifier(atoi(v))
+		case 11: // %A
+			if v == "{}" {
+				v = ""
+			}
+			e.Char = v
 		}
 	}
 	return id, e, nil
@@ -747,7 +759,7 @@ func (e *eventHandler) optionString(w *Window) string {
 	e.w = w
 	switch {
 	case e.lateBind:
-		return fmt.Sprintf("%s {eventDispatcher {%v %%# %%W %%K %%w %%h %%x %%y %%X %%Y %%D %%s}}", e.tcl, e.id)
+		return fmt.Sprintf("%s {eventDispatcher {%v %%# %%W %%K %%w %%h %%x %%y %%X %%Y %%D %%s %%A}}", e.tcl, e.id)
 	default:
 		return fmt.Sprintf("%s {eventDispatcher %v}", e.tcl, e.id)
 	}
