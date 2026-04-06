@@ -14,6 +14,7 @@ import (
 	"image"
 	"image/png"
 	"io/fs"
+	"math"
 	"os"
 	"path/filepath"
 	"reflect"
@@ -1684,6 +1685,21 @@ func (m *Img) Height() string {
 // y2 are specified, the source region will be replicated if necessary to fill
 // the destination region in a tiled fashion.
 //
+//   - [Zoom2] x y
+//
+// Specifies that the source region should be magnified by a factor of x in the
+// X direction and y in the Y direction. If y is not given, the default value
+// is the same as x. With this option, each pixel in the source image will be
+// expanded into a block of x x y pixels in the destination image, all the same
+// color. x and y must be greater than 0.
+//
+//   - [Subsample] x y
+//
+// Specifies that the source image should be reduced in size by using only
+// every xth pixel in the X direction and yth pixel in the Y direction.
+// Negative values will cause the image to be flipped about the Y or X axes,
+// respectively. If y is not given, the default value is the same as x.
+//
 // The function returns 'm'.
 //
 // Additional information might be available at the [Tcl/Tk photo] page.
@@ -1699,7 +1715,23 @@ func (m *Img) Copy(src *Img, options ...Opt) (r *Img) {
 // Known uses:
 //   - [Img.Copy]
 func Zoom(x, y float64) Opt {
+	return Zoom2(int(math.Round(x)), int(math.Round(y)))
+}
+
+// Zoom2 option corrects the argument types of the Tk -zoom option.
+//
+// Known uses:
+//   - [Img.Copy]
+func Zoom2(x, y int) Opt {
 	return rawOption(fmt.Sprintf(`-zoom %v %v`, x, y))
+}
+
+// Subsample option.
+//
+// Known uses:
+//   - [Img.Copy]
+func Subsample(x, y int) Opt {
+	return rawOption(fmt.Sprintf(`-subsample %v %v`, x, y))
 }
 
 // From option.
