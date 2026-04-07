@@ -385,6 +385,7 @@ func (w *Window) isWidget() {}
 type Widget interface {
 	isWidget()
 	optionString(*Window) string
+	optionStringV(*Window) []string
 }
 
 // String implements fmt.Stringer.
@@ -397,6 +398,10 @@ func (w *Window) String() (r string) {
 
 func (w *Window) optionString(_ *Window) string {
 	return w.String()
+}
+
+func (w *Window) optionStringV(_ *Window) []string {
+	return []string{w.optionString(nil)}
 }
 
 func (w *Window) split(options []Opt) (opts []Opt, tvs []textVarOpt, vs []*VariableOpt) {
@@ -473,6 +478,13 @@ func winCollect(w *Window, options ...Opt) string {
 	return strings.Join(a, " ")
 }
 
+func winCollectV(w *Window, options ...Opt) (r []string) {
+	for _, v := range options {
+		r = append(r, v.optionStringV(w)...)
+	}
+	return r
+}
+
 func collectAny(options ...any) string {
 	var a []string
 	for _, v := range options {
@@ -494,6 +506,13 @@ func collect(options ...Opt) string {
 	return strings.Join(a, " ")
 }
 
+func collectv(options ...Opt) (r []string) {
+	for _, v := range options {
+		r = append(r, v.optionStringV(nil)...)
+	}
+	return r
+}
+
 func collectOne(name string, options ...Opt) string {
 	for _, v := range options {
 		opt := v.optionString(nil)
@@ -511,9 +530,14 @@ func (o Opts) optionString(w *Window) string {
 	return winCollect(w, []Opt(o)...)
 }
 
+func (o Opts) optionStringV(w *Window) []string {
+	return winCollectV(w, []Opt(o)...)
+}
+
 // Opt represents an optional argument.
 type Opt interface {
 	optionString(w *Window) string
+	optionStringV(w *Window) []string
 }
 
 type rawOption string
@@ -522,10 +546,18 @@ func (s rawOption) optionString(w *Window) string {
 	return string(s)
 }
 
+func (s rawOption) optionStringV(w *Window) []string {
+	return []string{s.optionString(w)}
+}
+
 type stringOption string
 
 func (s stringOption) optionString(w *Window) string {
 	return tclSafeString(string(s))
+}
+
+func (s stringOption) optionStringV(w *Window) []string {
+	return []string{string(s)}
 }
 
 // EventHandler is the type used by call backs.
@@ -766,6 +798,20 @@ func (e *eventHandler) optionString(w *Window) string {
 	}
 }
 
+func (e *eventHandler) optionStringV(w *Window) []string {
+	if e == nil {
+		return nil
+	}
+
+	e.w = w
+	switch {
+	case e.lateBind:
+		return []string{e.tcl, "{eventDispatcher", fmt.Sprintf("{%v", e.id), "%%#", "%%W", "%%K", "%%w", "%%h", "%%x", "%%y", "%%X", "%%Y", "%%D", "%%s", "%%A}}"}
+	default:
+		return []string{e.tcl, "{eventDispatcher", fmt.Sprintf("%v}", e.id)}
+	}
+}
+
 func hexDigit(b byte) byte {
 	if b <= 9 {
 		return '0' + b
@@ -823,6 +869,50 @@ func optionString(v any) (r string) {
 		return fmt.Sprintf("{%s}", strings.Join(a, " "))
 	default:
 		return tclSafeString(fmt.Sprint(v))
+	}
+}
+
+func optionStringV(v any) (r []string) {
+	switch x := v.(type) {
+	case time.Duration:
+		return []string{fmt.Sprint(int64((x + time.Millisecond/2) / time.Millisecond))}
+	case []byte:
+		return []string{string(x)}
+	case image.Image:
+		var buf bytes.Buffer
+		err := png.Encode(&buf, x)
+		if err != nil {
+			fail(err)
+			return nil
+		}
+
+		return []string{buf.String()}
+	case []FileType:
+		for i, v := range x {
+			s := ""
+			if i == 0 {
+				s = "{"
+			}
+			r = []string{fmt.Sprintf("%s{%s", s, v.TypeName)}
+			for j, w := range v.Extensions {
+				switch j {
+				case 0:
+					r = append(r, "{"+w)
+				default:
+					r = append(r, w)
+				case len(v.Extensions) - 1:
+					r = append(r, w+"}")
+				}
+			}
+			s = ""
+			if i == len(x)-1 {
+				s = "}"
+			}
+			r = append(r, fmt.Sprintf("%s}%s", v.MacType, s))
+		}
+		return r
+	default:
+		return []string{fmt.Sprint(v)}
 	}
 }
 
@@ -981,6 +1071,10 @@ func (m *Img) optionString(_ *Window) string {
 	}
 
 	return "img0" // does not exist
+}
+
+func (m *Img) optionStringV(_ *Window) []string {
+	return []string{m.optionString(nil)}
 }
 
 // Bitmap — Images that display two colors
@@ -2898,6 +2992,10 @@ func (*VariableOpt) optionString(*Window) string {
 	panic("internal error") // Not supposed to be invoked.
 }
 
+func (*VariableOpt) optionStringV(*Window) []string {
+	panic("internal error") // Not supposed to be invoked.
+}
+
 // Variable option.
 //
 // Known uses:
@@ -2936,6 +3034,10 @@ func (w *Window) Variable() string {
 type textVarOpt string
 
 func (textVarOpt) optionString(*Window) string {
+	panic("internal error") // Not supposed to be invoked.
+}
+
+func (textVarOpt) optionStringV(*Window) []string {
 	panic("internal error") // Not supposed to be invoked.
 }
 
@@ -5100,6 +5202,10 @@ func (m *MenuItem) optionString(_ *Window) string {
 	return "mnu_non_existing"
 }
 
+func (m *MenuItem) optionStringV(_ *Window) []string {
+	return []string{m.optionString(nil)}
+}
+
 // tk_popup — Post a popup menu
 //
 // # Description
@@ -7058,7 +7164,19 @@ func FontConfigure(name string, options ...any) []string {
 //   - [NewBitmap] (command specific)
 //   - [NewPhoto] (command specific)
 func Data(val any) Opt {
-	return rawOption(fmt.Sprintf(`-data %s`, optionString(val)))
+	return dataOption{val}
+}
+
+type dataOption struct {
+	val any
+}
+
+func (d dataOption) optionString(_ *Window) string {
+	return fmt.Sprintf("-data %s", optionString(d.val))
+}
+
+func (d dataOption) optionStringV(_ *Window) []string {
+	return append([]string{"-data"}, optionStringV(d.val)...)
 }
 
 // winfo — Return window-related information
