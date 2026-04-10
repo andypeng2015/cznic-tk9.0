@@ -15,6 +15,10 @@ func (c cursor) optionString(*Window) string {
 	return fmt.Sprintf(`-cursor %s`, string(c))
 }
 
+func (c cursor) optionStringV(*Window) []string {
+	return []string{"-cursor", string(c)}
+}
+
 // Named cursor constants recognized on all platforms.
 //
 // Writing, for example, 'Arrow' as an option is the same as writing
