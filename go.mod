@@ -13,8 +13,8 @@ require (
 	golang.org/x/sys v0.41.0
 	modernc.org/fileutil v1.4.0
 	modernc.org/knuth v0.5.5
-	modernc.org/libX11 v0.11.27
-	modernc.org/libc v1.70.0
+	modernc.org/libX11 v0.11.28
+	modernc.org/libc v1.72.0
 	modernc.org/libtcl9.0 v0.17.6
 	modernc.org/libtk9.0 v0.17.4
 	modernc.org/mathutil v1.7.1
