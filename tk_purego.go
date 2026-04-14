@@ -488,7 +488,7 @@ func eventDispatcher(clientData, in uintptr, argc int32, argv uintptr) uintptr {
 	h := handlers[int32(id)]
 	e.W = h.w
 	for i := int32(2); i < argc; i++ {
-		e.args = append(e.args, goString(*(*uintptr)(unsafe.Pointer(argv + uintptr(i)*unsafe.Sizeof(uintptr(0))))))
+		e.Args = append(e.Args, goString(*(*uintptr)(unsafe.Pointer(argv + uintptr(i)*unsafe.Sizeof(uintptr(0))))))
 	}
 	switch h.callback(e); {
 	case e.Err != nil:

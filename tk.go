@@ -632,7 +632,8 @@ type Event struct {
 	// and macOS/aqua, valid only for Key and KeyRelease events.
 	Char string
 
-	args []string
+	// Event arguments. See _examples/event_args.go for a usage pattern.
+	Args []string
 }
 
 // Called from eventDispatcher. Arg1 is handler id, optionally followed by a
@@ -723,8 +724,8 @@ func (e *Event) SetReturnCodeContinue() {
 //	// tcl: text .text -yscrollcommand ".scroll set"
 //	t := Text(..., Yscrollcommand(func(e *Event) { e.ScrollSet(scroll) }))
 func (e *Event) ScrollSet(w Widget) {
-	if len(e.args) > 1 {
-		evalErr(fmt.Sprintf("%s set %s %s", w, e.args[0], e.args[1]))
+	if len(e.Args) > 1 {
+		evalErr(fmt.Sprintf("%s set %s %s", w, e.Args[0], e.Args[1]))
 	}
 }
 
@@ -735,8 +736,8 @@ func (e *Event) ScrollSet(w Widget) {
 //	// tcl: ttk::scrollbar .scroll -command ".text xview"
 //	scroll = TScrollbar(Command(func(e *Event) { e.Xview(t)}))
 func (e *Event) Xview(w Widget) {
-	if len(e.args) > 1 {
-		evalErr(fmt.Sprintf("%s xview %s", w, strings.Join(e.args, " ")))
+	if len(e.Args) > 1 {
+		evalErr(fmt.Sprintf("%s xview %s", w, strings.Join(e.Args, " ")))
 	}
 }
 
@@ -747,8 +748,8 @@ func (e *Event) Xview(w Widget) {
 //	// tcl: ttk::scrollbar .scroll -command ".text yview"
 //	scroll = TScrollbar(Command(func(e *Event) { e.Yview(t)}))
 func (e *Event) Yview(w Widget) {
-	if len(e.args) > 1 {
-		evalErr(fmt.Sprintf("%s yview %s", w, strings.Join(e.args, " ")))
+	if len(e.Args) > 1 {
+		evalErr(fmt.Sprintf("%s yview %s", w, strings.Join(e.Args, " ")))
 	}
 }
 
@@ -5404,6 +5405,25 @@ func (m *MenuWidget) Index(item *MenuItem) int {
 	return atoi(index)
 }
 
+// Scrollbar — Control the viewport of a scrollable widget
+//
+// # Description
+//
+// This command is invoked by the scrollbar's associated widget to tell the
+// scrollbar about the current view in the widget. The command takes two
+// arguments, each of which is a real fraction between 0 and 1. The fractions
+// describe the range of the document that is visible in the associated widget.
+// For example, if first is 0.2 and last is 0.4, it means that the first part
+// of the document visible in the window is 20% of the way through the
+// document, and the last visible part is 40% of the way through.
+//
+// More information might be available at the [Tcl/Tk scrollbar] page.
+//
+// [Tcl/Tk scrollbar]: https://www.tcl-lang.org/man/tcl9.0/TkCmd/scrollbar.html#M25
+func (w *ScrollbarWidget) Set(firstLast string) {
+	evalErr(fmt.Sprintf("%s set %s", w, firstLast))
+}
+
 // TScrollbar — Control the viewport of a scrollable widget
 //
 // # Description
@@ -8575,7 +8595,7 @@ func MacReopenApplication(f func()) error {
 //
 // [Tcl/Tk mac]: https://www.tcl-lang.org/man/tcl9.0/TkCmd/tk_mac.html#M10
 func MacOpenDocument(f func(string)) error {
-	r := newEventHandler("", func(e *Event) { f(e.args[0]) })
+	r := newEventHandler("", func(e *Event) { f(e.Args[0]) })
 	if _, err := eval(fmt.Sprintf(`proc ::tk::mac::OpenDocument {args} {
 		foreach f $args {eventDispatcher %v $f}
 	}`, r.id)); err != nil {
