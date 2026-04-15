@@ -351,7 +351,7 @@ func eventDispatcher(data any, interp *tcl.Interp, argv []string) int {
 	h := handlers[int32(id)]
 	e.W = h.w
 	if len(argv) > 2 { // eg.: ["eventDispatcher", "42", "0.1", "0.9"]
-		e.args = argv[2:]
+		e.Args = argv[2:]
 	}
 	switch h.callback(e); {
 	case e.Err != nil:
