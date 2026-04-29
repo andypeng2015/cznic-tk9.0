@@ -366,7 +366,7 @@ func evalv(words ...string) (r string, err error) {
 				sb.WriteByte(' ')
 			}
 			if len(w) > 50 {
-				sb.WriteString(fmt.Sprintf("%q...", w[:50]))
+				sb.WriteString(fmt.Sprintf("%q...(len=%v)", w[:50], len(w)))
 			} else {
 				isBinary := false
 				for _, c := range w {

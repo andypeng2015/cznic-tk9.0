@@ -1047,6 +1047,68 @@ type Img struct {
 	name string
 }
 
+// Configure alters the configuration of 'm'. The image must have been
+// created by [NewBitmap] or [NewPhoto].
+func (m *Img) Configure(options ...Opt) {
+	evalErr(fmt.Sprintf("%s configure %s", m.name, collect(options...)))
+}
+
+// Put Sets pixels in imageName to the data specified in 'data'. This command
+// searches the list of image file format handlers for a handler that can
+// interpret the data in data, and then reads the image encoded within into
+// imageName (the destination image). The following options may be specified:
+//
+//   - [Format] format-name
+//
+// Specifies the name of the file format for the 'data'.
+//
+//   - [To] x1 y1 ?x2 y2
+//
+// Specifies the coordinates of the top-left corner (x1,y1) of the region of
+// imageName into which the image data will be copied. The default position is
+// (0,0). If x2,y2 is given and data is not large enough to cover the rectangle
+// specified by this option, the image data extracted will be tiled so it
+// covers the entire destination rectangle. If the region specified with this
+// option is smaller than the supplied data, the exceeding data is silently
+// discarded. Note that if data specifies a single color value, then a region
+// extending to the bottom-right corner represented by (x2,y2) will be filled
+// with that color
+//
+// The image must have been created by [NewPhoto].
+//
+// Supported data types:
+//
+//   - [image.Image]
+func (m *Img) Put(data any, options ...Opt) (err error) {
+	switch x := data.(type) {
+	case image.Image:
+		var b strings.Builder
+		fmt.Fprintf(&b, "%s put ", m.name)
+		png.Encode((*hexWriter)(&b), x)
+		if len(options) != 0 {
+			b.WriteByte(' ')
+			b.WriteString(collect(options...))
+		}
+		_, err = eval(b.String())
+		return err
+	default:
+		return fmt.Errorf("%T.Put: unsupported data type %T", m, x)
+	}
+}
+
+type hexWriter strings.Builder
+
+func (w *hexWriter) Write(b []byte) (int, error) {
+	sb := (*strings.Builder)(w)
+	for _, v := range b {
+		sb.WriteByte('\\')
+		sb.WriteByte('x')
+		sb.WriteByte(hexDigit(v >> 4))
+		sb.WriteByte(hexDigit(v & 15))
+	}
+	return len(b), nil
+}
+
 // image — Create and manipulate images
 //
 // # Description
