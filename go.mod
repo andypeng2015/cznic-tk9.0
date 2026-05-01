@@ -15,7 +15,7 @@ require (
 	modernc.org/knuth v0.5.5
 	modernc.org/libX11 v0.11.28
 	modernc.org/libc v1.72.1
-	modernc.org/libtcl9.0 v0.17.6
+	modernc.org/libtcl9.0 v0.17.7
 	modernc.org/libtk9.0 v0.17.6
 	modernc.org/mathutil v1.7.1
 	modernc.org/memory v1.11.0
