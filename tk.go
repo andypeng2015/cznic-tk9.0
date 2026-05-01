@@ -44,6 +44,9 @@ const (
 	goos           = runtime.GOOS
 	libVersion     = libtk9_0.Version
 
+	// How many stack frames we look for main.main in isCalledFromMain
+	maxFramesToSearchForMain = 128
+
 	tcl_eval_direct = 0x40000
 	tcl_ok          = 0
 	tcl_error       = 1
@@ -8247,7 +8250,7 @@ func TclAfterIdle(script any) string {
 
 // A helper for ActivateTheme/ActivateExtension.
 func isCalledFromMain() bool {
-	pcs := make([]uintptr, 20)
+	pcs := make([]uintptr, maxFramesToSearchForMain)
 	n := runtime.Callers(3, pcs)
 	frames := runtime.CallersFrames(pcs[:n])
 	for {
