@@ -4684,10 +4684,16 @@ func (w *TextWidget) InsertML(list ...any) {
 			if lvl < len(tags) {
 				tags = tags[:lvl]
 			}
-			tags := tags[body+1:]
-			for _, v := range tags {
+
+			// Use a new variable instead of shadowing 'tags'
+			activeTags := tags
+			if len(activeTags) > body {
+				activeTags = activeTags[body+1:]
+			}
+
+			for _, v := range activeTags {
 				if v == "pre" {
-					evalErr(fmt.Sprintf("%s insert end %s %s", w, tclSafeString(unescapeML(n.Data)), tclSafeStrings(tags...)))
+					evalErr(fmt.Sprintf("%s insert end %s {%s}", w, tclSafeString(unescapeML(n.Data)), tclSafeStrings(activeTags...)))
 					return true
 				}
 			}
@@ -4701,16 +4707,20 @@ func (w *TextWidget) InsertML(list ...any) {
 						evalErr(fmt.Sprintf("%v image create end -image %s -align top", w, img))
 						break
 					}
-
 					fallthrough
 				case 0:
-					evalErr(fmt.Sprintf("%s insert end %s {%s}", w, tclFromElementNode(unescapeML(toks[i])), tclSafeStrings(tags...)))
+					evalErr(fmt.Sprintf("%s insert end %s {%s}", w, tclFromElementNode(unescapeML(toks[i])), tclSafeStrings(activeTags...)))
 				}
 			}
 		case html.ElementNode:
 			switch n.Data {
 			case "br":
-				evalErr(fmt.Sprintf("%s insert end \\n {%s}", w, tclSafeStrings(tags...)))
+				// Ensure <br> uses the strictly bounded active tags, not including html/body markers
+				activeTags := tags
+				if len(activeTags) > body {
+					activeTags = activeTags[body+1:]
+				}
+				evalErr(fmt.Sprintf("%s insert end \\n {%s}", w, tclSafeStrings(activeTags...)))
 			case "body":
 				tags = append(tags, n.Data)
 				body = lvl
