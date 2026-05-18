@@ -203,6 +203,8 @@ func TestExamples(t *testing.T) {
 		blacklist["grid_content.go"] = struct{}{}  // Looks like a qemu/builder setup issue.
 		blacklist["themedetector.go"] = struct{}{} // Xvfb
 		blacklist["winfoChildren.go"] = struct{}{} // Looks like a qemu/builder setup issue.
+	case "linux/arm":
+		blacklist["themedetector.go"] = struct{}{} // Xvfb
 	case "openbsd/amd64":
 		blacklist["themedetector.go"] = struct{}{} // Xvfb
 	case "windows/amd64":
