@@ -139,8 +139,8 @@ var (
 	finished           atomic.Int32
 	forcedX            = -1
 	forcedY            = -1
-	handlers           = map[int32]*eventHandler{}
-	id                 atomic.Int32
+	handlers           = map[int64]*eventHandler{}
+	id                 atomic.Int64
 	initialized        bool
 	isBuilder          = os.Getenv("MODERNC_BUILDER") != ""
 	isVNC              = os.Getenv("TK9_VNC") == "1"
@@ -641,14 +641,14 @@ type Event struct {
 
 // Called from eventDispatcher. Arg1 is handler id, optionally followed by a
 // list of Bind substitution values.
-func newEvent(arg1 string) (id int, e *Event, err error) {
+func newEvent(arg1 string) (id int64, e *Event, err error) {
 	e = &Event{returnCode: tcl_ok}
 	a := strings.Fields(arg1)
 	if len(a) == 0 {
 		return -1, e, fmt.Errorf("internal error: missing handler ID")
 	}
 
-	if id, err = strconv.Atoi(a[0]); err != nil {
+	if id, err = strconv.ParseInt(a[0], 10, 64); err != nil {
 		return id, e, fmt.Errorf("newEvent: parsing event ID %q: %v", a[0], err)
 	}
 
@@ -758,7 +758,7 @@ func (e *Event) Yview(w Widget) {
 
 type eventHandler struct {
 	callback func(*Event)
-	id       int32
+	id       int64
 	tcl      string
 	w        *Window
 

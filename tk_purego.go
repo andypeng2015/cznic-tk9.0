@@ -485,7 +485,7 @@ func eventDispatcher(clientData, in uintptr, argc int32, argv uintptr) uintptr {
 		return tcl_error
 	}
 
-	h := handlers[int32(id)]
+	h := handlers[id]
 	e.W = h.w
 	for i := int32(2); i < argc; i++ {
 		e.Args = append(e.Args, goString(*(*uintptr)(unsafe.Pointer(argv + uintptr(i)*unsafe.Sizeof(uintptr(0))))))
