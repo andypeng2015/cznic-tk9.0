@@ -87,7 +87,7 @@ func (extensionContext) EvalErr(tcl string) (r string) {
 }
 
 func (extensionContext) RegisterWindow(path string) (w *Window) {
-	w = &Window{path}
+	w = &Window{fpath: path}
 	windowIndex[path] = w
 	return w
 }

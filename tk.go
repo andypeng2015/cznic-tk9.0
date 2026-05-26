@@ -192,6 +192,18 @@ func commonLazyInit() {
 	// Convert DOS line endings to Unix before evaluating.
 	// https://gitlab.com/cznic/tk9.0/-/issues/67
 	eval(string(bytes.ReplaceAll(tooltip, []byte{'\r', '\n'}, []byte{'\n'})))
+
+	cleanupHandler := newEventHandler("", func(e *Event) {
+		if w := e.EventWindow; w != nil {
+			for id := range w.handlers {
+				delete(handlers, id)
+			}
+			delete(windowIndex, w.fpath)
+		}
+	})
+	cleanupHandler.lateBind = true
+	script := strings.TrimSpace(cleanupHandler.optionString(nil))
+	evalErr(fmt.Sprintf("bind all <Destroy> {+%s}", script[1:len(script)-1]))
 }
 
 func checkSig(dir string, sig map[string]string) (r bool) {
@@ -376,7 +388,8 @@ func setDefaults() {
 // Window implements Opt. When a Window instance is used as an Opt, it provides
 // its path name.
 type Window struct {
-	fpath string
+	fpath    string
+	handlers map[int64]struct{}
 }
 
 func (w *Window) isWidget() {}
@@ -793,7 +806,15 @@ func (e *eventHandler) optionString(w *Window) string {
 		return ""
 	}
 
-	e.w = w
+	if e.w == nil {
+		e.w = w
+		if w != nil {
+			if w.handlers == nil {
+				w.handlers = map[int64]struct{}{}
+			}
+			w.handlers[e.id] = struct{}{}
+		}
+	}
 	switch {
 	case e.lateBind:
 		return fmt.Sprintf("%s {eventDispatcher {%v %%# %%W %%K %%w %%h %%x %%y %%X %%Y %%D %%s %%A}}", e.tcl, e.id)
@@ -1955,6 +1976,9 @@ func (m *Img) Graph(script string) *Img {
 // destroyed in order, and if an error occurs in destroying a window the
 // command aborts without destroying the remaining windows. No error is
 // returned if window does not exist.
+//
+// Note: The behavior of using a Go *Window instance after it has been destroyed
+// is undefined and not supported.
 func Destroy(options ...Opt) {
 	evalErr(fmt.Sprintf("destroy %s", collect(options...)))
 }
