@@ -10,10 +10,10 @@ require (
 	github.com/mileusna/useragent v1.3.5
 	golang.org/x/image v0.36.0
 	golang.org/x/net v0.50.0
-	golang.org/x/sys v0.41.0
+	golang.org/x/sys v0.44.0
 	modernc.org/fileutil v1.4.0
 	modernc.org/knuth v0.5.5
-	modernc.org/libX11 v0.11.30
+	modernc.org/libX11 v0.11.31
 	modernc.org/libc v1.72.5
 	modernc.org/libtcl9.0 v0.17.8
 	modernc.org/libtk9.0 v0.17.8
