@@ -14,14 +14,14 @@ require (
 	modernc.org/fileutil v1.4.0
 	modernc.org/knuth v0.5.5
 	modernc.org/libX11 v0.11.31
-	modernc.org/libc v1.72.5
+	modernc.org/libc v1.73.0
 	modernc.org/libtcl9.0 v0.17.9
-	modernc.org/libtk9.0 v0.17.8
+	modernc.org/libtk9.0 v0.17.9
 	modernc.org/mathutil v1.7.1
 	modernc.org/memory v1.11.0
 	modernc.org/ngrab v0.1.0
 	modernc.org/opt v0.2.0
-	modernc.org/rec v0.3.8
+	modernc.org/rec v0.3.9
 	modernc.org/tcl9.0 v0.17.9
 )
 
@@ -33,10 +33,10 @@ require (
 	github.com/ncruces/go-strftime v1.0.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	modernc.org/fsm v1.3.2 // indirect
-	modernc.org/gc/v3 v3.1.3 // indirect
+	modernc.org/gc/v3 v3.1.4 // indirect
 	modernc.org/libXau v0.9.20 // indirect
 	modernc.org/libXdmcp v0.12.24 // indirect
-	modernc.org/libXft v0.10.54 // indirect
+	modernc.org/libXft v0.10.55 // indirect
 	modernc.org/libXrender v0.9.26 // indirect
 	modernc.org/libbsd v0.11.17 // indirect
 	modernc.org/libexpat v0.10.26 // indirect
