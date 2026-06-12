@@ -22,7 +22,7 @@ require (
 	modernc.org/ngrab v0.1.0
 	modernc.org/opt v0.2.0
 	modernc.org/rec v0.3.9
-	modernc.org/tcl9.0 v0.17.9
+	modernc.org/tcl9.0 v0.17.10
 )
 
 require (
