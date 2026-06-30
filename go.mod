@@ -21,7 +21,7 @@ require (
 	modernc.org/memory v1.11.0
 	modernc.org/ngrab v0.1.0
 	modernc.org/opt v0.2.0
-	modernc.org/rec v0.3.9
+	modernc.org/rec v0.3.10
 	modernc.org/tcl9.0 v0.17.11
 )
 
@@ -33,7 +33,7 @@ require (
 	github.com/ncruces/go-strftime v1.0.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	modernc.org/fsm v1.3.2 // indirect
-	modernc.org/gc/v3 v3.1.4 // indirect
+	modernc.org/gc/v3 v3.1.5 // indirect
 	modernc.org/libXau v0.9.20 // indirect
 	modernc.org/libXdmcp v0.12.24 // indirect
 	modernc.org/libXft v0.10.55 // indirect
