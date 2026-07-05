@@ -13,10 +13,10 @@ require (
 	golang.org/x/sys v0.46.0
 	modernc.org/fileutil v1.4.0
 	modernc.org/knuth v0.5.5
-	modernc.org/libX11 v0.11.31
+	modernc.org/libX11 v0.11.32
 	modernc.org/libc v1.73.5
-	modernc.org/libtcl9.0 v0.17.10
-	modernc.org/libtk9.0 v0.17.9
+	modernc.org/libtcl9.0 v0.17.11
+	modernc.org/libtk9.0 v0.17.10
 	modernc.org/mathutil v1.7.1
 	modernc.org/memory v1.11.0
 	modernc.org/ngrab v0.1.0
@@ -34,16 +34,16 @@ require (
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	modernc.org/fsm v1.3.2 // indirect
 	modernc.org/gc/v3 v3.1.5 // indirect
-	modernc.org/libXau v0.9.20 // indirect
+	modernc.org/libXau v0.9.21 // indirect
 	modernc.org/libXdmcp v0.12.24 // indirect
-	modernc.org/libXft v0.10.55 // indirect
+	modernc.org/libXft v0.10.57 // indirect
 	modernc.org/libXrender v0.9.26 // indirect
 	modernc.org/libbsd v0.11.17 // indirect
-	modernc.org/libexpat v0.10.26 // indirect
-	modernc.org/libfontconfig v0.8.16 // indirect
-	modernc.org/libfreetype v0.9.29 // indirect
+	modernc.org/libexpat v0.10.27 // indirect
+	modernc.org/libfontconfig v0.8.17 // indirect
+	modernc.org/libfreetype v0.9.30 // indirect
 	modernc.org/libmd v0.12.29 // indirect
-	modernc.org/libxcb v0.12.12 // indirect
+	modernc.org/libxcb v0.12.13 // indirect
 	modernc.org/libz v0.18.0 // indirect
 	modernc.org/regexp v1.7.10 // indirect
 	modernc.org/sortutil v1.2.1 // indirect
