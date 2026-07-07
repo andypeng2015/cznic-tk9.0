@@ -775,7 +775,8 @@ type eventHandler struct {
 	tcl      string
 	w        *Window
 
-	lateBind bool
+	appendMode bool
+	lateBind   bool
 }
 
 func newEventHandler(option string, handler any) (r *eventHandler) {
@@ -815,11 +816,18 @@ func (e *eventHandler) optionString(w *Window) string {
 			w.handlers[e.id] = struct{}{}
 		}
 	}
+	// A leading "+" selects Tcl/Tk append semantics for [Bind]/[BindAppend] and
+	// [TextWidget.TagBind]/[TextWidget.TagBindAppend]. It is only ever set for
+	// those; command-style options (-command etc.) never use it.
+	plus := ""
+	if e.appendMode {
+		plus = "+"
+	}
 	switch {
 	case e.lateBind:
-		return fmt.Sprintf("%s {eventDispatcher {%v %%# %%W %%K %%w %%h %%x %%y %%X %%Y %%D %%s %%A}}", e.tcl, e.id)
+		return fmt.Sprintf("%s {%seventDispatcher {%v %%# %%W %%K %%w %%h %%x %%y %%X %%Y %%D %%s %%A}}", e.tcl, plus, e.id)
 	default:
-		return fmt.Sprintf("%s {eventDispatcher %v}", e.tcl, e.id)
+		return fmt.Sprintf("%s {%seventDispatcher %v}", e.tcl, plus, e.id)
 	}
 }
 
@@ -986,6 +994,30 @@ func optionStringV(v any) (r []string) {
 //
 // [Tcl/Tk bind]: https://www.tcl-lang.org/man/tcl9.0/TkCmd/bind.html
 func Bind(options ...any) {
+	bind(false, options...)
+}
+
+// BindAppend is like [Bind] but appends the binding script to any existing
+// binding for the sequence instead of replacing it, exposing the Tcl/Tk “+”
+// binding semantics described in [Bind].
+//
+// This is useful when binding to a class tag (like "Entry" or "Text"), the
+// "all" tag, or a custom bind tag, where replacing the existing binding would
+// discard the default widget behavior. For example, the following adds a
+// handler to every Entry widget while keeping normal text entry working:
+//
+//	BindAppend("Entry", "<KeyPress>", Command(myHandler))
+//
+// The appended handler runs after any existing bindings for the same tag. A
+// handler can stop later bindings from running by calling
+// [Event.SetReturnCodeBreak].
+//
+// Example usage in _examples/bindappend.go.
+func BindAppend(options ...any) {
+	bind(true, options...)
+}
+
+func bind(appendMode bool, options ...any) {
 	a := []string{"bind"}
 	var w *Window
 	for _, v := range options {
@@ -998,6 +1030,7 @@ func Bind(options ...any) {
 		case *eventHandler:
 			x.tcl = ""
 			x.lateBind = true
+			x.appendMode = appendMode
 			a = append(a, x.optionString(w))
 		default:
 			a = append(a, tclSafeStringBind(fmt.Sprint(x)))
@@ -3815,6 +3848,15 @@ func (w *TextWidget) Insert(index any, chars string, options ...string) any {
 // [Tcl/Tk text]: https://www.tcl-lang.org/man/tcl9.0/TkCmd/text.html
 func (w *TextWidget) TagBind(tag, sequence string, handler any) string {
 	return evalErr(fmt.Sprintf("%s tag bind %s %s %s", w, tclSafeString(tag), tclSafeString(sequence), newEventHandler("", handler).optionString(w.Window)))
+}
+
+// TagBindAppend is like [TextWidget.TagBind] but appends the binding script to
+// any existing binding for the tag and sequence instead of replacing it, using
+// the Tcl/Tk “+” binding semantics (see [BindAppend]).
+func (w *TextWidget) TagBindAppend(tag, sequence string, handler any) string {
+	h := newEventHandler("", handler)
+	h.appendMode = true
+	return evalErr(fmt.Sprintf("%s tag bind %s %s %s", w, tclSafeString(tag), tclSafeString(sequence), h.optionString(w.Window)))
 }
 
 // Text — Create and manipulate 'text' hypertext editing widgets
